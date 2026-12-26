@@ -1,0 +1,1018 @@
+Order_ID,Order_Date,Customer_Name,Email,Phone,City,State,Product,Category,Qty,Unit_Price,Discount,Payment_Mode,Order_Status,Delivery_Date
+ORD1002,13-06-2025,Divya,divya29@gmail.com,9685582861,Pune,Maharashtra,Watch,Fashion,5,4999,20,Wallet,Cancelled,15-06-2025
+ORD1003,10-02-2025,Sneha,sneha28@gmail.com,9203848421,Lucknow,UP,Chair,Furniture,5,N/A,0,NetBanking,Cancelled,13-02-2025
+ORD1004,12-01-2025,Manish,manish11@gmail.com,9586845604,Lucknow,UP,Bottle,Home,1,999,5,Wallet,Cancelled,22-01-2025
+ORD1005,26-02-2025,Kavita,kavita8@gmail.com,9387484583,Pune,Maharashtra,Shoes,Fashion,4,9999,10,NetBanking,Cancelled,06-03-2025
+ORD1006,30-05-2025,Vikas,vikas18@gmail.com,,Pune,Maharashtra,Table,Furniture,4,1999,20,UPI,Pending,09-06-2025
+ORD1007,10-03-2025,Sneha,N/A,9872751234,Mumbai,Maharashtra,Lamp,Home,3,4999,5,Card,Pending,19-03-2025
+ORD1008,05-01-2025,Sneha,sneha40@gmail.com,9184564737,Pune,Maharashtra,Lamp,Home,2,4999,20,Wallet,Returned,10-01-2025
+ORD1009,21-03-2025,Arjun,arjun57@gmail.com,9168747287,Lucknow,UP,Backpack,Fashion,1,499,0,UPI,Returned,30-03-2025
+ORD1010,24-02-2025,Divya,divya74@gmail.com,9537077308,Bengaluru,Karnataka,Shoes,Fashion,4,499,0,COD,Pending,01-03-2025
+ORD1011,18-05-2025,Priya,priya60@gmail.com,9690907304,Pune,Maharashtra,Chair,Furniture,2,1999,15,Card,Delivered,
+ORD1012,10-04-2025,Manish,manish37@gmail.com,9696751693,Chennai,Tamil Nadu,Chair,Furniture,5,NULL,0,NetBanking,Returned,
+ORD1013,11-05-2025,Amit,amit9@gmail.com,9711684318,Bengaluru,Karnataka,Watch,Fashion,5,1499,5,COD,Returned,15-05-2025
+ORD1014,21-06-2025,Anjali,N/A,9704509817,Pune,Maharashtra,Bottle,Home,-1,499,10,Wallet,Cancelled,01-07-2025
+ORD1015,03-01-2025,Karan,karan85@gmail.com,9214929002,Ahmedabad,Gujarat,Laptop,Electronics,2,1499,10,UPI,Pending,09-01-2025
+ORD1016,12-01-2025,Manish,manish34@gmail.com,9702269164,Delhi,Delhi,Mouse,Electronics,3,999,0,UPI,Cancelled,17-01-2025
+ORD1017,20-06-2025,Manish,manish53@gmail.com,9354194771,Jaipur,Rajasthan,Table,Furniture,N/A,1499,15,Card,Cancelled,23-06-2025
+ORD1018,08-04-2025,Kavita,kavita26@gmail.com,9953995721,Bengaluru,Karnataka,Table,Furniture,1,1499,20,NetBanking,Cancelled,11-04-2025
+ORD1019,08-03-2025,rahul,rahul77@gmail.com,9750911797,Ahmedabad,Gujarat,Laptop,Electronics,4,NULL,20,Card,Cancelled,15-03-2025
+ORD1020,09-06-2025,Kavita,kavita39@gmail.com,9848621833,Mumbai,Maharashtra,Table,Furniture,2,1499,0,Card,Delivered,16-06-2025
+ORD1021,30-04-2025,Arjun,arjun61@gmail.com,9807435606,Pune,Maharashtra,Backpack,Fashion,2,999,5,,Returned,03-05-2025
+ORD1022,27-04-2025,Arjun,arjun92@gmail.com,9804436922,Delhi,Delhi,Watch,Fashion,2,9999,0,UPI,Delivered,06-05-2025
+ORD1023,20-06-2025,Karan,karan97@gmail.com,9642001424,Hyderabad,Telangana,Mouse,Electronics,4,999,10,NetBanking,Delivered,26-06-2025
+ORD1024,23-04-2025,Rahul,rahul43@gmail.com,9348315126,Hyderabad,Telangana,Watch,Fashion,3,1999,N/A,Wallet,Pending,01-05-2025
+ORD1025,03-05-2025,Sneha,sneha50@gmail.com,9902638839,Ahmedabad,Gujarat,Headphones,Electronics,4,1999,15,Wallet,Returned,13-05-2025
+ORD1026,07-01-2025,Pooja,pooja4@gmail.com,9295130056,Delhi,Delhi,Headphones,Electronics,4,1999,0,NetBanking,Pending,14-01-2025
+ORD1027,27-02-2025,Manish,manish6@gmail.com,9121882877,Kolkata,West Bengal,Watch,Fashion,2,1499,5,UPI,Returned,02-03-2025
+ORD1028,29-05-2025,Rahul,rahul49@gmail.com,9841541582,Bengaluru,Karnataka,Backpack,Fashion,5,1499,10,COD,Pending,07-06-2025
+ORD1029,28-01-2025,Sneha,sneha59@gmail.com,9798423334,Mumbai,Maharashtra,Headphones,Electronics,5,999,0,Wallet,Returned,05-02-2025
+ORD1030,28-03-2025,Kavita,kavita63@gmail.com,9740116562,Mumbai,Maharashtra,Laptop,Electronics,NULL,1999,5,Wallet,Delivered,31-03-2025
+ORD1031,17-03-2025,Divya,divya85@gmail.com,9556881239,Ahmedabad,Gujarat,Bottle,Home,2,N/A,0,Card,Returned,26-03-2025
+ORD1032,12-03-2025,Manish,manish37@gmail.com,9487493096,Jaipur,Rajasthan,Mouse,Electronics,1,9999,15,UPI,Cancelled,21-03-2025
+ORD1033,29-03-2025,Neha,neha62@gmail.com,9719571745,Delhi,Delhi,Bottle,Home,NULL,4999,20,NetBanking,Returned,06-04-2025
+ORD1034,26-04-2025,Rahul,rahul55@gmail.com,9894664845,Pune,Maharashtra,Laptop,Electronics,1,999,5,,Delivered,05-05-2025
+ORD1035,16-03-2025,Rahul,rahul90@gmail.com,9384063364,Kolkata,West Bengal,Table,Furniture,-1,999,5,Card,Cancelled,22-03-2025
+ORD1036,23-04-2025,Divya,divya52@gmail.com,9186373782,Kolkata,West Bengal,Shoes,Fashion,1,NULL,20,UPI,Cancelled,27-04-2025
+ORD1037,01-05-2025,Anjali,anjali24@gmail.com,9197970787,Chennai,Tamil Nadu,Watch,Fashion,3,1999,15,NetBanking,Pending,08-05-2025
+ORD1038,06-03-2025,Manish,N/A,9596043327,Hyderabad,Telangana,Backpack,Fashion,4,999,5,Wallet,Delivered,11-03-2025
+ORD1039,10-02-2025,Neha,neha12@gmail.com,9226128312,Jaipur,Rajasthan,Lamp,Home,4,1999,20,Card,Returned,16-02-2025
+ORD1040,17-04-2025,Manish,manish1@gmail.com,9808605988,Chennai,Tamil Nadu,Headphones,Electronics,5,1999,10,Card,Delivered,25-04-2025
+ORD1041,12-01-2025,Anjali,anjali49@gmail.com,9263321843,Chennai,Tamil Nadu,Backpack,Fashion,1,1999,NULL,UPI,Returned,16-01-2025
+ORD1042,20-01-2025,Rahul,rahul89@gmail.com,9824085842,Ahmedabad,Gujarat,Headphones,Electronics,1,999,10,UPI,Delivered,23-01-2025
+ORD1043,24-04-2025,Rahul,rahul6@gmail.com,9562446417,Jaipur,Rajasthan,Mouse,Electronics,,NULL,20,Wallet,Returned,30-04-2025
+ORD1044,28-04-2025,Neha,neha60@gmail.com,9574303740,Lucknow,UP,Table,Furniture,4,999,15,Wallet,Cancelled,04-05-2025
+ORD1045,06-01-2025,Arjun,arjun2@gmail.com,9152660856,Kolkata,West Bengal,Bottle,Home,2,1499,5,Card,Pending,08-01-2025
+ORD1046,21-03-2025,Neha,neha94@gmail.com,9546143048,Jaipur,Rajasthan,Shoes,Fashion,3,1499,15,COD,Cancelled,30-03-2025
+ORD1047,20-01-2025,Vikas,vikas93@gmail.com,9698409868,Lucknow,UP,Bottle,Home,4,9999,20,COD,Pending,29-01-2025
+ORD1048,07-01-2025,Karan,karan79@gmail.com,9852775879,Mumbai,Maharashtra,Chair,Furniture,3,499,NULL,Card,Delivered,17-01-2025
+ORD1049,18-04-2025,Divya,divya54@gmail.com,9400368694,Delhi,Delhi,Headphones,Electronics,3,NULL,20,COD,Pending,23-04-2025
+ORD1050,01-02-2025,Kavita,kavita85@gmail.com,9154308262,Lucknow,UP,Backpack,Fashion,5,999,5,Card,Pending,05-02-2025
+ORD1051,03-02-2025,Manish,manish85@gmail.com,9946571918,Bengaluru,N/A,Bottle,Home,N/A,4999,,Wallet,Cancelled,06-02-2025
+ORD1052,26-04-2025,Pooja,pooja85@gmail.com,9165310776,Chennai,Tamil Nadu,Watch,Fashion,4,NULL,NULL,UPI,Returned,06-05-2025
+ORD1053,25-03-2025,Pooja,pooja59@gmail.com,9222851168,Ahmedabad,Gujarat,Headphones,Electronics,4,1999,0,COD,Cancelled,29-03-2025
+ORD1054,25-06-2025,Rohit,rohit11@gmail.com,9971630639,Jaipur,Rajasthan,Lamp,Home,1,9999,15,UPI,Cancelled,02-07-2025
+ORD1055,27-01-2025,Vikas,vikas62@gmail.com,9494665673,Pune,Maharashtra,Table,Furniture,5,9999,20,COD,Pending,02-02-2025
+ORD1056,28-03-2025,Amit,amit73@gmail.com,9132917811,Pune,Maharashtra,Table,Furniture,2,9999,20,UPI,Returned,30-03-2025
+ORD1057,22-06-2025,Anjali,anjali63@gmail.com,9650127661,Pune,Maharashtra,Backpack,Fashion,3,NULL,20,Card,Cancelled,26-06-2025
+ORD1058,07-03-2025,rohit,rohit96@gmail.com,9347079497,Ahmedabad,Gujarat,Shoes,Fashion,NULL,499,15,COD,Delivered,15-03-2025
+ORD1059,16-03-2025,Neha,neha22@gmail.com,9488536370,Pune,Maharashtra,Table,Furniture,5,NULL,10,Card,Pending,19-03-2025
+ORD1060,16-05-2025,Suresh,suresh45@gmail.com,9353691745,Pune,Maharashtra,Backpack,Fashion,,499,15,NetBanking,Delivered,23-05-2025
+ORD1061,10-06-2025,Anjali,anjali57@gmail.com,9477895080,Ahmedabad,Gujarat,Chair,Furniture,N/A,499,0,NetBanking,Delivered,20-06-2025
+ORD1062,11-01-2025,Manish,manish25@gmail.com,9166436383,Chennai,Tamil Nadu,Shoes,Fashion,1,999,N/A,Wallet,Returned,17-01-2025
+ORD1063,10-04-2025,Sneha,sneha7@gmail.com,,Pune,Maharashtra,Bottle,Home,5,1499,NULL,COD,Cancelled,18-04-2025
+ORD1064,03-02-2025,Rohit,rohit49@gmail.com,9854658900,Ahmedabad,Gujarat,Lamp,Home,3,999,15,Card,Returned,
+ORD1065,26-01-2025,Karan,karan68@gmail.com,9240712839,Kolkata,West Bengal,Backpack,Fashion,2,499,5,NetBanking,Cancelled,04-02-2025
+ORD1066,01-03-2025,Rahul,rahul61@gmail.com,9712483158,Chennai,Tamil Nadu,Table,Furniture,4,999,5,UPI,Delivered,11-03-2025
+ORD1067,27-01-2025,Karan,karan37@gmail.com,9651208305,Jaipur,Rajasthan,Laptop,Electronics,3,1999,N/A,Card,Delivered,03-02-2025
+ORD1068,27-02-2025,Suresh,suresh92@gmail.com,9408034406,Chennai,Tamil Nadu,Headphones,Electronics,1,499,5,NetBanking,Delivered,05-03-2025
+ORD1069,02-03-2025,Neha,neha82@gmail.com,9636687537,Kolkata,West Bengal,Backpack,Fashion,2,499,5,Card,Pending,09-03-2025
+ORD1070,18-01-2025,Karan,karan65@gmail.com,9782546314,Hyderabad,Telangana,Chair,Furniture,1,9999,0,COD,Returned,
+ORD1071,20-05-2025,Arjun,arjun88@gmail.com,9971339002,Jaipur,Rajasthan,Headphones,Electronics,N/A,999,10,NetBanking,Delivered,30-05-2025
+ORD1072,02-05-2025,Manish,manish37@gmail.com,9456401418,Mumbai,Maharashtra,Table,Furniture,4,999,15,NetBanking,Cancelled,10-05-2025
+ORD1073,21-01-2025,Kavita,kavita38@gmail.com,9429097422,Chennai,Tamil Nadu,Headphones,Electronics,1,1499,15,UPI,Pending,29-01-2025
+ORD1074,04-04-2025,Divya,divya4@gmail.com,9137365109,Jaipur,Rajasthan,Shoes,Fashion,5,NULL,,COD,Cancelled,07-04-2025
+ORD1075,27-05-2025,Sneha,sneha84@gmail.com,N/A,Jaipur,Rajasthan,Lamp,Home,-1,9999,20,Wallet,Returned,30-05-2025
+ORD1076,26-04-2025,Divya,divya12@gmail.com,9817087513,Lucknow,UP,Bottle,Home,2,9999,10,UPI,Returned,01-05-2025
+ORD1077,07-05-2025,Karan,karan60@gmail.com,9192573170,Pune,Maharashtra,Headphones,Electronics,4,499,,UPI,Delivered,17-05-2025
+ORD1078,30-03-2025,Kavita,kavita82@gmail.com,9639945876,Delhi,Delhi,Bottle,Home,,9999,20,UPI,Cancelled,09-04-2025
+ORD1079,12-03-2025,Rahul,rahul12@gmail.com,9265564833,Jaipur,Rajasthan,Backpack,Fashion,5,NULL,0,N/A,Cancelled,20-03-2025
+ORD1080,08-06-2025,Anjali,anjali70@gmail.com,9964027324,Hyderabad,Telangana,Chair,Furniture,,1999,20,COD,Cancelled,12-06-2025
+ORD1081,05-04-2025,Rohit,rohit60@gmail.com,9154337019,Mumbai,Maharashtra,Table,Furniture,2,4999,5,Wallet,Delivered,11-04-2025
+ORD1082,08-05-2025,Priya,priya31@gmail.com,,Chennai,Tamil Nadu,Headphones,Electronics,1,1999,,COD,Delivered,16-05-2025
+ORD1083,14-01-2025,Vikas,vikas37@gmail.com,9400347789,Kolkata,West Bengal,Watch,Fashion,3,1499,5,Wallet,Pending,
+ORD1084,05-02-2025,Manish,manish59@gmail.com,9758276886,Lucknow,UP,Bottle,Home,5,4999,20,UPI,Cancelled,08-02-2025
+ORD1085,17-04-2025,Manish,manish89@gmail.com,9803935444,Kolkata,West Bengal,Backpack,Fashion,5,4999,15,Card,Pending,20-04-2025
+ORD1086,18-02-2025,Sneha,sneha53@gmail.com,9606382505,Delhi,Delhi,Lamp,Home,4,1499,15,COD,Cancelled,24-02-2025
+ORD1087,06-06-2025,Vikas,vikas39@gmail.com,9410315830,Bengaluru,Karnataka,Headphones,Electronics,3,4999,15,Wallet,Cancelled,10-06-2025
+ORD1088,16-03-2025,Divya,divya57@gmail.com,9989006374,Ahmedabad,Gujarat,Bottle,Home,-1,4999,0,NetBanking,Returned,18-03-2025
+ORD1089,26-01-2025,Divya,N/A,9269587940,Hyderabad,Telangana,Headphones,Electronics,2,1499,0,UPI,Returned,28-01-2025
+ORD1090,14-02-2025,Kavita,kavita5@gmail.com,9904236062,Mumbai,N/A,Backpack,Fashion,3,9999,15,Card,Delivered,17-02-2025
+ORD1091,26-03-2025,Anjali,anjali92@gmail.com,9709650444,Bengaluru,Karnataka,Table,Furniture,5,1999,5,Wallet,Cancelled,28-03-2025
+ORD1092,08-03-2025,Anjali,anjali43@gmail.com,N/A,Lucknow,UP,Watch,Fashion,2,4999,10,COD,Cancelled,13-03-2025
+ORD1093,04-02-2025,Anjali,anjali78@gmail.com,9913198930,Ahmedabad,Gujarat,Laptop,Electronics,5,499,20,UPI,Pending,
+ORD1094,21-05-2025,Vikas,vikas20@gmail.com,9830461452,Bengaluru,Karnataka,Lamp,Home,1,4999,20,Wallet,Cancelled,29-05-2025
+ORD1095,07-03-2025,Divya,divya10@gmail.com,,Delhi,Delhi,Headphones,Electronics,N/A,999,15,Wallet,Delivered,15-03-2025
+ORD1096,07-04-2025,Arjun,arjun18@gmail.com,9676876906,Hyderabad,Telangana,Laptop,Electronics,1,1999,20,Wallet,Returned,14-04-2025
+ORD1097,09-02-2025,Suresh,suresh98@gmail.com,9922543647,Delhi,Delhi,Backpack,Fashion,N/A,9999,5,Wallet,Delivered,14-02-2025
+ORD1098,15-01-2025,Rahul,rahul94@gmail.com,9978731508,Lucknow,UP,Lamp,Home,3,4999,5,Wallet,Delivered,
+ORD1099,30-03-2025,Arjun,arjun68@gmail.com,9504221050,Jaipur,Rajasthan,Laptop,Electronics,2,499,15,Card,Delivered,04-04-2025
+ORD1100,26-03-2025,Suresh,suresh48@gmail.com,9388258432,Hyderabad,Telangana,Watch,Fashion,5,4999,5,COD,Cancelled,28-03-2025
+ORD1101,24-02-2025,Divya,divya97@gmail.com,9319594317,Hyderabad,Telangana,Bottle,Home,5,1499,20,Wallet,Pending,05-03-2025
+ORD1102,23-03-2025,Sneha,sneha6@gmail.com,9380004069,Ahmedabad,Gujarat,Table,Furniture,2,1999,5,COD,Cancelled,01-04-2025
+ORD1103,14-06-2025,Anjali,anjali46@gmail.com,9682115008,Delhi,Delhi,Watch,Fashion,1,1999,,UPI,Returned,
+ORD1104,10-05-2025,Neha,neha86@gmail.com,9116891857,Delhi,Delhi,Chair,Furniture,3,1499,N/A,Wallet,Returned,N/A
+ORD1105,25-01-2025,Vikas,vikas68@gmail.com,9184846271,Lucknow,UP,Laptop,Electronics,2,499,0,Wallet,Delivered,27-01-2025
+ORD1106,13-06-2025,Amit,amit56@gmail.com,9202393989,Ahmedabad,Gujarat,Backpack,Fashion,1,9999,20,UPI,Returned,20-06-2025
+ORD1107,05-01-2025,Pooja,pooja92@gmail.com,9705545509,Bengaluru,Karnataka,Lamp,Home,2,9999,20,COD,Pending,N/A
+ORD1108,01-03-2025,Sneha,sneha79@gmail.com,9131810311,Mumbai,Maharashtra,Laptop,Electronics,4,9999,15,NetBanking,Cancelled,04-03-2025
+ORD1109,22-01-2025,Priya,priya82@gmail.com,9198269319,Delhi,Delhi,Bottle,Home,-1,NULL,20,Wallet,Pending,
+ORD1110,01-04-2025,Pooja,N/A,9936626463,Pune,Maharashtra,Laptop,Electronics,2,999,,Wallet,Returned,
+ORD1111,22-04-2025,Rahul,rahul10@gmail.com,9632363811,Kolkata,West Bengal,Mouse,Electronics,4,4999,10,Wallet,Returned,27-04-2025
+ORD1112,03-05-2025,Priya,priya38@gmail.com,9939638591,Bengaluru,Karnataka,Table,Furniture,5,4999,20,,Delivered,08-05-2025
+ORD1113,23-04-2025,Kavita,kavita53@gmail.com,9371314895,Jaipur,Rajasthan,Watch,Fashion,5,1999,15,COD,Pending,N/A
+ORD1114,05-03-2025,Sneha,sneha79@gmail.com,9529086280,Lucknow,UP,Chair,Furniture,NULL,9999,20,Card,Delivered,14-03-2025
+ORD1115,23-06-2025,Karan,karan4@gmail.com,9192185888,Pune,Maharashtra,Shoes,Fashion,4,4999,15,Wallet,Cancelled,
+ORD1116,12-01-2025,rohit,rohit44@gmail.com,9895094534,Bengaluru,Karnataka,Shoes,Fashion,4,1999,5,Wallet,Delivered,
+ORD1117,07-06-2025,Anjali,anjali50gmail.com,9398870482,Pune,Maharashtra,Lamp,Home,3,499,15,COD,Delivered,10-06-2025
+ORD1118,31-03-2025,Anjali,anjali87@gmail.com,9191001735,Jaipur,Rajasthan,Watch,Fashion,2,1999,20,Card,Delivered,04-04-2025
+ORD1119,23-05-2025,Rahul,rahul41@gmail.com,9110290140,Chennai,Tamil Nadu,Lamp,Home,4,1999,15,UPI,Pending,28-05-2025
+ORD1120,16-03-2025,Vikas,vikas22@gmail.com,9631838653,Ahmedabad,Gujarat,Bottle,Home,3,499,15,Wallet,Pending,21-03-2025
+ORD1121,18-03-2025,Neha,neha45@gmail.com,9226042285,Bengaluru,Karnataka,Shoes,Fashion,5,999,5,UPI,Cancelled,28-03-2025
+ORD1122,13-02-2025,Divya,divya74@gmail.com,9829392084,Pune,Maharashtra,Table,Furniture,3,999,5,COD,Returned,21-02-2025
+ORD1123,06-05-2025,Arjun,arjun54@gmail.com,9925583165,Pune,Maharashtra,Shoes,Fashion,4,499,0,Wallet,Cancelled,16-05-2025
+ORD1124,12-04-2025,Priya,priya64@gmail.com,9720551525,Jaipur,Rajasthan,Shoes,Fashion,1,NULL,15,,Returned,14-04-2025
+ORD1125,20-04-2025,Divya,divya84@gmail.com,9200223044,Lucknow,UP,Mouse,Electronics,N/A,9999,5,UPI,Pending,
+ORD1126,03-05-2025,Pooja,N/A,9229486590,Hyderabad,Telangana,Laptop,Electronics,1,N/A,10,Card,Returned,
+ORD1127,25-05-2025,Arjun,arjun45@gmail.com,9542070132,Kolkata,West Bengal,Watch,Fashion,2,4999,10,COD,Returned,28-05-2025
+ORD1128,05-03-2025,Pooja,pooja37@gmail.com,9806957378,Mumbai,Maharashtra,Laptop,Electronics,3,999,0,NetBanking,Pending,07-03-2025
+ORD1129,03-04-2025,Amit,amit73@gmail.com,9605748101,,Maharashtra,Bottle,Home,1,1999,20,Wallet,Delivered,N/A
+ORD1130,18-05-2025,Amit,amit40@gmail.com,9266834924,Ahmedabad,Gujarat,Watch,Fashion,4,999,N/A,Wallet,Pending,20-05-2025
+ORD1131,21-03-2025,Arjun,arjun16gmail.com,9112187618,Jaipur,Rajasthan,Lamp,Home,3,999,10,UPI,Pending,29-03-2025
+ORD1132,11-03-2025,Rahul,rahul74@gmail.com,9159527291,Chennai,Tamil Nadu,Mouse,Electronics,1,9999,5,UPI,Pending,13-03-2025
+ORD1133,04-03-2025,Sneha,sneha20@gmail.com,N/A,Hyderabad,Telangana,Shoes,Fashion,1,499,0,NetBanking,Pending,07-03-2025
+ORD1134,30-04-2025,Manish,manish42@gmail.com,9413097844,Kolkata,West Bengal,Laptop,Electronics,5,999,20,Card,Returned,
+ORD1135,15-04-2025,Karan,karan89@gmail.com,N/A,Hyderabad,Telangana,Watch,Fashion,2,499,5,UPI,Pending,25-04-2025
+ORD1136,16-04-2025,Sneha,sneha96@gmail.com,9980428452,Hyderabad,Telangana,Table,Furniture,2,1499,15,COD,Cancelled,21-04-2025
+ORD1137,20-01-2025,Amit,amit75@gmail.com,9437190678,Hyderabad,Telangana,Laptop,Electronics,4,499,NULL,COD,Pending,27-01-2025
+ORD1138,07-02-2025,Vikas,vikas51@gmail.com,9286689063,Delhi,Delhi,Lamp,Home,2,NULL,NULL,UPI,Pending,
+ORD1139,26-02-2025,Kavita,kavita88@gmail.com,9377906552,Pune,Maharashtra,Headphones,Electronics,1,1499,,UPI,Returned,06-03-2025
+ORD1140,12-04-2025,Priya,priya23@gmail.com,9578901124,Jaipur,Rajasthan,Laptop,Electronics,4,4999,0,Card,Delivered,22-04-2025
+ORD1141,05-03-2025,Manish,manish3@gmail.com,9684671539,Chennai,Tamil Nadu,Shoes,Fashion,2,NULL,0,COD,Pending,14-03-2025
+ORD1142,16-05-2025,Pooja,pooja21@gmail.com,9976479512,Delhi,Delhi,Backpack,Fashion,4,999,20,COD,Pending,23-05-2025
+ORD1143,26-05-2025,Pooja,pooja64@gmail.com,N/A,Delhi,Delhi,Lamp,Home,3,999,10,COD,Pending,
+ORD1144,31-05-2025,Amit,amit68@gmail.com,9810966933,Hyderabad,Telangana,Shoes,Fashion,-1,1999,15,Card,Cancelled,04-06-2025
+ORD1145,07-04-2025,Divya,divya23@gmail.com,9520478827,Kolkata,West Bengal,Backpack,Fashion,5,N/A,10,Card,Cancelled,11-04-2025
+ORD1146,12-06-2025,Rohit,rohit86@gmail.com,9384769690,Bengaluru,Karnataka,Bottle,Home,1,NULL,15,Wallet,Delivered,19-06-2025
+ORD1147,20-05-2025,Kavita,kavita74@gmail.com,9179144854,Delhi,Delhi,Watch,Fashion,NULL,1999,0,UPI,Cancelled,29-05-2025
+ORD1148,30-06-2025,Arjun,arjun56@gmail.com,9303994042,Hyderabad,Telangana,Lamp,Home,3,499,N/A,Wallet,Returned,
+ORD1149,01-01-2025,Rahul,rahul81@gmail.com,N/A,Jaipur,Rajasthan,Headphones,Electronics,3,1999,10,NetBanking,Delivered,09-01-2025
+ORD1150,05-04-2025,Neha,neha60@gmail.com,9262275325,Pune,Maharashtra,Lamp,Home,5,499,20,NetBanking,Delivered,10-04-2025
+ORD1151,02-05-2025,Priya,priya92@gmail.com,9713627778,Kolkata,West Bengal,Headphones,Electronics,,999,5,N/A,Pending,10-05-2025
+ORD1152,21-02-2025,Arjun,arjun77@gmail.com,9171953537,Pune,Maharashtra,Shoes,Fashion,5,499,20,Wallet,Pending,25-02-2025
+ORD1153,26-05-2025,Manish,manish13@gmail.com,9407189861,Ahmedabad,Gujarat,Bottle,Home,4,1999,N/A,Card,Delivered,
+ORD1154,26-03-2025,Neha,N/A,9425402780,Mumbai,Maharashtra,Watch,Fashion,2,,15,COD,Cancelled,29-03-2025
+ORD1155,18-02-2025,Suresh,suresh95@gmail.com,9160350543,Ahmedabad,Gujarat,Lamp,Home,5,499,5,Card,Pending,25-02-2025
+ORD1156,30-06-2025,Sneha,sneha65@gmail.com,9359779054,Lucknow,UP,Headphones,Electronics,3,1499,0,Wallet,Pending,05-07-2025
+ORD1157,26-02-2025,Arjun,N/A,9924174943,Delhi,Delhi,Mouse,Electronics,1,4999,10,COD,Delivered,05-03-2025
+ORD1158,28-04-2025,Anjali,anjali67@gmail.com,9649233665,Lucknow,UP,Bottle,Home,1,1499,10,COD,Cancelled,08-05-2025
+ORD1159,03-03-2025,Manish,manish77@gmail.com,9127332385,Chennai,Tamil Nadu,Table,Furniture,1,4999,10,Card,Delivered,10-03-2025
+ORD1160,10-05-2025,Amit,amit72@gmail.com,9377725308,Ahmedabad,Gujarat,Shoes,Fashion,2,9999,15,COD,Cancelled,16-05-2025
+ORD1161,29-04-2025,Anjali,anjali82@gmail.com,9308889819,Ahmedabad,Gujarat,Lamp,Home,1,999,,Wallet,Delivered,03-05-2025
+ORD1162,21-01-2025,Arjun,N/A,9917325063,Jaipur,Rajasthan,Watch,Fashion,-1,1999,15,UPI,Returned,23-01-2025
+ORD1163,24-03-2025,Karan,karan87gmail.com,9342950952,Lucknow,UP,Lamp,Home,2,NULL,N/A,Wallet,Cancelled,28-03-2025
+ORD1164,29-03-2025,Anjali,anjali25@gmail.com,9120535029,Bengaluru,Karnataka,Laptop,Electronics,5,499,0,COD,Pending,31-03-2025
+ORD1165,19-06-2025,kavita,kavita89@gmail.com,9371375678,Chennai,Tamil Nadu,Chair,Furniture,1,1499,5,UPI,Pending,22-06-2025
+ORD1166,08-05-2025,Vikas,vikas67@gmail.com,9272199842,Delhi,Delhi,Headphones,Electronics,1,NULL,NULL,NetBanking,Delivered,11-05-2025
+ORD1167,11-05-2025,Divya,divya33@gmail.com,9383602087,Chennai,Tamil Nadu,Chair,Furniture,3,1499,0,UPI,Pending,15-05-2025
+ORD1168,26-03-2025,Anjali,anjali35@gmail.com,9296354549,Pune,Maharashtra,Bottle,Home,4,9999,5,UPI,Returned,N/A
+ORD1169,01-06-2025,Pooja,pooja24@gmail.com,9834937767,Jaipur,Rajasthan,Table,Furniture,1,1499,N/A,NetBanking,Returned,08-06-2025
+ORD1170,13-05-2025,Divya,divya56@gmail.com,9826166835,Hyderabad,Telangana,Backpack,Fashion,N/A,999,15,Card,Pending,20-05-2025
+ORD1171,03-03-2025,Rahul,rahul29@gmail.com,9184643708,Chennai,Tamil Nadu,Watch,Fashion,4,1999,0,Wallet,Pending,05-03-2025
+ORD1172,24-01-2025,Pooja,pooja66@gmail.com,9465989408,Lucknow,UP,Headphones,Electronics,5,9999,15,Card,Pending,30-01-2025
+ORD1173,21-05-2025,Divya,divya22@gmail.com,9539386707,Pune,Maharashtra,Watch,Fashion,4,999,0,UPI,Pending,30-05-2025
+ORD1174,28-04-2025,Karan,karan64gmail.com,9694022242,Hyderabad,Telangana,Lamp,Home,2,999,5,NetBanking,Cancelled,06-05-2025
+ORD1175,18-04-2025,Suresh,suresh32@gmail.com,9586239368,Jaipur,Rajasthan,Lamp,Home,5,9999,20,Card,Returned,24-04-2025
+ORD1176,25-06-2025,Arjun,arjun91@gmail.com,9845511804,Lucknow,UP,Lamp,Home,5,9999,20,Wallet,Pending,27-06-2025
+ORD1177,08-04-2025,Arjun,arjun35@gmail.com,9369037833,Jaipur,Rajasthan,Bottle,Home,5,NULL,0,NetBanking,Returned,18-04-2025
+ORD1178,10-04-2025,Manish,manish90@gmail.com,9516133637,Hyderabad,Telangana,Shoes,Fashion,1,NULL,20,Wallet,Returned,17-04-2025
+ORD1179,31-05-2025,Pooja,pooja93@gmail.com,9832999366,Pune,Maharashtra,Lamp,Home,-1,NULL,10,NetBanking,Cancelled,
+ORD1180,30-04-2025,amit,amit42@gmail.com,9810699207,Mumbai,Maharashtra,Shoes,Fashion,NULL,4999,5,NetBanking,Returned,10-05-2025
+ORD1181,14-04-2025,Vikas,vikas85@gmail.com,9908157894,Kolkata,West Bengal,Chair,Furniture,-1,999,20,Card,Pending,21-04-2025
+ORD1182,08-04-2025,Rohit,N/A,9927311980,Lucknow,UP,Headphones,Electronics,N/A,999,0,Card,Pending,13-04-2025
+ORD1183,21-06-2025,Vikas,vikas55@gmail.com,9896045379,Hyderabad,Telangana,Mouse,Electronics,N/A,499,NULL,COD,Pending,26-06-2025
+ORD1184,08-03-2025,Anjali,anjali56@gmail.com,9106333920,Kolkata,West Bengal,Chair,Furniture,1,4999,NULL,COD,Pending,17-03-2025
+ORD1185,08-04-2025,arjun,arjun21@gmail.com,9956292577,Ahmedabad,Gujarat,Bottle,Home,3,499,20,UPI,Pending,16-04-2025
+ORD1186,18-05-2025,Rohit,rohit96@gmail.com,9793563667,Ahmedabad,Gujarat,Backpack,Fashion,2,N/A,20,NetBanking,Delivered,21-05-2025
+ORD1187,16-03-2025,Rahul,rahul93@gmail.com,9820798124,Bengaluru,Karnataka,Laptop,Electronics,4,9999,20,NetBanking,Cancelled,24-03-2025
+ORD1188,13-02-2025,Vikas,vikas92@gmail.com,9244209787,Lucknow,UP,Shoes,Fashion,4,999,0,Card,Returned,16-02-2025
+ORD1189,20-01-2025,Kavita,kavita4@gmail.com,9328450041,Delhi,Delhi,Lamp,Home,2,999,20,COD,Returned,30-01-2025
+ORD1190,24-01-2025,karan,karan31@gmail.com,9278073155,Ahmedabad,Gujarat,Backpack,Fashion,2,1999,0,Wallet,Returned,
+ORD1191,05-04-2025,Arjun,arjun47@gmail.com,9142847338,Lucknow,UP,Bottle,Home,3,4999,15,UPI,Cancelled,10-04-2025
+ORD1192,13-05-2025,Kavita,kavita63@gmail.com,N/A,Jaipur,Rajasthan,Lamp,Home,2,999,0,Wallet,Cancelled,22-05-2025
+ORD1193,22-06-2025,Vikas,N/A,,Kolkata,West Bengal,Lamp,Home,N/A,499,5,Wallet,Pending,28-06-2025
+ORD1194,22-01-2025,Pooja,pooja62@gmail.com,9953212504,Kolkata,West Bengal,Lamp,Home,3,4999,5,Card,Pending,
+ORD1195,14-05-2025,Karan,karan20@gmail.com,9744045166,Delhi,Delhi,Watch,Fashion,NULL,4999,0,Wallet,Delivered,16-05-2025
+ORD1196,28-06-2025,Vikas,vikas62@gmail.com,9896065791,Kolkata,West Bengal,Headphones,Electronics,1,4999,5,,Pending,01-07-2025
+ORD1197,14-05-2025,Arjun,arjun41@gmail.com,9728536453,Mumbai,Maharashtra,Backpack,Fashion,3,1999,15,NetBanking,Delivered,24-05-2025
+ORD1198,23-05-2025,Rahul,rahul91@gmail.com,9227867365,Bengaluru,Karnataka,Mouse,Electronics,-1,1499,20,UPI,Returned,25-05-2025
+ORD1199,24-01-2025,Anjali,anjali56@gmail.com,9753939761,Delhi,Delhi,Table,Furniture,5,4999,N/A,Card,Delivered,29-01-2025
+ORD1200,18-06-2025,Karan,karan5@gmail.com,9760555221,Jaipur,Rajasthan,Chair,Furniture,1,1999,15,Card,Pending,21-06-2025
+ORD1201,24-01-2025,Divya,divya75@gmail.com,9751077748,Bengaluru,Karnataka,Chair,Furniture,4,4999,N/A,UPI,Cancelled,30-01-2025
+ORD1202,27-06-2025,Priya,priya99@gmail.com,9831856709,Chennai,Tamil Nadu,Headphones,Electronics,-1,NULL,5,Card,Cancelled,04-07-2025
+ORD1203,13-05-2025,Divya,divya32@gmail.com,9467212061,Pune,Maharashtra,Shoes,Fashion,5,9999,5,Card,Returned,19-05-2025
+ORD1204,22-02-2025,Kavita,kavita80@gmail.com,9184275390,Chennai,Tamil Nadu,Lamp,Home,4,1499,20,Wallet,Returned,04-03-2025
+ORD1205,13-03-2025,Manish,manish7@gmail.com,9134963873,Ahmedabad,Gujarat,Mouse,Electronics,1,1999,0,,Returned,16-03-2025
+ORD1206,25-03-2025,Kavita,kavita71@gmail.com,9468397022,Lucknow,UP,Table,Furniture,3,1999,5,NetBanking,Returned,31-03-2025
+ORD1207,02-03-2025,Kavita,kavita19@gmail.com,9110460711,Jaipur,Rajasthan,Lamp,Home,3,1499,20,N/A,Pending,04-03-2025
+ORD1208,25-02-2025,Anjali,anjali13@gmail.com,9701671267,Ahmedabad,Gujarat,Chair,Furniture,3,4999,20,NetBanking,Returned,03-03-2025
+ORD1209,01-04-2025,Karan,karan95@gmail.com,9597950004,Jaipur,Rajasthan,Shoes,Fashion,5,499,N/A,COD,Cancelled,07-04-2025
+ORD1210,04-06-2025,Rahul,rahul47@gmail.com,9279656450,Jaipur,Rajasthan,Laptop,Electronics,1,1999,NULL,Wallet,Pending,
+ORD1211,12-04-2025,Rohit,rohit80@gmail.com,9432184213,Bengaluru,Karnataka,Mouse,Electronics,-1,499,N/A,COD,Delivered,22-04-2025
+ORD1212,11-03-2025,Amit,amit90@gmail.com,9904137710,Kolkata,West Bengal,Lamp,Home,3,999,15,Wallet,Cancelled,13-03-2025
+ORD1213,01-01-2025,Manish,manish45@gmail.com,9628207587,Chennai,Tamil Nadu,Bottle,Home,1,999,20,Card,Returned,09-01-2025
+ORD1214,07-04-2025,Rohit,rohit31@gmail.com,9845095823,Mumbai,Maharashtra,Bottle,Home,1,1499,,Wallet,Cancelled,16-04-2025
+ORD1215,18-02-2025,Amit,amit69gmail.com,9402918178,Mumbai,Maharashtra,Chair,Furniture,2,NULL,15,Wallet,Cancelled,20-02-2025
+ORD1216,26-03-2025,Manish,manish8@gmail.com,9294995530,Bengaluru,Karnataka,Table,Furniture,1,9999,15,UPI,Returned,29-03-2025
+ORD1217,14-05-2025,Vikas,vikas88@gmail.com,9881938614,Delhi,Delhi,Watch,Fashion,3,499,5,Card,Delivered,18-05-2025
+ORD1218,12-03-2025,Priya,priya2@gmail.com,9839170893,Kolkata,West Bengal,Laptop,Electronics,,NULL,0,Card,Pending,17-03-2025
+ORD1219,23-03-2025,Manish,manish45@gmail.com,9840076530,Hyderabad,Telangana,Chair,Furniture,4,4999,5,NetBanking,Cancelled,01-04-2025
+ORD1220,12-03-2025,Pooja,pooja71@gmail.com,9979843968,Mumbai,Maharashtra,Lamp,Home,2,4999,20,UPI,Delivered,21-03-2025
+ORD1221,22-05-2025,Rahul,rahul83@gmail.com,9147005473,Jaipur,Rajasthan,Watch,Fashion,1,NULL,15,NetBanking,Cancelled,
+ORD1222,26-02-2025,rohit,rohit27@gmail.com,9602574675,Delhi,Delhi,Table,Furniture,1,1499,0,UPI,Returned,01-03-2025
+ORD1223,26-01-2025,Karan,karan25@gmail.com,9292090149,Ahmedabad,Gujarat,Watch,Fashion,5,1999,15,Card,Returned,05-02-2025
+ORD1224,28-03-2025,Karan,karan57@gmail.com,9448594692,Lucknow,UP,Shoes,Fashion,5,1999,10,Wallet,Delivered,30-03-2025
+ORD1225,09-01-2025,pooja,pooja18@gmail.com,9338249032,Bengaluru,Karnataka,Bottle,Home,5,4999,,N/A,Cancelled,15-01-2025
+ORD1226,04-04-2025,Vikas,vikas39@gmail.com,9888412068,Pune,Maharashtra,Mouse,Electronics,5,499,10,N/A,Delivered,
+ORD1227,15-01-2025,Sneha,sneha56@gmail.com,9343436246,Kolkata,West Bengal,Table,Furniture,N/A,1499,5,Card,Returned,
+ORD1228,11-04-2025,Manish,manish65@gmail.com,9258927104,Jaipur,Rajasthan,Chair,Furniture,3,NULL,5,Wallet,Returned,16-04-2025
+ORD1229,24-05-2025,Divya,divya32@gmail.com,9718494872,Pune,Maharashtra,Shoes,Fashion,3,9999,N/A,COD,Delivered,02-06-2025
+ORD1230,12-01-2025,Vikas,vikas48@gmail.com,9894119729,Delhi,Delhi,Mouse,Electronics,3,NULL,0,Wallet,Pending,22-01-2025
+ORD1231,24-02-2025,Karan,karan71@gmail.com,9850282713,Delhi,Delhi,Lamp,Home,N/A,1499,20,Wallet,Pending,
+ORD1232,19-06-2025,Kavita,N/A,9797299908,Hyderabad,Telangana,Watch,Fashion,4,4999,NULL,Wallet,Pending,
+ORD1233,16-05-2025,Anjali,anjali21gmail.com,9481584364,Mumbai,Maharashtra,Lamp,Home,1,1999,0,COD,Returned,24-05-2025
+ORD1234,18-06-2025,Divya,divya87@gmail.com,9358085454,Kolkata,West Bengal,Backpack,Fashion,5,,20,Card,Returned,28-06-2025
+ORD1235,04-02-2025,Suresh,suresh19@gmail.com,9172814771,Ahmedabad,Gujarat,Mouse,Electronics,2,1499,15,COD,Delivered,10-02-2025
+ORD1236,08-02-2025,Rohit,rohit4@gmail.com,9708857885,Kolkata,West Bengal,Chair,Furniture,4,,15,COD,Returned,17-02-2025
+ORD1237,02-05-2025,Vikas,N/A,9543502646,Bengaluru,Karnataka,Laptop,Electronics,NULL,1999,15,Wallet,Returned,04-05-2025
+ORD1238,05-06-2025,Priya,priya51@gmail.com,9663961987,Delhi,Delhi,Chair,Furniture,2,1999,0,NetBanking,Pending,14-06-2025
+ORD1239,12-04-2025,Manish,manish60@gmail.com,9840831347,Ahmedabad,Gujarat,Headphones,Electronics,NULL,999,20,Wallet,Cancelled,16-04-2025
+ORD1240,27-04-2025,Divya,divya59@gmail.com,9863934819,Jaipur,Rajasthan,Watch,Fashion,3,NULL,20,Card,Delivered,29-04-2025
+ORD1241,13-02-2025,Pooja,pooja20@gmail.com,9155094221,Hyderabad,Telangana,Headphones,Electronics,2,N/A,,NetBanking,Cancelled,
+ORD1242,08-05-2025,Karan,karan78@gmail.com,9610791858,Chennai,Tamil Nadu,Backpack,Fashion,N/A,1499,20,Card,Pending,10-05-2025
+ORD1243,17-06-2025,Amit,amit86@gmail.com,9194170046,Delhi,Delhi,Mouse,Electronics,5,9999,20,Wallet,Cancelled,20-06-2025
+ORD1244,18-03-2025,Suresh,suresh9@gmail.com,,Chennai,Tamil Nadu,Bottle,Home,4,9999,0,NetBanking,Pending,24-03-2025
+ORD1245,20-04-2025,Sneha,sneha74@gmail.com,9704124018,Chennai,Tamil Nadu,Headphones,Electronics,5,1499,0,Wallet,Pending,25-04-2025
+ORD1246,07-06-2025,Priya,priya45@gmail.com,N/A,Bengaluru,Karnataka,Watch,Fashion,5,499,,Wallet,Pending,12-06-2025
+ORD1247,26-03-2025,Suresh,suresh61@gmail.com,9773451395,Chennai,Tamil Nadu,Shoes,Fashion,4,499,10,COD,Pending,02-04-2025
+ORD1248,01-04-2025,Amit,amit4@gmail.com,9278208378,Kolkata,West Bengal,Watch,Fashion,3,1499,10,Wallet,Returned,07-04-2025
+ORD1249,25-02-2025,Amit,amit5@gmail.com,9126773507,Chennai,Tamil Nadu,Shoes,Fashion,5,1499,,NetBanking,Returned,27-02-2025
+ORD1250,28-04-2025,Kavita,kavita1@gmail.com,9193497030,Lucknow,UP,Lamp,Home,3,NULL,5,Card,Cancelled,05-05-2025
+ORD1251,23-04-2025,Rahul,rahul36@gmail.com,9209924637,Bengaluru,Karnataka,Bottle,Home,-1,1499,5,NetBanking,Cancelled,25-04-2025
+ORD1252,03-02-2025,Suresh,suresh14@gmail.com,9856641801,Kolkata,West Bengal,Headphones,Electronics,3,999,20,Wallet,Returned,N/A
+ORD1253,28-06-2025,Anjali,anjali83@gmail.com,9340297471,Jaipur,Rajasthan,Shoes,Fashion,3,1499,0,UPI,Cancelled,02-07-2025
+ORD1254,14-03-2025,Pooja,pooja66@gmail.com,9449899956,Ahmedabad,Gujarat,Lamp,Home,5,4999,5,Wallet,Pending,22-03-2025
+ORD1255,22-04-2025,Sneha,sneha31@gmail.com,9864406274,Kolkata,West Bengal,Backpack,Fashion,5,NULL,10,UPI,Pending,30-04-2025
+ORD1256,25-03-2025,Arjun,arjun28@gmail.com,9783042414,Delhi,Delhi,Headphones,Electronics,4,1999,10,COD,Delivered,01-04-2025
+ORD1257,23-01-2025,Pooja,pooja52@gmail.com,,Ahmedabad,N/A,Lamp,Home,3,N/A,0,NetBanking,Delivered,31-01-2025
+ORD1258,14-04-2025,Karan,karan23@gmail.com,9486856173,Hyderabad,Telangana,Mouse,Electronics,-1,NULL,N/A,Wallet,Delivered,18-04-2025
+ORD1259,22-01-2025,Manish,manish59@gmail.com,9769207967,Jaipur,Rajasthan,Headphones,Electronics,2,4999,N/A,Card,Cancelled,01-02-2025
+ORD1260,28-05-2025,Neha,neha91@gmail.com,9185967108,Jaipur,Rajasthan,Bottle,Home,1,4999,NULL,UPI,Cancelled,04-06-2025
+ORD1261,17-05-2025,Anjali,anjali61@gmail.com,9957085656,Mumbai,Maharashtra,Backpack,Fashion,5,9999,5,COD,Pending,20-05-2025
+ORD1262,02-02-2025,Kavita,kavita33@gmail.com,9115250362,Pune,Maharashtra,Mouse,Electronics,3,1499,5,NetBanking,Pending,05-02-2025
+ORD1263,07-02-2025,Kavita,kavita64@gmail.com,9809386103,Chennai,Tamil Nadu,Backpack,Fashion,3,NULL,0,Wallet,Delivered,16-02-2025
+ORD1264,17-05-2025,Arjun,arjun61@gmail.com,9410088282,Chennai,Tamil Nadu,Lamp,Home,1,NULL,10,Wallet,Cancelled,23-05-2025
+ORD1265,26-01-2025,Pooja,pooja99@gmail.com,9927315167,Bengaluru,Karnataka,Mouse,Electronics,1,499,N/A,UPI,Delivered,01-02-2025
+ORD1266,06-03-2025,Neha,neha8@gmail.com,9743584714,Pune,Maharashtra,Backpack,Fashion,-1,9999,5,Card,Cancelled,09-03-2025
+ORD1267,13-06-2025,Rahul,rahul89@gmail.com,9273909699,Pune,Maharashtra,Table,Furniture,1,1499,0,Card,Delivered,22-06-2025
+ORD1268,28-01-2025,Manish,manish79@gmail.com,9210903699,Delhi,Delhi,Bottle,Home,1,999,0,Wallet,Cancelled,04-02-2025
+ORD1269,11-04-2025,Karan,karan99@gmail.com,9938524752,Pune,N/A,Headphones,Electronics,-1,1499,10,UPI,Cancelled,18-04-2025
+ORD1270,21-01-2025,Manish,manish83@gmail.com,9809457825,Bengaluru,Karnataka,Watch,Fashion,3,9999,5,Card,Pending,26-01-2025
+ORD1271,06-05-2025,Manish,manish40@gmail.com,9117629000,Delhi,Delhi,Chair,Furniture,2,9999,20,NetBanking,Returned,08-05-2025
+ORD1272,06-02-2025,Neha,neha80@gmail.com,9284950962,Delhi,Delhi,Watch,Fashion,2,499,0,NetBanking,Returned,
+ORD1273,21-02-2025,Manish,manish95@gmail.com,9718439865,Ahmedabad,Gujarat,Laptop,Electronics,5,499,,Wallet,Returned,03-03-2025
+ORD1274,12-02-2025,Suresh,suresh18@gmail.com,9935007826,,Rajasthan,Chair,Furniture,N/A,9999,10,Wallet,Returned,18-02-2025
+ORD1275,14-05-2025,Vikas,vikas79@gmail.com,9757183487,Pune,Maharashtra,Shoes,Fashion,5,499,0,NetBanking,Returned,19-05-2025
+ORD1276,12-03-2025,Rohit,rohit88@gmail.com,9271540556,Delhi,Delhi,Laptop,Electronics,3,1999,N/A,NetBanking,Returned,14-03-2025
+ORD1277,05-05-2025,Rohit,rohit93@gmail.com,9902178290,Lucknow,UP,Laptop,Electronics,NULL,999,5,NetBanking,Delivered,
+ORD1278,22-04-2025,Suresh,suresh23@gmail.com,9778627510,Lucknow,UP,Mouse,Electronics,N/A,1499,,Wallet,Delivered,29-04-2025
+ORD1279,26-02-2025,Pooja,pooja82@gmail.com,9693516844,Bengaluru,Karnataka,Headphones,Electronics,2,1999,15,Card,Returned,03-03-2025
+ORD1280,01-06-2025,Suresh,suresh1@gmail.com,9887564180,Ahmedabad,Gujarat,Headphones,Electronics,1,999,NULL,Wallet,Returned,07-06-2025
+ORD1281,03-03-2025,rohit,rohit86@gmail.com,9902392977,Kolkata,West Bengal,Mouse,Electronics,4,1499,0,UPI,Delivered,10-03-2025
+ORD1282,16-05-2025,Priya,priya90@gmail.com,9945777677,Pune,Maharashtra,Chair,Furniture,3,499,15,COD,Cancelled,26-05-2025
+ORD1283,30-06-2025,Divya,divya18@gmail.com,9613778444,Kolkata,West Bengal,Laptop,Electronics,3,1999,0,Wallet,Delivered,03-07-2025
+ORD1284,01-05-2025,Arjun,arjun38@gmail.com,9844342619,Pune,Maharashtra,Watch,Fashion,NULL,1499,0,COD,Pending,10-05-2025
+ORD1285,08-02-2025,Karan,karan3@gmail.com,9241763305,Chennai,Tamil Nadu,Chair,Furniture,1,NULL,20,Wallet,Cancelled,15-02-2025
+ORD1286,05-05-2025,Divya,divya71@gmail.com,9947556242,Mumbai,Maharashtra,Headphones,Electronics,3,499,,Card,Returned,11-05-2025
+ORD1287,16-02-2025,Kavita,kavita86@gmail.com,9439974407,Kolkata,West Bengal,Mouse,Electronics,1,1499,,Card,Cancelled,18-02-2025
+ORD1288,14-04-2025,Manish,manish59@gmail.com,9686419353,Ahmedabad,Gujarat,Headphones,Electronics,5,4999,15,UPI,Delivered,18-04-2025
+ORD1289,23-06-2025,rahul,rahul80@gmail.com,9159091919,Kolkata,West Bengal,Laptop,Electronics,3,499,15,UPI,Delivered,30-06-2025
+ORD1290,04-06-2025,Neha,neha47@gmail.com,9514585268,,UP,Bottle,Home,5,NULL,15,Wallet,Delivered,12-06-2025
+ORD1291,17-04-2025,Pooja,pooja19@gmail.com,9460150990,Pune,Maharashtra,Table,Furniture,NULL,1499,20,NetBanking,Returned,25-04-2025
+ORD1292,16-03-2025,Neha,neha39@gmail.com,9597627622,Bengaluru,N/A,Bottle,Home,4,N/A,10,Wallet,Returned,
+ORD1293,12-03-2025,Rohit,rohit47@gmail.com,9774305616,Chennai,Tamil Nadu,Shoes,Fashion,5,NULL,20,COD,Delivered,16-03-2025
+ORD1294,02-04-2025,Rahul,rahul82@gmail.com,9668666911,Pune,Maharashtra,Mouse,Electronics,5,4999,10,COD,Cancelled,09-04-2025
+ORD1295,25-01-2025,Sneha,sneha2@gmail.com,9542375728,Lucknow,UP,Laptop,Electronics,,999,20,NetBanking,Pending,28-01-2025
+ORD1296,30-01-2025,suresh,suresh45@gmail.com,9741720343,Ahmedabad,Gujarat,Bottle,Home,N/A,999,,Card,Cancelled,03-02-2025
+ORD1297,21-01-2025,Manish,manish10gmail.com,9563048450,Delhi,Delhi,Lamp,Home,4,N/A,0,UPI,Pending,26-01-2025
+ORD1298,31-05-2025,Amit,amit4@gmail.com,9722503273,Lucknow,UP,Backpack,Fashion,5,NULL,0,Card,Cancelled,10-06-2025
+ORD1299,02-01-2025,Rohit,rohit65@gmail.com,9298777291,Chennai,Tamil Nadu,Shoes,Fashion,4,999,10,UPI,Returned,09-01-2025
+ORD1300,30-06-2025,Divya,divya42@gmail.com,9890461268,Mumbai,Maharashtra,Laptop,Electronics,3,1999,0,Wallet,Cancelled,09-07-2025
+ORD1301,22-06-2025,Anjali,anjali87@gmail.com,9734105999,Pune,Maharashtra,Mouse,Electronics,NULL,1499,15,Wallet,Delivered,28-06-2025
+ORD1302,14-06-2025,Sneha,sneha78@gmail.com,9258241728,Chennai,Tamil Nadu,Headphones,Electronics,2,NULL,0,UPI,Returned,21-06-2025
+ORD1303,09-02-2025,Pooja,pooja10@gmail.com,9600387133,Bengaluru,Karnataka,Lamp,Home,3,4999,0,UPI,Delivered,17-02-2025
+ORD1304,24-04-2025,Neha,neha85@gmail.com,9627722211,Hyderabad,Telangana,Headphones,Electronics,5,9999,20,Wallet,Returned,02-05-2025
+ORD1305,09-03-2025,Priya,priya46@gmail.com,,Kolkata,West Bengal,Shoes,Fashion,5,NULL,10,Wallet,Cancelled,17-03-2025
+ORD1306,31-03-2025,Vikas,vikas83@gmail.com,9427397259,Pune,N/A,Shoes,Fashion,N/A,1999,15,Wallet,Pending,08-04-2025
+ORD1307,27-05-2025,Pooja,pooja63@gmail.com,9639843588,Lucknow,UP,Table,Furniture,1,4999,10,N/A,Delivered,30-05-2025
+ORD1308,29-05-2025,Sneha,sneha73@gmail.com,9954324560,Pune,Maharashtra,Bottle,Home,5,1999,20,NetBanking,Returned,08-06-2025
+ORD1309,17-02-2025,Vikas,vikas96@gmail.com,9968585704,Kolkata,West Bengal,Backpack,Fashion,1,1499,5,COD,Delivered,20-02-2025
+ORD1310,12-06-2025,Priya,priya37@gmail.com,9535795238,Bengaluru,Karnataka,Laptop,Electronics,3,4999,15,UPI,Returned,16-06-2025
+ORD1311,08-01-2025,Manish,manish71@gmail.com,9621668838,Delhi,Delhi,Shoes,Fashion,1,1999,0,Card,Returned,18-01-2025
+ORD1312,31-01-2025,Kavita,kavita68@gmail.com,9231293747,Lucknow,UP,Table,Furniture,2,999,,COD,Delivered,02-02-2025
+ORD1313,06-05-2025,Divya,divya41@gmail.com,9398214359,Jaipur,Rajasthan,Bottle,Home,N/A,4999,N/A,UPI,Returned,14-05-2025
+ORD1314,21-03-2025,Divya,divya88@gmail.com,9517117581,Delhi,Delhi,Bottle,Home,2,999,10,Wallet,Pending,24-03-2025
+ORD1315,06-05-2025,Priya,priya43@gmail.com,9985193689,Jaipur,Rajasthan,Shoes,Fashion,5,1999,0,Card,Delivered,10-05-2025
+ORD1316,01-01-2025,Arjun,arjun74@gmail.com,9924212122,Jaipur,Rajasthan,Shoes,Fashion,2,9999,10,Card,Pending,05-01-2025
+ORD1317,11-04-2025,Kavita,kavita29gmail.com,N/A,Ahmedabad,Gujarat,Watch,Fashion,2,999,N/A,NetBanking,Cancelled,18-04-2025
+ORD1318,13-02-2025,rohit,rohit68@gmail.com,9823283276,Chennai,Tamil Nadu,Laptop,Electronics,3,1999,15,NetBanking,Returned,19-02-2025
+ORD1319,23-06-2025,Amit,amit19gmail.com,9352850765,Kolkata,West Bengal,Backpack,Fashion,4,NULL,10,Wallet,Returned,01-07-2025
+ORD1320,02-06-2025,Rohit,rohit7@gmail.com,9751089619,Kolkata,West Bengal,Chair,Furniture,5,1999,5,NetBanking,Pending,08-06-2025
+ORD1321,13-02-2025,Suresh,suresh60@gmail.com,9252252010,Mumbai,Maharashtra,Mouse,Electronics,3,1999,10,COD,Cancelled,17-02-2025
+ORD1322,22-03-2025,Anjali,anjali20@gmail.com,9572435232,Delhi,Delhi,Mouse,Electronics,N/A,9999,0,Wallet,Pending,01-04-2025
+ORD1323,05-05-2025,Rohit,rohit19@gmail.com,9293976787,Jaipur,Rajasthan,Backpack,Fashion,5,499,20,UPI,Returned,08-05-2025
+ORD1324,26-03-2025,Arjun,arjun16@gmail.com,9998697433,Lucknow,UP,Headphones,Electronics,3,499,0,Wallet,Cancelled,30-03-2025
+ORD1325,24-02-2025,Manish,manish42@gmail.com,9746705600,Hyderabad,Telangana,Laptop,Electronics,4,NULL,5,Wallet,Cancelled,28-02-2025
+ORD1326,31-01-2025,Manish,manish40@gmail.com,9203198935,Lucknow,UP,Table,Furniture,5,499,10,Wallet,Delivered,N/A
+ORD1327,12-05-2025,Anjali,anjali83@gmail.com,9775984454,Ahmedabad,Gujarat,Watch,Fashion,4,999,10,NetBanking,Delivered,14-05-2025
+ORD1328,22-05-2025,Neha,neha66@gmail.com,9710398824,Mumbai,Maharashtra,Lamp,Home,N/A,1999,5,UPI,Pending,28-05-2025
+ORD1329,22-03-2025,Anjali,anjali58@gmail.com,9969737332,Jaipur,Rajasthan,Backpack,Fashion,1,499,N/A,Card,Delivered,30-03-2025
+ORD1330,18-06-2025,Pooja,pooja39@gmail.com,9823490609,Hyderabad,Telangana,Mouse,Electronics,N/A,N/A,N/A,UPI,Returned,22-06-2025
+ORD1331,16-06-2025,Kavita,kavita69@gmail.com,9608941911,Hyderabad,Telangana,Mouse,Electronics,4,1999,N/A,Card,Returned,24-06-2025
+ORD1332,14-01-2025,Rohit,rohit92@gmail.com,9721332807,Kolkata,West Bengal,Chair,Furniture,4,9999,15,UPI,Pending,21-01-2025
+ORD1333,22-05-2025,Suresh,suresh61@gmail.com,9581385722,Hyderabad,Telangana,Laptop,Electronics,4,999,10,Wallet,Returned,30-05-2025
+ORD1334,17-04-2025,Arjun,arjun47@gmail.com,9767698175,Bengaluru,Karnataka,Headphones,Electronics,-1,4999,15,Wallet,Cancelled,27-04-2025
+ORD1335,13-01-2025,Sneha,sneha46@gmail.com,9640606355,Delhi,Delhi,Watch,Fashion,1,1999,10,UPI,Cancelled,23-01-2025
+ORD1336,04-06-2025,Divya,divya57@gmail.com,9213700517,Kolkata,West Bengal,Watch,Fashion,1,999,5,Card,Cancelled,14-06-2025
+ORD1337,08-05-2025,Rohit,rohit47@gmail.com,9571489117,Hyderabad,N/A,Headphones,Electronics,5,1499,15,Card,Returned,18-05-2025
+ORD1338,18-04-2025,Amit,amit53@gmail.com,9654217523,Lucknow,UP,Chair,Furniture,5,499,15,Card,Delivered,
+ORD1339,10-01-2025,Arjun,arjun74@gmail.com,9809057899,Ahmedabad,Gujarat,Lamp,Home,3,499,20,Card,Delivered,15-01-2025
+ORD1340,20-05-2025,Pooja,pooja90@gmail.com,9932579769,Bengaluru,Karnataka,Lamp,Home,2,4999,0,COD,Cancelled,24-05-2025
+ORD1341,06-01-2025,Manish,manish34@gmail.com,9642534457,Pune,Maharashtra,Bottle,Home,3,N/A,0,NetBanking,Pending,11-01-2025
+ORD1342,29-05-2025,Suresh,suresh86@gmail.com,9405517657,Kolkata,West Bengal,Lamp,Home,1,4999,10,Card,Delivered,01-06-2025
+ORD1343,24-01-2025,Suresh,suresh28@gmail.com,9731617307,Ahmedabad,Gujarat,Bottle,Home,4,9999,15,Wallet,Returned,28-01-2025
+ORD1344,05-05-2025,Amit,amit66@gmail.com,9608261670,Delhi,Delhi,Shoes,Fashion,1,1999,,COD,Pending,08-05-2025
+ORD1345,06-04-2025,Sneha,sneha63gmail.com,9941590785,Kolkata,West Bengal,Bottle,Home,2,9999,0,UPI,Pending,12-04-2025
+ORD1346,25-05-2025,Sneha,sneha61@gmail.com,9248737171,Ahmedabad,Gujarat,Headphones,Electronics,-1,499,20,Card,Delivered,27-05-2025
+ORD1347,21-06-2025,Divya,divya12@gmail.com,9954868983,Mumbai,Maharashtra,Lamp,Home,NULL,4999,0,NetBanking,Returned,01-07-2025
+ORD1348,05-01-2025,Suresh,suresh3@gmail.com,9722290025,Chennai,Tamil Nadu,Shoes,Fashion,1,499,5,NetBanking,Cancelled,08-01-2025
+ORD1349,30-01-2025,Karan,karan19@gmail.com,9537309736,Jaipur,Rajasthan,Mouse,Electronics,N/A,NULL,10,COD,Cancelled,02-02-2025
+ORD1350,14-01-2025,Manish,manish31@gmail.com,9223567680,Mumbai,Maharashtra,Table,Furniture,NULL,NULL,0,NetBanking,Pending,24-01-2025
+ORD1351,16-06-2025,Rahul,rahul58@gmail.com,9252865437,Lucknow,UP,Laptop,Electronics,4,4999,0,NetBanking,Cancelled,20-06-2025
+ORD1352,01-01-2025,Suresh,suresh77@gmail.com,9778827038,Bengaluru,Karnataka,Chair,Furniture,,499,15,Card,Cancelled,06-01-2025
+ORD1353,06-06-2025,Manish,manish88@gmail.com,9859945169,Chennai,Tamil Nadu,Shoes,Fashion,4,1499,N/A,UPI,Delivered,
+ORD1354,03-01-2025,Priya,priya90@gmail.com,9945362558,Pune,Maharashtra,Headphones,Electronics,3,1999,10,UPI,Pending,08-01-2025
+ORD1355,24-04-2025,divya,divya36@gmail.com,9976474860,Kolkata,West Bengal,Laptop,Electronics,4,499,20,Card,Delivered,30-04-2025
+ORD1356,26-05-2025,Amit,amit85@gmail.com,9288472661,Pune,Maharashtra,Mouse,Electronics,5,4999,10,UPI,Cancelled,04-06-2025
+ORD1357,01-01-2025,Arjun,arjun84@gmail.com,9536879666,Mumbai,Maharashtra,Headphones,Electronics,1,999,N/A,NetBanking,Delivered,09-01-2025
+ORD1358,19-02-2025,Suresh,suresh4@gmail.com,9179929734,Bengaluru,Karnataka,Watch,Fashion,1,NULL,0,COD,Cancelled,28-02-2025
+ORD1359,03-03-2025,Kavita,kavita43@gmail.com,9744207194,Kolkata,West Bengal,Headphones,Electronics,1,499,0,UPI,Delivered,
+ORD1360,06-06-2025,Rohit,rohit8@gmail.com,9202896950,Kolkata,West Bengal,Backpack,Fashion,5,NULL,15,NetBanking,Pending,08-06-2025
+ORD1361,27-04-2025,Pooja,pooja14gmail.com,9736607029,Bengaluru,Karnataka,Lamp,Home,4,4999,5,UPI,Pending,05-05-2025
+ORD1362,12-05-2025,Manish,manish75@gmail.com,9431436631,Kolkata,West Bengal,Chair,Furniture,2,NULL,20,Wallet,Cancelled,17-05-2025
+ORD1363,13-06-2025,Manish,manish25@gmail.com,9743989866,Lucknow,UP,Shoes,Fashion,4,499,0,UPI,Returned,22-06-2025
+ORD1364,09-06-2025,Anjali,anjali43@gmail.com,9987001282,Delhi,Delhi,Chair,Furniture,2,999,10,N/A,Pending,15-06-2025
+ORD1365,14-02-2025,Rahul,rahul44@gmail.com,9289061692,Mumbai,Maharashtra,Mouse,Electronics,1,999,5,COD,Returned,22-02-2025
+ORD1366,17-01-2025,Suresh,suresh25@gmail.com,9743761010,Hyderabad,Telangana,Chair,Furniture,5,4999,5,UPI,Cancelled,27-01-2025
+ORD1367,30-05-2025,Vikas,vikas61@gmail.com,9516736210,Ahmedabad,Gujarat,Mouse,Electronics,3,1999,15,NetBanking,Delivered,01-06-2025
+ORD1368,23-02-2025,Vikas,vikas31@gmail.com,9713504282,Jaipur,Rajasthan,Lamp,Home,NULL,1499,10,UPI,Delivered,02-03-2025
+ORD1369,20-04-2025,Priya,priya64@gmail.com,9351030533,Mumbai,Maharashtra,Watch,Fashion,5,9999,N/A,Card,Pending,27-04-2025
+ORD1370,10-01-2025,Sneha,sneha43@gmail.com,9394704072,Bengaluru,Karnataka,Lamp,Home,1,1499,15,NetBanking,Pending,20-01-2025
+ORD1371,08-02-2025,Vikas,vikas96@gmail.com,9693366110,Chennai,Tamil Nadu,Watch,Fashion,2,9999,15,NetBanking,Pending,12-02-2025
+ORD1372,20-03-2025,Neha,neha85@gmail.com,9836332204,Hyderabad,Telangana,Bottle,Home,1,499,5,COD,Delivered,25-03-2025
+ORD1373,11-04-2025,Priya,priya14@gmail.com,9427110579,Pune,Maharashtra,Mouse,Electronics,N/A,1999,N/A,Wallet,Cancelled,17-04-2025
+ORD1374,18-06-2025,Anjali,anjali67gmail.com,9541158894,Hyderabad,Telangana,Lamp,Home,1,999,,Wallet,Delivered,24-06-2025
+ORD1375,31-05-2025,Divya,divya36@gmail.com,9985388850,Hyderabad,Telangana,Shoes,Fashion,4,4999,N/A,Wallet,Cancelled,06-06-2025
+ORD1376,11-04-2025,Manish,manish54@gmail.com,9591589232,Hyderabad,Telangana,Backpack,Fashion,NULL,499,5,NetBanking,Cancelled,14-04-2025
+ORD1377,28-06-2025,Suresh,suresh64@gmail.com,9495923044,Pune,Maharashtra,Shoes,Fashion,2,4999,N/A,,Delivered,06-07-2025
+ORD1378,19-02-2025,Neha,neha91@gmail.com,9620506264,Chennai,Tamil Nadu,Laptop,Electronics,4,,5,UPI,Pending,22-02-2025
+ORD1379,17-05-2025,Amit,amit98gmail.com,9573152913,Lucknow,UP,Lamp,Home,1,4999,0,COD,Delivered,
+ORD1380,02-01-2025,Priya,priya32@gmail.com,9552778389,Delhi,Delhi,Laptop,Electronics,1,499,5,UPI,Delivered,09-01-2025
+ORD1381,24-03-2025,Vikas,vikas70@gmail.com,9213693493,Lucknow,N/A,Shoes,Fashion,N/A,999,N/A,NetBanking,Cancelled,
+ORD1382,25-02-2025,Manish,manish14@gmail.com,9711179281,Jaipur,Rajasthan,Shoes,Fashion,4,9999,,COD,Delivered,
+ORD1383,05-01-2025,Pooja,pooja66@gmail.com,9114271832,Bengaluru,Karnataka,Watch,Fashion,4,4999,N/A,Wallet,Cancelled,13-01-2025
+ORD1384,22-02-2025,Vikas,vikas77@gmail.com,9244168106,Mumbai,Maharashtra,Chair,Furniture,4,1499,5,COD,Cancelled,04-03-2025
+ORD1385,14-01-2025,Arjun,arjun88@gmail.com,9659926223,Lucknow,UP,Watch,Fashion,1,499,5,Card,Pending,24-01-2025
+ORD1386,22-02-2025,Rohit,rohit60@gmail.com,9289446179,Kolkata,West Bengal,Headphones,Electronics,2,1999,NULL,Wallet,Delivered,03-03-2025
+ORD1387,19-04-2025,Divya,divya20@gmail.com,N/A,Hyderabad,Telangana,Bottle,Home,2,999,15,COD,Delivered,28-04-2025
+ORD1388,19-01-2025,Divya,N/A,9884227355,Lucknow,UP,Table,Furniture,3,1499,20,UPI,Pending,23-01-2025
+ORD1389,19-02-2025,Rahul,rahul97@gmail.com,9839259862,Lucknow,UP,Table,Furniture,2,1499,0,Card,Cancelled,23-02-2025
+ORD1390,07-03-2025,Pooja,pooja21gmail.com,9791916428,Hyderabad,Telangana,Watch,Fashion,2,999,10,NetBanking,Delivered,15-03-2025
+ORD1391,23-01-2025,Pooja,pooja45@gmail.com,9903470543,Hyderabad,N/A,Mouse,Electronics,1,NULL,15,COD,Delivered,30-01-2025
+ORD1392,17-02-2025,Vikas,vikas65@gmail.com,9299327335,Bengaluru,Karnataka,Laptop,Electronics,4,4999,NULL,UPI,Cancelled,N/A
+ORD1393,01-02-2025,sneha,sneha31@gmail.com,9165558887,Mumbai,N/A,Backpack,Fashion,1,NULL,0,NetBanking,Cancelled,10-02-2025
+ORD1394,28-03-2025,Sneha,sneha44@gmail.com,9814122368,Hyderabad,Telangana,Shoes,Fashion,1,NULL,15,Card,Pending,07-04-2025
+ORD1395,13-03-2025,Manish,manish48@gmail.com,9652884702,Hyderabad,N/A,Shoes,Fashion,N/A,499,10,Card,Delivered,16-03-2025
+ORD1396,31-03-2025,Suresh,suresh61@gmail.com,9888424722,Hyderabad,Telangana,Mouse,Electronics,5,9999,5,UPI,Cancelled,10-04-2025
+ORD1397,30-04-2025,Anjali,anjali62@gmail.com,9908798730,Pune,Maharashtra,Chair,Furniture,,1999,5,Wallet,Pending,10-05-2025
+ORD1398,12-06-2025,Rohit,rohit43@gmail.com,9744974623,Pune,Maharashtra,Table,Furniture,5,1999,5,COD,Pending,19-06-2025
+ORD1399,01-06-2025,Divya,divya74@gmail.com,9719459743,Delhi,Delhi,Laptop,Electronics,4,1499,5,NetBanking,Returned,N/A
+ORD1400,03-01-2025,Anjali,anjali38@gmail.com,9745818574,Mumbai,Maharashtra,Chair,Furniture,3,9999,,NetBanking,Delivered,08-01-2025
+ORD1401,07-05-2025,Priya,priya43@gmail.com,9970180403,Bengaluru,Karnataka,Mouse,Electronics,4,9999,5,NetBanking,Delivered,16-05-2025
+ORD1402,31-03-2025,Priya,priya94@gmail.com,9688421294,Hyderabad,Telangana,Backpack,Fashion,1,9999,5,Wallet,Delivered,04-04-2025
+ORD1403,23-02-2025,Divya,divya84gmail.com,9718133944,Pune,Maharashtra,Mouse,Electronics,4,999,0,Wallet,Returned,26-02-2025
+ORD1404,12-05-2025,Pooja,pooja20@gmail.com,N/A,Bengaluru,Karnataka,Backpack,Fashion,4,9999,15,Wallet,Cancelled,21-05-2025
+ORD1405,05-04-2025,Rohit,rohit63@gmail.com,9730125913,Kolkata,West Bengal,Watch,Fashion,2,9999,10,UPI,Cancelled,
+ORD1406,18-05-2025,Kavita,kavita51@gmail.com,9624590810,Pune,Maharashtra,Watch,Fashion,2,499,20,UPI,Delivered,21-05-2025
+ORD1407,11-01-2025,Vikas,vikas12@gmail.com,N/A,Pune,Maharashtra,Lamp,Home,,9999,N/A,NetBanking,Cancelled,20-01-2025
+ORD1408,05-02-2025,Divya,divya46@gmail.com,9811479581,Delhi,Delhi,Bottle,Home,2,4999,20,Card,Delivered,
+ORD1409,07-03-2025,Arjun,arjun52@gmail.com,9845730200,Jaipur,Rajasthan,Bottle,Home,2,4999,20,Wallet,Returned,15-03-2025
+ORD1410,08-04-2025,Pooja,pooja35@gmail.com,9170823325,Lucknow,UP,Shoes,Fashion,2,999,0,Card,Delivered,11-04-2025
+ORD1411,14-02-2025,Suresh,suresh63@gmail.com,9402791679,Ahmedabad,Gujarat,Chair,Furniture,,1999,20,Wallet,Delivered,20-02-2025
+ORD1412,03-01-2025,Divya,divya17@gmail.com,9878913009,Lucknow,UP,Backpack,Fashion,4,1499,20,Wallet,Returned,06-01-2025
+ORD1413,20-03-2025,Sneha,sneha82@gmail.com,9277288866,Kolkata,West Bengal,Lamp,Home,1,1999,5,NetBanking,Pending,25-03-2025
+ORD1414,02-01-2025,Divya,divya45@gmail.com,9984079709,Ahmedabad,Gujarat,Headphones,Electronics,5,999,N/A,NetBanking,Cancelled,10-01-2025
+ORD1415,07-05-2025,Sneha,sneha44@gmail.com,9922930671,Pune,Maharashtra,Bottle,Home,5,1499,20,UPI,Delivered,16-05-2025
+ORD1416,15-01-2025,Pooja,N/A,9299885314,Hyderabad,Telangana,Headphones,Electronics,5,999,15,,Cancelled,23-01-2025
+ORD1417,06-04-2025,Priya,priya69@gmail.com,9571755668,Jaipur,Rajasthan,Chair,Furniture,2,N/A,5,COD,Pending,11-04-2025
+ORD1418,03-05-2025,Rahul,rahul63@gmail.com,9448845506,Hyderabad,Telangana,Table,Furniture,-1,499,,UPI,Returned,
+ORD1419,29-03-2025,Pooja,pooja56@gmail.com,9560583638,Bengaluru,Karnataka,Mouse,Electronics,1,9999,15,UPI,Returned,02-04-2025
+ORD1420,28-02-2025,priya,priya25@gmail.com,9197641175,Delhi,Delhi,Laptop,Electronics,4,4999,0,COD,Cancelled,07-03-2025
+ORD1421,18-04-2025,Suresh,suresh6gmail.com,9445357898,Bengaluru,Karnataka,Backpack,Fashion,-1,1999,10,UPI,Returned,25-04-2025
+ORD1422,31-05-2025,Sneha,sneha36@gmail.com,9240107634,Kolkata,West Bengal,Laptop,Electronics,4,499,20,Wallet,Returned,04-06-2025
+ORD1423,12-01-2025,Priya,priya33@gmail.com,9701666987,Lucknow,UP,Watch,Fashion,1,4999,20,Card,Cancelled,16-01-2025
+ORD1424,16-03-2025,Pooja,pooja89@gmail.com,9671735145,Ahmedabad,Gujarat,Lamp,Home,4,1499,0,Card,Pending,26-03-2025
+ORD1425,27-04-2025,Divya,divya39@gmail.com,9227886302,Jaipur,Rajasthan,Bottle,Home,N/A,,5,UPI,Returned,02-05-2025
+ORD1426,17-05-2025,Arjun,arjun78@gmail.com,9689779617,Mumbai,Maharashtra,Backpack,Fashion,1,499,5,COD,Returned,19-05-2025
+ORD1427,18-05-2025,Kavita,kavita75@gmail.com,9802038944,Mumbai,Maharashtra,Lamp,Home,4,1499,15,Card,Delivered,27-05-2025
+ORD1428,24-01-2025,Anjali,anjali23@gmail.com,9795316843,Mumbai,Maharashtra,Mouse,Electronics,5,999,N/A,Wallet,Pending,28-01-2025
+ORD1429,04-01-2025,Priya,priya15@gmail.com,9146965512,Jaipur,Rajasthan,Mouse,Electronics,5,NULL,0,COD,Pending,13-01-2025
+ORD1430,25-05-2025,Kavita,kavita43@gmail.com,9387179376,Ahmedabad,Gujarat,Watch,Fashion,1,1999,,UPI,Returned,29-05-2025
+ORD1431,01-04-2025,Vikas,vikas88@gmail.com,9220697890,Chennai,Tamil Nadu,Watch,Fashion,3,4999,10,UPI,Pending,05-04-2025
+ORD1432,20-04-2025,Pooja,pooja55@gmail.com,9977851100,Mumbai,Maharashtra,Headphones,Electronics,3,9999,0,Card,Returned,28-04-2025
+ORD1433,25-04-2025,Manish,manish9@gmail.com,9255335893,Pune,Maharashtra,Table,Furniture,4,9999,20,COD,Returned,30-04-2025
+ORD1434,09-04-2025,Anjali,anjali64@gmail.com,9723805279,Hyderabad,Telangana,Laptop,Electronics,2,999,0,Wallet,Returned,11-04-2025
+ORD1435,31-03-2025,Kavita,kavita18@gmail.com,9552127953,Bengaluru,Karnataka,Mouse,Electronics,-1,999,0,Wallet,Cancelled,
+ORD1436,28-01-2025,Rohit,rohit77@gmail.com,9184818406,Bengaluru,Karnataka,Table,Furniture,-1,9999,,COD,Delivered,04-02-2025
+ORD1437,24-04-2025,divya,divya15@gmail.com,N/A,Jaipur,N/A,Table,Furniture,4,1499,20,Card,Delivered,30-04-2025
+ORD1438,24-01-2025,Amit,amit52@gmail.com,9901006821,Ahmedabad,Gujarat,Headphones,Electronics,4,999,N/A,Wallet,Returned,27-01-2025
+ORD1439,20-01-2025,Manish,manish4@gmail.com,9327536570,,West Bengal,Laptop,Electronics,1,499,20,N/A,Delivered,
+ORD1440,22-03-2025,rahul,rahul46@gmail.com,9437662209,Hyderabad,Telangana,Watch,Fashion,5,N/A,5,,Delivered,24-03-2025
+ORD1441,16-03-2025,Arjun,arjun81@gmail.com,9967020791,Jaipur,Rajasthan,Lamp,Home,5,1499,5,COD,Delivered,
+ORD1442,24-06-2025,Vikas,vikas78@gmail.com,9634211070,Pune,Maharashtra,Bottle,Home,1,1999,10,COD,Cancelled,27-06-2025
+ORD1443,15-02-2025,Anjali,anjali61@gmail.com,9250804079,Pune,Maharashtra,Shoes,Fashion,4,4999,5,NetBanking,Cancelled,23-02-2025
+ORD1444,10-05-2025,Suresh,suresh88@gmail.com,,Bengaluru,Karnataka,Mouse,Electronics,3,4999,0,Wallet,Pending,19-05-2025
+ORD1445,14-06-2025,Kavita,kavita11@gmail.com,9526216314,Hyderabad,Telangana,Shoes,Fashion,5,9999,0,UPI,Returned,18-06-2025
+ORD1446,13-06-2025,pooja,pooja77@gmail.com,9947782657,Hyderabad,Telangana,Laptop,Electronics,4,9999,5,Wallet,Pending,22-06-2025
+ORD1447,18-04-2025,Arjun,arjun24@gmail.com,9467240263,Mumbai,Maharashtra,Table,Furniture,5,999,15,NetBanking,Delivered,28-04-2025
+ORD1448,02-06-2025,Divya,divya79@gmail.com,9888509380,,UP,Mouse,Electronics,3,N/A,15,UPI,Delivered,06-06-2025
+ORD1449,12-06-2025,Pooja,pooja28@gmail.com,9931488913,Jaipur,Rajasthan,Laptop,Electronics,5,1499,0,COD,Pending,21-06-2025
+ORD1450,16-04-2025,Sneha,sneha55@gmail.com,9288778639,Chennai,Tamil Nadu,Backpack,Fashion,,1499,15,NetBanking,Pending,19-04-2025
+ORD1451,23-01-2025,Pooja,pooja14@gmail.com,9207054287,Chennai,Tamil Nadu,Bottle,Home,2,1999,0,Wallet,Pending,01-02-2025
+ORD1452,16-04-2025,Arjun,arjun95@gmail.com,9644989272,Mumbai,Maharashtra,Bottle,Home,4,499,15,N/A,Pending,23-04-2025
+ORD1453,13-05-2025,Pooja,pooja22@gmail.com,9520222172,Bengaluru,Karnataka,Chair,Furniture,5,9999,5,COD,Returned,16-05-2025
+ORD1454,02-02-2025,Arjun,arjun51@gmail.com,9693677770,Jaipur,Rajasthan,Watch,Fashion,N/A,NULL,5,,Pending,04-02-2025
+ORD1455,03-02-2025,Arjun,arjun46@gmail.com,9308122210,Ahmedabad,Gujarat,Table,Furniture,1,999,20,UPI,Delivered,06-02-2025
+ORD1456,28-01-2025,Rahul,rahul12@gmail.com,9323308727,Hyderabad,Telangana,Table,Furniture,NULL,499,15,COD,Delivered,01-02-2025
+ORD1457,18-03-2025,Amit,amit81@gmail.com,9472356185,Chennai,Tamil Nadu,Chair,Furniture,,499,0,NetBanking,Returned,25-03-2025
+ORD1458,30-01-2025,Neha,neha29@gmail.com,9393847145,Chennai,Tamil Nadu,Lamp,Home,4,1999,15,COD,Returned,05-02-2025
+ORD1459,11-04-2025,Manish,manish40@gmail.com,9565436656,Chennai,Tamil Nadu,Shoes,Fashion,5,999,10,UPI,Delivered,13-04-2025
+ORD1460,11-05-2025,Priya,priya83@gmail.com,9223104450,Jaipur,Rajasthan,Mouse,Electronics,1,1499,10,COD,Pending,16-05-2025
+ORD1461,30-04-2025,Sneha,sneha72@gmail.com,9333499573,Pune,Maharashtra,Watch,Fashion,4,1999,10,UPI,Delivered,06-05-2025
+ORD1462,18-04-2025,Anjali,anjali42@gmail.com,N/A,Delhi,Delhi,Chair,Furniture,3,,0,NetBanking,Pending,20-04-2025
+ORD1463,18-01-2025,Kavita,kavita93@gmail.com,9185649391,Ahmedabad,Gujarat,Chair,Furniture,4,9999,0,NetBanking,Pending,
+ORD1464,13-01-2025,Amit,amit42@gmail.com,9194507238,Bengaluru,Karnataka,Lamp,Home,1,499,,UPI,Cancelled,21-01-2025
+ORD1465,11-03-2025,Suresh,suresh59@gmail.com,9727205133,Hyderabad,Telangana,Lamp,Home,5,1999,10,Wallet,Returned,N/A
+ORD1466,17-03-2025,Sneha,sneha32@gmail.com,9183769826,Pune,Maharashtra,Chair,Furniture,4,999,10,NetBanking,Cancelled,23-03-2025
+ORD1467,27-04-2025,Kavita,kavita17@gmail.com,9766233236,Ahmedabad,Gujarat,Watch,Fashion,2,4999,5,UPI,Pending,06-05-2025
+ORD1468,17-02-2025,Anjali,anjali58@gmail.com,9480562915,Hyderabad,Telangana,Table,Furniture,1,1499,NULL,Wallet,Returned,25-02-2025
+ORD1469,15-02-2025,Karan,karan67@gmail.com,9219274240,Bengaluru,Karnataka,Backpack,Fashion,1,1499,20,Wallet,Delivered,20-02-2025
+ORD1470,27-06-2025,Vikas,vikas27@gmail.com,9888000093,Delhi,Delhi,Backpack,Fashion,3,9999,10,Card,Returned,06-07-2025
+ORD1471,06-02-2025,Arjun,arjun43gmail.com,9182653501,Jaipur,Rajasthan,Backpack,Fashion,4,1999,15,UPI,Cancelled,16-02-2025
+ORD1472,09-05-2025,Amit,amit13@gmail.com,9889001603,Lucknow,UP,Headphones,Electronics,4,NULL,10,NetBanking,Delivered,19-05-2025
+ORD1473,13-06-2025,Priya,priya85@gmail.com,N/A,Kolkata,West Bengal,Shoes,Fashion,1,1999,10,NetBanking,Delivered,23-06-2025
+ORD1474,14-02-2025,Arjun,arjun43@gmail.com,9432133365,Bengaluru,Karnataka,Shoes,Fashion,1,1999,10,UPI,Delivered,18-02-2025
+ORD1475,30-04-2025,Karan,karan80@gmail.com,9169381431,,Maharashtra,Bottle,Home,1,NULL,15,UPI,Pending,07-05-2025
+ORD1476,14-03-2025,Karan,karan99@gmail.com,9253163103,Bengaluru,Karnataka,Bottle,Home,4,999,15,UPI,Cancelled,20-03-2025
+ORD1477,14-02-2025,Arjun,arjun75@gmail.com,9547011930,Ahmedabad,Gujarat,Bottle,Home,4,1999,15,NetBanking,Delivered,24-02-2025
+ORD1478,25-06-2025,Anjali,anjali60@gmail.com,N/A,Ahmedabad,Gujarat,Watch,Fashion,5,999,10,NetBanking,Cancelled,
+ORD1479,11-04-2025,arjun,arjun98@gmail.com,,Delhi,Delhi,Watch,Fashion,1,4999,10,UPI,Pending,21-04-2025
+ORD1480,06-02-2025,Anjali,anjali87@gmail.com,9872172887,Delhi,Delhi,Laptop,Electronics,-1,NULL,0,Card,Returned,N/A
+ORD1481,07-01-2025,Anjali,anjali16@gmail.com,9352251857,Ahmedabad,Gujarat,Headphones,Electronics,5,N/A,,,Returned,12-01-2025
+ORD1482,13-02-2025,Divya,divya61@gmail.com,9732180317,Chennai,Tamil Nadu,Table,Furniture,1,1999,,UPI,Delivered,
+ORD1483,19-03-2025,Arjun,arjun80@gmail.com,9249576019,Chennai,Tamil Nadu,Chair,Furniture,3,4999,20,UPI,Returned,26-03-2025
+ORD1484,17-06-2025,Sneha,sneha18@gmail.com,9522977752,Pune,Maharashtra,Table,Furniture,5,4999,20,NetBanking,Cancelled,24-06-2025
+ORD1485,31-05-2025,Sneha,N/A,9348790611,Pune,Maharashtra,Headphones,Electronics,2,9999,0,Card,Delivered,08-06-2025
+ORD1486,17-01-2025,Rahul,rahul96@gmail.com,9131631847,Jaipur,Rajasthan,Table,Furniture,-1,4999,10,COD,Returned,21-01-2025
+ORD1487,22-04-2025,Manish,manish12@gmail.com,9318548994,Delhi,Delhi,Shoes,Fashion,5,499,20,Card,Delivered,29-04-2025
+ORD1488,08-06-2025,Kavita,kavita9@gmail.com,9711122760,Pune,Maharashtra,Watch,Fashion,-1,4999,0,COD,Cancelled,15-06-2025
+ORD1489,18-01-2025,Amit,amit10@gmail.com,9756321848,Ahmedabad,Gujarat,Lamp,Home,1,1499,0,COD,Returned,20-01-2025
+ORD1490,05-02-2025,Kavita,kavita97@gmail.com,9178288557,Kolkata,West Bengal,Chair,Furniture,1,4999,0,Wallet,Returned,07-02-2025
+ORD1491,27-01-2025,Karan,karan45@gmail.com,9344550216,Delhi,Delhi,Laptop,Electronics,4,9999,N/A,Wallet,Delivered,04-02-2025
+ORD1492,29-06-2025,Amit,amit16@gmail.com,9307925415,Lucknow,UP,Laptop,Electronics,NULL,NULL,20,UPI,Returned,02-07-2025
+ORD1493,15-01-2025,Amit,amit41@gmail.com,9413975774,Jaipur,Rajasthan,Watch,Fashion,1,4999,10,Card,Delivered,22-01-2025
+ORD1494,22-05-2025,Arjun,arjun35@gmail.com,9472196982,Hyderabad,Telangana,Bottle,Home,NULL,4999,20,COD,Returned,
+ORD1495,02-03-2025,Arjun,arjun15gmail.com,9390230887,Mumbai,Maharashtra,Watch,Fashion,N/A,1999,15,UPI,Returned,06-03-2025
+ORD1496,18-06-2025,Neha,neha5@gmail.com,N/A,Kolkata,West Bengal,Bottle,Home,5,499,20,Wallet,Pending,28-06-2025
+ORD1497,10-04-2025,Suresh,suresh69@gmail.com,9657178442,Mumbai,Maharashtra,Laptop,Electronics,-1,NULL,10,Card,Cancelled,18-04-2025
+ORD1498,10-01-2025,Sneha,sneha33@gmail.com,9233472999,Mumbai,Maharashtra,Bottle,Home,4,1999,N/A,N/A,Cancelled,20-01-2025
+ORD1499,25-02-2025,Pooja,pooja36@gmail.com,9572918333,Jaipur,Rajasthan,Bottle,Home,2,999,,UPI,Returned,27-02-2025
+ORD1500,17-02-2025,Kavita,kavita41@gmail.com,,Mumbai,N/A,Shoes,Fashion,1,1499,NULL,UPI,Pending,24-02-2025
+ORD1501,27-05-2025,Kavita,kavita10@gmail.com,9450620232,Kolkata,West Bengal,Table,Furniture,3,1499,5,COD,Returned,29-05-2025
+ORD1502,28-01-2025,Manish,manish92@gmail.com,9469423819,Bengaluru,Karnataka,Mouse,Electronics,1,999,20,Wallet,Pending,07-02-2025
+ORD1503,14-01-2025,Arjun,arjun57@gmail.com,9362024137,Lucknow,UP,Shoes,Fashion,3,499,15,Wallet,Cancelled,
+ORD1504,24-05-2025,Suresh,suresh62@gmail.com,9711326587,Jaipur,Rajasthan,Table,Furniture,2,1499,0,Wallet,Returned,29-05-2025
+ORD1505,16-02-2025,Neha,neha54@gmail.com,9897633403,Pune,Maharashtra,Table,Furniture,N/A,499,,Wallet,Delivered,24-02-2025
+ORD1506,28-06-2025,Divya,divya44@gmail.com,9762100986,Pune,Maharashtra,Shoes,Fashion,4,9999,10,Card,Returned,08-07-2025
+ORD1507,22-01-2025,Neha,neha48@gmail.com,9289754082,Ahmedabad,Gujarat,Watch,Fashion,4,4999,20,Wallet,Cancelled,29-01-2025
+ORD1508,15-02-2025,Neha,neha95@gmail.com,9398775349,Kolkata,West Bengal,Shoes,Fashion,1,1999,5,COD,Pending,21-02-2025
+ORD1509,06-02-2025,Karan,karan97@gmail.com,N/A,Ahmedabad,Gujarat,Headphones,Electronics,1,1499,20,Wallet,Returned,12-02-2025
+ORD1510,29-01-2025,Suresh,suresh57@gmail.com,9246907242,Mumbai,Maharashtra,Shoes,Fashion,2,1499,,Wallet,Pending,05-02-2025
+ORD1511,10-01-2025,Suresh,suresh67@gmail.com,9772249140,Delhi,Delhi,Laptop,Electronics,-1,999,10,Wallet,Returned,16-01-2025
+ORD1512,03-02-2025,Suresh,suresh67@gmail.com,N/A,Pune,Maharashtra,Mouse,Electronics,N/A,4999,20,COD,Delivered,07-02-2025
+ORD1513,18-03-2025,Suresh,suresh63@gmail.com,9683485601,Chennai,Tamil Nadu,Bottle,Home,4,9999,5,COD,Pending,26-03-2025
+ORD1514,30-06-2025,Suresh,suresh63@gmail.com,N/A,Mumbai,Maharashtra,Table,Furniture,NULL,1499,15,Wallet,Delivered,02-07-2025
+ORD1515,10-03-2025,Vikas,vikas6@gmail.com,9278815751,Ahmedabad,Gujarat,Backpack,Fashion,2,499,0,UPI,Cancelled,20-03-2025
+ORD1516,17-01-2025,Karan,karan69@gmail.com,9870753896,Bengaluru,Karnataka,Shoes,Fashion,2,999,0,NetBanking,Pending,26-01-2025
+ORD1517,11-01-2025,rahul,rahul81@gmail.com,9232760474,Hyderabad,Telangana,Bottle,Home,1,NULL,15,,Returned,N/A
+ORD1518,31-05-2025,Vikas,vikas40@gmail.com,9424435363,Mumbai,Maharashtra,Backpack,Fashion,3,999,20,COD,Returned,09-06-2025
+ORD1519,11-04-2025,Manish,manish14@gmail.com,N/A,Bengaluru,Karnataka,Watch,Fashion,3,,0,Card,Returned,20-04-2025
+ORD1520,01-06-2025,Amit,amit61@gmail.com,9163278782,Chennai,Tamil Nadu,Shoes,Fashion,1,4999,0,Card,Delivered,08-06-2025
+ORD1521,16-06-2025,Anjali,anjali66@gmail.com,9212790003,Hyderabad,Telangana,Chair,Furniture,,999,0,N/A,Delivered,26-06-2025
+ORD1522,05-05-2025,Kavita,kavita52gmail.com,9415920240,Mumbai,Maharashtra,Shoes,Fashion,2,,5,COD,Cancelled,10-05-2025
+ORD1523,26-03-2025,Divya,divya18@gmail.com,9441114921,Hyderabad,Telangana,Chair,Furniture,2,499,10,NetBanking,Delivered,29-03-2025
+ORD1524,31-03-2025,Suresh,suresh81gmail.com,9405144085,Hyderabad,Telangana,Backpack,Fashion,3,9999,0,UPI,Returned,06-04-2025
+ORD1525,25-05-2025,Manish,manish83@gmail.com,9735837671,Kolkata,West Bengal,Backpack,Fashion,4,499,5,NetBanking,Returned,03-06-2025
+ORD1526,01-01-2025,Suresh,suresh18@gmail.com,9451209528,Mumbai,Maharashtra,Lamp,Home,4,1499,20,UPI,Returned,07-01-2025
+ORD1527,06-02-2025,Karan,karan89@gmail.com,9567521545,Lucknow,UP,Headphones,Electronics,3,999,5,Card,Pending,13-02-2025
+ORD1528,15-05-2025,Pooja,pooja13@gmail.com,9113952742,Kolkata,West Bengal,Headphones,Electronics,3,499,0,Wallet,Delivered,24-05-2025
+ORD1529,15-06-2025,Manish,manish48gmail.com,9264488389,Jaipur,Rajasthan,Table,Furniture,1,NULL,0,NetBanking,Cancelled,20-06-2025
+ORD1530,17-06-2025,Neha,neha87@gmail.com,9730122695,Lucknow,UP,Table,Furniture,1,NULL,20,COD,Pending,19-06-2025
+ORD1531,12-03-2025,Divya,divya23@gmail.com,9434110361,Mumbai,Maharashtra,Headphones,Electronics,1,1999,NULL,Card,Pending,14-03-2025
+ORD1532,13-02-2025,Vikas,vikas59@gmail.com,9999052967,Bengaluru,Karnataka,Bottle,Home,N/A,999,20,Card,Returned,18-02-2025
+ORD1533,15-02-2025,Rahul,rahul34@gmail.com,9929326555,Ahmedabad,Gujarat,Mouse,Electronics,N/A,1999,,Wallet,Cancelled,21-02-2025
+ORD1534,23-02-2025,Karan,karan96@gmail.com,9377255013,Bengaluru,Karnataka,Watch,Fashion,2,1999,10,NetBanking,Pending,26-02-2025
+ORD1535,11-06-2025,suresh,suresh54@gmail.com,9300909460,Lucknow,UP,Mouse,Electronics,4,1999,15,Wallet,Returned,18-06-2025
+ORD1536,03-06-2025,Arjun,arjun6@gmail.com,9644344970,Pune,Maharashtra,Backpack,Fashion,1,999,20,NetBanking,Returned,07-06-2025
+ORD1537,03-02-2025,Manish,manish12@gmail.com,9592539893,Hyderabad,N/A,Mouse,Electronics,2,499,5,Card,Returned,10-02-2025
+ORD1538,02-01-2025,Sneha,sneha71@gmail.com,9817728605,Hyderabad,Telangana,Watch,Fashion,3,999,10,Wallet,Delivered,09-01-2025
+ORD1539,06-05-2025,pooja,pooja78@gmail.com,9638434202,Delhi,Delhi,Watch,Fashion,2,499,15,Wallet,Returned,12-05-2025
+ORD1540,21-03-2025,Kavita,kavita34@gmail.com,9832656759,Ahmedabad,Gujarat,Watch,Fashion,1,1999,0,Card,Delivered,23-03-2025
+ORD1541,05-05-2025,Arjun,arjun99@gmail.com,9224509405,Kolkata,West Bengal,Lamp,Home,4,4999,0,Wallet,Delivered,08-05-2025
+ORD1542,08-02-2025,Suresh,suresh34@gmail.com,9588541107,Hyderabad,Telangana,Watch,Fashion,4,4999,10,COD,Pending,12-02-2025
+ORD1543,17-03-2025,Neha,neha39@gmail.com,9139312208,Ahmedabad,Gujarat,Watch,Fashion,2,9999,10,Wallet,Returned,27-03-2025
+ORD1544,26-05-2025,Rohit,rohit5@gmail.com,9208579695,Hyderabad,Telangana,Shoes,Fashion,3,499,10,UPI,Delivered,31-05-2025
+ORD1545,27-05-2025,Rahul,rahul70@gmail.com,9501833262,Kolkata,West Bengal,Table,Furniture,2,9999,N/A,Card,Cancelled,04-06-2025
+ORD1546,23-02-2025,Priya,priya36@gmail.com,9441621052,Pune,N/A,Shoes,Fashion,5,9999,15,NetBanking,Cancelled,04-03-2025
+ORD1547,23-05-2025,Sneha,sneha57@gmail.com,9671488738,Jaipur,Rajasthan,Chair,Furniture,5,9999,10,NetBanking,Cancelled,30-05-2025
+ORD1548,26-04-2025,Neha,neha75@gmail.com,9921348247,Delhi,Delhi,Headphones,Electronics,4,999,0,Card,Returned,02-05-2025
+ORD1549,15-02-2025,Manish,manish95@gmail.com,9333810072,Hyderabad,Telangana,Shoes,Fashion,3,4999,15,Wallet,Cancelled,24-02-2025
+ORD1550,10-02-2025,Amit,amit1@gmail.com,9284974223,Pune,Maharashtra,Table,Furniture,1,999,20,NetBanking,Delivered,17-02-2025
+ORD1551,06-06-2025,Pooja,pooja88@gmail.com,9948127045,Hyderabad,Telangana,Mouse,Electronics,2,9999,10,UPI,Pending,15-06-2025
+ORD1552,28-04-2025,Pooja,pooja31@gmail.com,9219354239,Kolkata,West Bengal,Mouse,Electronics,1,NULL,N/A,NetBanking,Delivered,01-05-2025
+ORD1553,17-04-2025,Suresh,suresh16@gmail.com,9867472238,Delhi,Delhi,Chair,Furniture,4,9999,10,NetBanking,Delivered,20-04-2025
+ORD1554,27-01-2025,Rahul,rahul75@gmail.com,9543340540,Lucknow,UP,Headphones,Electronics,1,9999,N/A,Wallet,Returned,03-02-2025
+ORD1555,17-03-2025,Sneha,sneha90@gmail.com,N/A,Jaipur,Rajasthan,Laptop,Electronics,5,1499,5,COD,Delivered,23-03-2025
+ORD1556,09-02-2025,Divya,divya78@gmail.com,9130069819,Bengaluru,Karnataka,Chair,Furniture,5,4999,20,COD,Returned,19-02-2025
+ORD1557,22-03-2025,Priya,priya63@gmail.com,9619689345,,Telangana,Shoes,Fashion,2,1499,0,COD,Delivered,24-03-2025
+ORD1558,15-05-2025,Divya,divya86@gmail.com,9644834323,Pune,Maharashtra,Lamp,Home,1,4999,10,Card,Returned,24-05-2025
+ORD1559,15-02-2025,Pooja,pooja36@gmail.com,9168363995,Jaipur,Rajasthan,Laptop,Electronics,5,499,0,UPI,Returned,24-02-2025
+ORD1560,22-01-2025,Rohit,rohit28@gmail.com,N/A,Hyderabad,Telangana,Headphones,Electronics,2,9999,15,COD,Delivered,31-01-2025
+ORD1561,11-06-2025,Karan,karan37@gmail.com,9367385338,Lucknow,UP,Bottle,Home,1,999,10,NetBanking,Delivered,15-06-2025
+ORD1562,17-01-2025,Arjun,arjun57@gmail.com,9307871584,Pune,Maharashtra,Lamp,Home,5,9999,20,Card,Cancelled,25-01-2025
+ORD1563,13-02-2025,Pooja,pooja42@gmail.com,9946912399,Hyderabad,Telangana,Bottle,Home,3,1499,10,COD,Delivered,21-02-2025
+ORD1564,17-04-2025,Priya,priya53@gmail.com,9923612160,,Maharashtra,Laptop,Electronics,3,1499,N/A,Wallet,Cancelled,22-04-2025
+ORD1565,25-02-2025,Anjali,anjali14@gmail.com,9874451303,Kolkata,West Bengal,Chair,Furniture,4,9999,10,NetBanking,Delivered,
+ORD1566,15-01-2025,Rahul,rahul57@gmail.com,9905119762,Pune,Maharashtra,Table,Furniture,2,4999,0,COD,Cancelled,21-01-2025
+ORD1567,26-06-2025,Manish,manish90@gmail.com,9929683513,Chennai,Tamil Nadu,Shoes,Fashion,4,999,10,UPI,Returned,04-07-2025
+ORD1568,20-04-2025,Anjali,anjali68@gmail.com,9707431423,Hyderabad,Telangana,Shoes,Fashion,4,1499,0,NetBanking,Pending,30-04-2025
+ORD1569,23-01-2025,Anjali,anjali25@gmail.com,9397281439,Chennai,Tamil Nadu,Mouse,Electronics,1,4999,20,Wallet,Pending,29-01-2025
+ORD1570,02-01-2025,priya,priya29@gmail.com,9727469465,Lucknow,UP,Laptop,Electronics,5,9999,5,Card,Returned,05-01-2025
+ORD1571,07-01-2025,kavita,kavita17@gmail.com,9438589714,Bengaluru,Karnataka,Mouse,Electronics,3,999,0,Wallet,Pending,15-01-2025
+ORD1572,07-01-2025,Divya,divya27@gmail.com,9320795960,Hyderabad,Telangana,Mouse,Electronics,5,499,5,Wallet,Cancelled,14-01-2025
+ORD1573,17-04-2025,Rohit,rohit47@gmail.com,9117336060,Delhi,Delhi,Watch,Fashion,3,1999,10,UPI,Delivered,19-04-2025
+ORD1574,12-03-2025,Suresh,suresh19@gmail.com,N/A,Ahmedabad,Gujarat,Chair,Furniture,NULL,9999,10,Card,Delivered,22-03-2025
+ORD1575,08-02-2025,Manish,manish47@gmail.com,9634246035,Bengaluru,Karnataka,Bottle,Home,1,1499,N/A,Card,Delivered,
+ORD1576,07-04-2025,Divya,divya21@gmail.com,9550845807,Pune,Maharashtra,Table,Furniture,5,4999,0,Wallet,Cancelled,17-04-2025
+ORD1577,04-04-2025,Arjun,arjun62@gmail.com,9235112134,Bengaluru,Karnataka,Mouse,Electronics,1,9999,20,Card,Cancelled,10-04-2025
+ORD1578,26-03-2025,Anjali,anjali67@gmail.com,9241419420,Lucknow,UP,Backpack,Fashion,1,1999,5,UPI,Returned,31-03-2025
+ORD1579,11-02-2025,Neha,neha62@gmail.com,9719765375,Hyderabad,Telangana,Backpack,Fashion,4,N/A,20,COD,Returned,20-02-2025
+ORD1580,21-05-2025,Rohit,rohit44@gmail.com,9557966476,Delhi,Delhi,Laptop,Electronics,1,N/A,5,COD,Delivered,24-05-2025
+ORD1581,10-05-2025,Kavita,kavita66@gmail.com,9117952150,Bengaluru,Karnataka,Backpack,Fashion,5,4999,N/A,NetBanking,Returned,20-05-2025
+ORD1582,12-02-2025,Rohit,rohit82@gmail.com,9906491970,Jaipur,Rajasthan,Table,Furniture,3,NULL,15,NetBanking,Delivered,21-02-2025
+ORD1583,24-03-2025,rahul,rahul33@gmail.com,9887547201,Kolkata,West Bengal,Table,Furniture,-1,999,5,Card,Delivered,29-03-2025
+ORD1584,05-03-2025,Rohit,rohit36@gmail.com,9729137255,Jaipur,Rajasthan,Bottle,Home,1,4999,0,NetBanking,Delivered,14-03-2025
+ORD1585,18-03-2025,Karan,karan59@gmail.com,9873101432,Lucknow,UP,Chair,Furniture,3,N/A,20,Wallet,Cancelled,21-03-2025
+ORD1586,23-01-2025,Pooja,pooja47@gmail.com,9853336237,Hyderabad,Telangana,Bottle,Home,3,9999,15,COD,Cancelled,N/A
+ORD1587,26-01-2025,Anjali,anjali64@gmail.com,9938508532,Chennai,Tamil Nadu,Table,Furniture,4,NULL,NULL,UPI,Pending,31-01-2025
+ORD1588,03-04-2025,Divya,divya54@gmail.com,N/A,Chennai,Tamil Nadu,Lamp,Home,N/A,9999,15,UPI,Returned,05-04-2025
+ORD1589,11-06-2025,Rohit,rohit53@gmail.com,9372208827,Lucknow,UP,Laptop,Electronics,1,9999,10,Card,Returned,21-06-2025
+ORD1590,15-06-2025,Priya,priya23@gmail.com,9761857388,Ahmedabad,Gujarat,Laptop,Electronics,3,N/A,15,Wallet,Returned,20-06-2025
+ORD1591,09-03-2025,Anjali,anjali57@gmail.com,9446560674,Delhi,Delhi,Lamp,Home,5,4999,15,UPI,Returned,N/A
+ORD1592,03-06-2025,Arjun,arjun34@gmail.com,9242842323,Hyderabad,Telangana,Bottle,Home,1,999,0,Card,Cancelled,
+ORD1593,27-02-2025,Vikas,vikas29@gmail.com,9418679207,Bengaluru,Karnataka,Headphones,Electronics,4,4999,5,NetBanking,Delivered,07-03-2025
+ORD1594,08-03-2025,Sneha,sneha34@gmail.com,9352013447,Lucknow,UP,Mouse,Electronics,2,4999,,NetBanking,Delivered,11-03-2025
+ORD1595,04-06-2025,Sneha,sneha83@gmail.com,9388979831,Kolkata,West Bengal,Headphones,Electronics,4,NULL,0,NetBanking,Pending,13-06-2025
+ORD1596,30-06-2025,Arjun,arjun93@gmail.com,9129610544,Kolkata,West Bengal,Mouse,Electronics,2,1499,10,NetBanking,Delivered,10-07-2025
+ORD1597,24-06-2025,kavita,kavita79@gmail.com,9931742876,Pune,Maharashtra,Mouse,Electronics,2,999,0,Wallet,Pending,27-06-2025
+ORD1598,14-04-2025,Arjun,arjun53@gmail.com,9296483585,Pune,Maharashtra,Table,Furniture,4,NULL,5,UPI,Cancelled,17-04-2025
+ORD1599,15-05-2025,Suresh,suresh72@gmail.com,9668139316,,Delhi,Chair,Furniture,5,499,5,Wallet,Returned,22-05-2025
+ORD1600,25-01-2025,Suresh,suresh48@gmail.com,9928911088,Jaipur,Rajasthan,Headphones,Electronics,N/A,NULL,0,COD,Cancelled,N/A
+ORD1601,24-06-2025,Karan,karan13@gmail.com,9462276937,Chennai,Tamil Nadu,Table,Furniture,1,499,10,Wallet,Returned,26-06-2025
+ORD1602,02-04-2025,Suresh,suresh85@gmail.com,9658178034,Pune,Maharashtra,Lamp,Home,5,4999,10,Wallet,Returned,10-04-2025
+ORD1603,14-04-2025,Rohit,rohit63@gmail.com,9428455028,Chennai,Tamil Nadu,Chair,Furniture,1,499,20,NetBanking,Returned,16-04-2025
+ORD1604,17-05-2025,Rahul,rahul46@gmail.com,9565793566,Ahmedabad,Gujarat,Shoes,Fashion,1,499,5,COD,Pending,26-05-2025
+ORD1605,22-02-2025,pooja,pooja49@gmail.com,9105088230,Bengaluru,Karnataka,Shoes,Fashion,4,1499,15,N/A,Returned,28-02-2025
+ORD1606,19-04-2025,Divya,divya81@gmail.com,9392718059,Hyderabad,Telangana,Table,Furniture,2,1999,0,Wallet,Pending,28-04-2025
+ORD1607,02-02-2025,Vikas,vikas15@gmail.com,9296879759,Ahmedabad,Gujarat,Bottle,Home,4,1499,20,UPI,Delivered,07-02-2025
+ORD1608,23-01-2025,Anjali,anjali67@gmail.com,9345505787,Delhi,Delhi,Watch,Fashion,5,9999,,UPI,Returned,30-01-2025
+ORD1609,12-01-2025,Amit,amit33@gmail.com,9791634879,Delhi,Delhi,Bottle,Home,2,999,15,,Delivered,
+ORD1610,04-03-2025,Rahul,rahul19@gmail.com,9169934255,Hyderabad,N/A,Mouse,Electronics,3,999,5,,Pending,12-03-2025
+ORD1611,26-05-2025,Vikas,vikas5@gmail.com,9611560925,Kolkata,West Bengal,Backpack,Fashion,2,4999,15,Card,Delivered,02-06-2025
+ORD1612,27-02-2025,Arjun,arjun50@gmail.com,9122481067,Hyderabad,Telangana,Headphones,Electronics,5,1999,,Card,Delivered,07-03-2025
+ORD1613,28-04-2025,Anjali,anjali60@gmail.com,9876645741,Ahmedabad,Gujarat,Laptop,Electronics,5,1999,15,COD,Returned,07-05-2025
+ORD1614,28-01-2025,Anjali,anjali80@gmail.com,9268276118,Hyderabad,Telangana,Headphones,Electronics,N/A,4999,10,NetBanking,Returned,02-02-2025
+ORD1615,08-02-2025,Anjali,anjali95@gmail.com,9919686587,Kolkata,West Bengal,Chair,Furniture,1,NULL,N/A,UPI,Cancelled,15-02-2025
+ORD1616,02-04-2025,Amit,amit40@gmail.com,9726473076,Chennai,Tamil Nadu,Bottle,Home,5,999,0,NetBanking,Delivered,12-04-2025
+ORD1617,10-06-2025,Rahul,rahul32@gmail.com,9577711913,Pune,Maharashtra,Table,Furniture,4,499,10,NetBanking,Returned,12-06-2025
+ORD1618,06-05-2025,Pooja,pooja44@gmail.com,,Jaipur,Rajasthan,Mouse,Electronics,-1,9999,10,UPI,Cancelled,15-05-2025
+ORD1619,05-01-2025,Pooja,pooja22@gmail.com,9658809180,Delhi,Delhi,Chair,Furniture,3,1999,10,Wallet,Pending,07-01-2025
+ORD1620,03-02-2025,Suresh,suresh95@gmail.com,9604788545,Hyderabad,Telangana,Bottle,Home,3,4999,15,COD,Returned,09-02-2025
+ORD1621,22-05-2025,Rahul,rahul58@gmail.com,9442109092,Ahmedabad,Gujarat,Mouse,Electronics,1,999,5,Card,Pending,24-05-2025
+ORD1622,04-01-2025,Sneha,sneha80@gmail.com,9594740501,Lucknow,UP,Watch,Fashion,N/A,,0,UPI,Pending,09-01-2025
+ORD1623,23-02-2025,Rohit,rohit81@gmail.com,9631824733,Kolkata,West Bengal,Backpack,Fashion,1,4999,N/A,Card,Cancelled,05-03-2025
+ORD1624,28-05-2025,Divya,divya98@gmail.com,9344507704,Jaipur,Rajasthan,Bottle,Home,5,999,10,NetBanking,Pending,03-06-2025
+ORD1625,14-03-2025,Rohit,rohit64@gmail.com,9978002461,Hyderabad,Telangana,Headphones,Electronics,N/A,499,10,NetBanking,Pending,21-03-2025
+ORD1626,26-04-2025,Manish,manish64@gmail.com,9899904758,Bengaluru,Karnataka,Shoes,Fashion,4,1999,15,Card,Delivered,28-04-2025
+ORD1627,05-02-2025,Priya,priya81@gmail.com,9977681712,Jaipur,Rajasthan,Laptop,Electronics,NULL,999,5,,Delivered,15-02-2025
+ORD1628,13-03-2025,Anjali,anjali64@gmail.com,9814885719,Delhi,Delhi,Shoes,Fashion,5,999,15,Wallet,Delivered,
+ORD1629,20-03-2025,Sneha,sneha88@gmail.com,9668693102,Mumbai,Maharashtra,Mouse,Electronics,4,NULL,15,COD,Returned,27-03-2025
+ORD1630,12-06-2025,Anjali,anjali72@gmail.com,9236507849,Lucknow,UP,Laptop,Electronics,5,999,15,COD,Pending,16-06-2025
+ORD1631,09-06-2025,Karan,karan78@gmail.com,9171860648,Chennai,Tamil Nadu,Bottle,Home,3,499,5,COD,Cancelled,18-06-2025
+ORD1632,24-05-2025,Rahul,rahul63@gmail.com,9984909762,Bengaluru,Karnataka,Watch,Fashion,1,999,20,Wallet,Delivered,26-05-2025
+ORD1633,18-03-2025,Amit,amit4@gmail.com,9599224960,Jaipur,Rajasthan,Mouse,Electronics,3,N/A,10,NetBanking,Delivered,22-03-2025
+ORD1634,24-03-2025,Rohit,rohit42@gmail.com,9873632320,Hyderabad,Telangana,Shoes,Fashion,3,499,10,NetBanking,Pending,26-03-2025
+ORD1635,03-02-2025,Suresh,suresh20@gmail.com,9198633286,Lucknow,UP,Table,Furniture,1,4999,N/A,Wallet,Returned,06-02-2025
+ORD1636,23-02-2025,Rohit,rohit34@gmail.com,9126011615,Delhi,Delhi,Headphones,Electronics,N/A,999,5,COD,Delivered,03-03-2025
+ORD1637,05-01-2025,Rahul,rahul86@gmail.com,,Bengaluru,Karnataka,Backpack,Fashion,3,4999,20,Card,Delivered,15-01-2025
+ORD1638,02-01-2025,Divya,divya35@gmail.com,9316451229,Kolkata,West Bengal,Bottle,Home,3,1999,20,Card,Returned,10-01-2025
+ORD1639,28-01-2025,Kavita,kavita98@gmail.com,9823923536,Bengaluru,Karnataka,Shoes,Fashion,2,1499,0,Card,Returned,02-02-2025
+ORD1640,08-05-2025,Priya,priya59@gmail.com,9627939807,Chennai,Tamil Nadu,Laptop,Electronics,NULL,N/A,N/A,N/A,Pending,14-05-2025
+ORD1641,01-01-2025,Priya,priya21@gmail.com,9554370671,Lucknow,UP,Chair,Furniture,1,1499,,Card,Pending,03-01-2025
+ORD1642,02-05-2025,Rohit,rohit31@gmail.com,9393275999,Mumbai,Maharashtra,Watch,Fashion,2,1999,0,N/A,Delivered,10-05-2025
+ORD1643,14-02-2025,Pooja,pooja85@gmail.com,9402331987,Chennai,Tamil Nadu,Bottle,Home,2,1999,0,Wallet,Delivered,16-02-2025
+ORD1644,15-03-2025,Pooja,pooja61@gmail.com,9879749812,Ahmedabad,Gujarat,Shoes,Fashion,5,1999,10,Wallet,Delivered,23-03-2025
+ORD1645,23-01-2025,Suresh,suresh46@gmail.com,9830507008,Jaipur,Rajasthan,Mouse,Electronics,5,9999,,Card,Returned,31-01-2025
+ORD1646,21-01-2025,Suresh,suresh65@gmail.com,9373500468,Ahmedabad,Gujarat,Laptop,Electronics,3,1499,10,Wallet,Delivered,28-01-2025
+ORD1647,15-04-2025,Rohit,rohit83@gmail.com,9302219015,Delhi,Delhi,Watch,Fashion,1,1499,15,Card,Pending,20-04-2025
+ORD1648,07-01-2025,Rahul,rahul24@gmail.com,,Chennai,Tamil Nadu,Shoes,Fashion,1,1499,10,Wallet,Delivered,09-01-2025
+ORD1649,23-06-2025,Neha,neha45@gmail.com,9512054081,Ahmedabad,Gujarat,Backpack,Fashion,3,9999,0,Wallet,Pending,03-07-2025
+ORD1650,24-01-2025,Divya,divya81@gmail.com,9359178336,Kolkata,West Bengal,Bottle,Home,4,1999,NULL,NetBanking,Pending,02-02-2025
+ORD1651,18-01-2025,Anjali,anjali73@gmail.com,9152307202,Mumbai,Maharashtra,Headphones,Electronics,,999,N/A,Wallet,Pending,21-01-2025
+ORD1652,20-02-2025,vikas,vikas96@gmail.com,9147110078,Mumbai,Maharashtra,Backpack,Fashion,2,9999,0,Card,Returned,22-02-2025
+ORD1653,23-04-2025,Manish,manish3@gmail.com,9683562180,Pune,Maharashtra,Table,Furniture,4,NULL,NULL,COD,Delivered,28-04-2025
+ORD1654,05-02-2025,Amit,amit24@gmail.com,9500845931,Ahmedabad,Gujarat,Mouse,Electronics,1,999,10,Wallet,Pending,15-02-2025
+ORD1655,04-01-2025,Arjun,arjun68gmail.com,9247168982,Lucknow,UP,Laptop,Electronics,4,999,NULL,NetBanking,Pending,08-01-2025
+ORD1656,11-05-2025,Manish,manish66@gmail.com,9773172705,Hyderabad,Telangana,Laptop,Electronics,4,NULL,10,UPI,Returned,18-05-2025
+ORD1657,11-04-2025,Kavita,kavita96@gmail.com,9647122228,Hyderabad,Telangana,Mouse,Electronics,5,499,0,NetBanking,Pending,15-04-2025
+ORD1658,14-06-2025,Rahul,rahul60@gmail.com,9997996563,Ahmedabad,Gujarat,Headphones,Electronics,4,9999,20,NetBanking,Returned,17-06-2025
+ORD1659,27-06-2025,Sneha,sneha79@gmail.com,9391253759,Mumbai,Maharashtra,Shoes,Fashion,5,1499,10,Wallet,Cancelled,05-07-2025
+ORD1660,21-06-2025,Manish,manish18@gmail.com,9836565054,Lucknow,UP,Laptop,Electronics,5,499,10,Card,Cancelled,30-06-2025
+ORD1661,06-04-2025,Anjali,anjali73@gmail.com,9177363365,Mumbai,Maharashtra,Lamp,Home,1,NULL,10,Wallet,Cancelled,14-04-2025
+ORD1662,20-02-2025,Priya,priya63@gmail.com,9228252853,Jaipur,Rajasthan,Chair,Furniture,N/A,NULL,NULL,Card,Pending,28-02-2025
+ORD1663,22-02-2025,Arjun,arjun2@gmail.com,9405144652,Hyderabad,Telangana,Backpack,Fashion,3,1499,5,,Cancelled,26-02-2025
+ORD1664,09-04-2025,pooja,pooja21@gmail.com,9389619473,Chennai,Tamil Nadu,Table,Furniture,4,999,10,Card,Cancelled,17-04-2025
+ORD1665,25-04-2025,Rohit,rohit53@gmail.com,9512827443,Kolkata,West Bengal,Bottle,Home,4,4999,0,NetBanking,Delivered,30-04-2025
+ORD1666,06-04-2025,Rohit,rohit90@gmail.com,9333998798,Lucknow,UP,Bottle,Home,4,1999,20,UPI,Delivered,08-04-2025
+ORD1667,10-04-2025,Sneha,sneha63@gmail.com,9569614246,Mumbai,Maharashtra,Bottle,Home,2,4999,20,Card,Pending,17-04-2025
+ORD1668,13-01-2025,Rohit,rohit21@gmail.com,,Pune,Maharashtra,Mouse,Electronics,4,999,10,UPI,Returned,15-01-2025
+ORD1669,27-05-2025,Manish,manish95@gmail.com,9280309400,,Karnataka,Backpack,Fashion,1,1499,5,Wallet,Cancelled,31-05-2025
+ORD1670,17-05-2025,Vikas,vikas42@gmail.com,9122245738,Ahmedabad,Gujarat,Mouse,Electronics,,999,20,NetBanking,Cancelled,26-05-2025
+ORD1671,14-02-2025,Divya,divya82@gmail.com,9245926081,Delhi,Delhi,Headphones,Electronics,4,9999,20,NetBanking,Cancelled,22-02-2025
+ORD1672,06-03-2025,Priya,priya64@gmail.com,9494601478,Mumbai,Maharashtra,Table,Furniture,3,NULL,0,Card,Delivered,10-03-2025
+ORD1673,16-06-2025,Priya,priya3@gmail.com,9528679814,Chennai,Tamil Nadu,Laptop,Electronics,4,999,0,UPI,Cancelled,24-06-2025
+ORD1674,17-06-2025,Rohit,rohit46@gmail.com,,Chennai,Tamil Nadu,Bottle,Home,2,NULL,NULL,NetBanking,Cancelled,
+ORD1675,11-05-2025,Karan,karan58@gmail.com,9767623327,Lucknow,UP,Lamp,Home,4,1999,0,NetBanking,Pending,15-05-2025
+ORD1676,07-04-2025,Divya,divya93@gmail.com,9310812295,Pune,Maharashtra,Laptop,Electronics,N/A,999,20,Card,Delivered,13-04-2025
+ORD1677,23-02-2025,Rohit,rohit5@gmail.com,,Chennai,Tamil Nadu,Headphones,Electronics,-1,1499,10,COD,Cancelled,02-03-2025
+ORD1678,15-05-2025,Arjun,arjun76@gmail.com,9363385154,Bengaluru,Karnataka,Bottle,Home,5,9999,0,COD,Cancelled,N/A
+ORD1679,07-02-2025,Kavita,kavita32@gmail.com,9682192772,Ahmedabad,Gujarat,Table,Furniture,3,NULL,15,UPI,Cancelled,09-02-2025
+ORD1680,22-04-2025,Priya,priya61@gmail.com,9430720440,Bengaluru,Karnataka,Table,Furniture,4,999,20,COD,Returned,30-04-2025
+ORD1681,22-01-2025,Rohit,rohit2@gmail.com,9952110109,Jaipur,N/A,Mouse,Electronics,N/A,1499,10,UPI,Pending,28-01-2025
+ORD1682,26-03-2025,Pooja,pooja6@gmail.com,9282465659,Hyderabad,Telangana,Bottle,Home,5,499,10,Wallet,Cancelled,05-04-2025
+ORD1683,25-01-2025,Vikas,vikas5@gmail.com,9607515137,Chennai,Tamil Nadu,Bottle,Home,4,999,10,Card,Returned,29-01-2025
+ORD1684,10-01-2025,Pooja,pooja19@gmail.com,9178857914,Mumbai,Maharashtra,Backpack,Fashion,4,499,20,COD,Returned,12-01-2025
+ORD1685,04-04-2025,Vikas,vikas7@gmail.com,9300319944,Chennai,Tamil Nadu,Shoes,Fashion,3,9999,10,NetBanking,Returned,
+ORD1686,12-02-2025,Priya,priya43@gmail.com,9748456134,Chennai,Tamil Nadu,Mouse,Electronics,1,9999,20,UPI,Pending,22-02-2025
+ORD1687,21-02-2025,Sneha,sneha95@gmail.com,9667725048,Kolkata,West Bengal,Table,Furniture,1,9999,10,Wallet,Pending,23-02-2025
+ORD1688,15-04-2025,Manish,manish54@gmail.com,9347975555,Lucknow,UP,Bottle,Home,1,9999,10,UPI,Returned,
+ORD1689,26-04-2025,Neha,neha10@gmail.com,9686849216,,Telangana,Bottle,Home,1,4999,20,UPI,Returned,04-05-2025
+ORD1690,24-05-2025,Amit,amit26gmail.com,9453019287,Bengaluru,Karnataka,Mouse,Electronics,3,1499,15,Wallet,Returned,31-05-2025
+ORD1691,25-01-2025,Rahul,rahul70@gmail.com,9267040531,Pune,N/A,Laptop,Electronics,NULL,1499,0,COD,Pending,04-02-2025
+ORD1692,30-04-2025,Anjali,anjali36@gmail.com,9289406490,Hyderabad,Telangana,Bottle,Home,5,499,5,Card,Returned,07-05-2025
+ORD1693,08-01-2025,Priya,priya56@gmail.com,9328019798,Jaipur,Rajasthan,Backpack,Fashion,1,9999,15,Wallet,Delivered,15-01-2025
+ORD1694,20-02-2025,Neha,N/A,9500008980,Lucknow,UP,Shoes,Fashion,1,,NULL,UPI,Returned,02-03-2025
+ORD1695,22-05-2025,Sneha,sneha5@gmail.com,9676686905,Hyderabad,Telangana,Chair,Furniture,2,1999,10,Wallet,Pending,29-05-2025
+ORD1696,20-01-2025,Divya,divya3gmail.com,9298401874,Pune,Maharashtra,Backpack,Fashion,1,499,10,UPI,Returned,23-01-2025
+ORD1697,01-03-2025,Rahul,rahul71@gmail.com,9865378073,Ahmedabad,Gujarat,Lamp,Home,5,499,0,Wallet,Pending,07-03-2025
+ORD1698,14-01-2025,Rohit,rohit76gmail.com,9145660707,Chennai,Tamil Nadu,Watch,Fashion,5,999,NULL,NetBanking,Pending,16-01-2025
+ORD1699,01-05-2025,Divya,divya95@gmail.com,9537990559,Delhi,Delhi,Backpack,Fashion,2,999,N/A,Wallet,Returned,07-05-2025
+ORD1700,30-03-2025,Pooja,pooja75@gmail.com,9233840633,Hyderabad,Telangana,Chair,Furniture,4,9999,5,NetBanking,Pending,04-04-2025
+ORD1701,03-02-2025,Vikas,vikas96@gmail.com,9334221394,Mumbai,Maharashtra,Laptop,Electronics,1,1499,5,UPI,Cancelled,11-02-2025
+ORD1702,07-04-2025,Arjun,arjun85@gmail.com,9479222193,Bengaluru,Karnataka,Laptop,Electronics,3,1499,N/A,UPI,Pending,17-04-2025
+ORD1703,16-03-2025,Rohit,rohit19@gmail.com,9608131097,Ahmedabad,Gujarat,Bottle,Home,4,1499,15,Wallet,Returned,20-03-2025
+ORD1704,05-01-2025,Arjun,arjun29@gmail.com,9255362032,Pune,Maharashtra,Bottle,Home,3,4999,15,,Pending,11-01-2025
+ORD1705,06-03-2025,Manish,manish72@gmail.com,9296438104,Chennai,N/A,Chair,Furniture,5,1499,N/A,UPI,Cancelled,14-03-2025
+ORD1706,06-03-2025,Rahul,rahul81@gmail.com,9705614022,Lucknow,UP,Laptop,Electronics,3,NULL,15,NetBanking,Cancelled,14-03-2025
+ORD1707,24-05-2025,Rohit,rohit18@gmail.com,9542768047,Ahmedabad,Gujarat,Lamp,Home,2,999,0,N/A,Pending,01-06-2025
+ORD1708,31-01-2025,Arjun,arjun58@gmail.com,9756887369,Pune,Maharashtra,Backpack,Fashion,2,NULL,20,UPI,Delivered,05-02-2025
+ORD1709,16-04-2025,Rohit,rohit75@gmail.com,N/A,Lucknow,UP,Lamp,Home,1,9999,10,Card,Returned,20-04-2025
+ORD1710,20-02-2025,Vikas,vikas59@gmail.com,9133813100,Pune,Maharashtra,Shoes,Fashion,3,1999,,Card,Delivered,24-02-2025
+ORD1711,06-04-2025,Amit,amit54@gmail.com,9265076747,Hyderabad,Telangana,Mouse,Electronics,5,9999,20,NetBanking,Cancelled,10-04-2025
+ORD1712,02-06-2025,Pooja,pooja58@gmail.com,9399762291,Lucknow,UP,Chair,Furniture,3,4999,0,UPI,Returned,07-06-2025
+ORD1713,29-06-2025,Kavita,kavita62@gmail.com,9976929617,Jaipur,Rajasthan,Laptop,Electronics,2,4999,20,Card,Pending,09-07-2025
+ORD1714,24-01-2025,Sneha,sneha23@gmail.com,9250015073,Bengaluru,Karnataka,Mouse,Electronics,1,9999,10,COD,Cancelled,
+ORD1715,03-01-2025,Manish,manish4@gmail.com,9277085723,Kolkata,West Bengal,Headphones,Electronics,1,4999,0,NetBanking,Pending,10-01-2025
+ORD1716,22-03-2025,Rohit,rohit65@gmail.com,9191311474,Ahmedabad,Gujarat,Backpack,Fashion,3,499,,COD,Pending,31-03-2025
+ORD1717,11-01-2025,anjali,anjali77@gmail.com,9505762456,Lucknow,UP,Lamp,Home,2,4999,,COD,Returned,18-01-2025
+ORD1718,19-06-2025,Rahul,rahul74@gmail.com,9771106793,Chennai,Tamil Nadu,Table,Furniture,5,4999,0,NetBanking,Returned,21-06-2025
+ORD1719,10-03-2025,Suresh,suresh51@gmail.com,9668320415,Delhi,Delhi,Mouse,Electronics,4,999,15,Card,Pending,15-03-2025
+ORD1720,09-02-2025,Amit,amit80@gmail.com,9792763273,Mumbai,Maharashtra,Laptop,Electronics,2,9999,15,COD,Cancelled,N/A
+ORD1721,11-01-2025,Rahul,rahul81@gmail.com,9913529093,Mumbai,Maharashtra,Table,Furniture,3,9999,5,UPI,Pending,17-01-2025
+ORD1722,16-04-2025,Kavita,kavita74@gmail.com,9124150584,Bengaluru,Karnataka,Lamp,Home,5,1499,5,UPI,Cancelled,
+ORD1723,25-06-2025,Kavita,kavita27@gmail.com,9481246490,Bengaluru,Karnataka,Shoes,Fashion,1,999,0,NetBanking,Delivered,28-06-2025
+ORD1724,20-05-2025,Vikas,vikas12@gmail.com,9534859536,Lucknow,UP,Table,Furniture,1,4999,15,COD,Delivered,N/A
+ORD1725,09-05-2025,Manish,N/A,9980842880,Delhi,Delhi,Watch,Fashion,4,N/A,,UPI,Returned,16-05-2025
+ORD1726,01-05-2025,Anjali,anjali37@gmail.com,9546151434,Delhi,Delhi,Table,Furniture,3,,N/A,UPI,Pending,07-05-2025
+ORD1727,28-01-2025,Vikas,vikas68@gmail.com,9912308435,Hyderabad,Telangana,Mouse,Electronics,5,999,N/A,COD,Cancelled,31-01-2025
+ORD1728,07-03-2025,Divya,divya94@gmail.com,9902241177,Delhi,Delhi,Shoes,Fashion,4,9999,N/A,UPI,Returned,09-03-2025
+ORD1729,11-01-2025,Kavita,kavita67@gmail.com,9752220209,Pune,Maharashtra,Table,Furniture,,1499,5,Card,Returned,18-01-2025
+ORD1730,02-04-2025,Priya,priya24@gmail.com,9621054856,Hyderabad,Telangana,Mouse,Electronics,5,1499,0,COD,Pending,11-04-2025
+ORD1731,19-02-2025,Vikas,vikas86@gmail.com,9537503892,Delhi,Delhi,Backpack,Fashion,1,N/A,0,UPI,Cancelled,22-02-2025
+ORD1732,16-03-2025,Amit,amit92@gmail.com,9277812762,Hyderabad,Telangana,Backpack,Fashion,4,4999,10,NetBanking,Delivered,N/A
+ORD1733,14-05-2025,Karan,karan75@gmail.com,9454714699,Kolkata,West Bengal,Lamp,Home,5,999,5,Card,Cancelled,22-05-2025
+ORD1734,14-04-2025,Neha,neha90gmail.com,9266430856,Hyderabad,Telangana,Table,Furniture,1,999,10,Card,Returned,21-04-2025
+ORD1735,16-06-2025,Karan,karan72@gmail.com,9989072843,Delhi,Delhi,Watch,Fashion,5,1499,N/A,Card,Delivered,23-06-2025
+ORD1736,20-05-2025,Priya,priya12@gmail.com,9536932332,Pune,Maharashtra,Lamp,Home,4,NULL,5,NetBanking,Cancelled,23-05-2025
+ORD1737,06-03-2025,Manish,manish70@gmail.com,9646568148,Mumbai,Maharashtra,Chair,Furniture,2,999,N/A,NetBanking,Delivered,14-03-2025
+ORD1738,17-01-2025,Rohit,rohit98@gmail.com,9307589609,Kolkata,West Bengal,Chair,Furniture,N/A,NULL,20,UPI,Cancelled,20-01-2025
+ORD1739,24-03-2025,Priya,priya81@gmail.com,9789420865,Hyderabad,Telangana,Shoes,Fashion,3,1999,20,Card,Pending,02-04-2025
+ORD1740,05-02-2025,Manish,manish86@gmail.com,N/A,Pune,Maharashtra,Headphones,Electronics,1,4999,20,COD,Pending,15-02-2025
+ORD1741,22-06-2025,Rohit,rohit26@gmail.com,9437369840,Lucknow,UP,Shoes,Fashion,4,N/A,0,Card,Returned,25-06-2025
+ORD1742,04-06-2025,Priya,priya97@gmail.com,9441187845,Jaipur,Rajasthan,Shoes,Fashion,2,499,20,COD,Pending,08-06-2025
+ORD1743,29-05-2025,Amit,amit38@gmail.com,9395699678,Mumbai,Maharashtra,Laptop,Electronics,1,4999,NULL,Wallet,Delivered,02-06-2025
+ORD1744,17-02-2025,Kavita,kavita12@gmail.com,9988331077,Jaipur,Rajasthan,Lamp,Home,4,4999,15,NetBanking,Delivered,25-02-2025
+ORD1745,01-03-2025,Karan,karan15@gmail.com,9441924102,Hyderabad,Telangana,Headphones,Electronics,1,9999,15,UPI,Delivered,03-03-2025
+ORD1746,14-04-2025,Anjali,anjali52@gmail.com,9116602012,Lucknow,UP,Mouse,Electronics,NULL,999,10,Card,Pending,21-04-2025
+ORD1747,04-01-2025,Karan,karan14@gmail.com,9178235163,Ahmedabad,Gujarat,Watch,Fashion,2,1999,20,NetBanking,Cancelled,14-01-2025
+ORD1748,15-03-2025,kavita,kavita21@gmail.com,9957259474,Delhi,Delhi,Laptop,Electronics,5,9999,10,COD,Returned,22-03-2025
+ORD1749,06-06-2025,Arjun,arjun11@gmail.com,9591650757,Delhi,Delhi,Shoes,Fashion,2,1999,15,Card,Pending,15-06-2025
+ORD1750,12-03-2025,Rohit,rohit9@gmail.com,9755446288,Ahmedabad,Gujarat,Backpack,Fashion,4,9999,5,NetBanking,Returned,14-03-2025
+ORD1751,14-06-2025,Arjun,arjun52@gmail.com,9495868120,Delhi,Delhi,Shoes,Fashion,4,4999,15,UPI,Pending,24-06-2025
+ORD1752,15-02-2025,Sneha,sneha35@gmail.com,9737367690,Hyderabad,Telangana,Backpack,Fashion,2,999,20,Wallet,Returned,20-02-2025
+ORD1753,20-05-2025,Suresh,suresh14@gmail.com,9830712974,Lucknow,UP,Headphones,Electronics,,1999,20,NetBanking,Returned,25-05-2025
+ORD1754,29-03-2025,Manish,manish14@gmail.com,9701224039,Hyderabad,Telangana,Headphones,Electronics,4,4999,20,Wallet,Cancelled,03-04-2025
+ORD1755,02-01-2025,Arjun,arjun87@gmail.com,9993779600,Pune,Maharashtra,Mouse,Electronics,N/A,9999,5,UPI,Pending,07-01-2025
+ORD1756,11-04-2025,Sneha,sneha14@gmail.com,9882685286,Jaipur,Rajasthan,Table,Furniture,5,NULL,15,UPI,Pending,17-04-2025
+ORD1757,08-02-2025,Arjun,arjun37@gmail.com,N/A,Lucknow,UP,Lamp,Home,1,4999,0,Card,Delivered,
+ORD1758,03-04-2025,Kavita,kavita72@gmail.com,9246941318,Lucknow,UP,Table,Furniture,3,4999,15,COD,Cancelled,07-04-2025
+ORD1759,07-05-2025,Karan,karan95@gmail.com,9886932286,Kolkata,West Bengal,Shoes,Fashion,5,4999,,UPI,Pending,15-05-2025
+ORD1760,27-03-2025,Suresh,suresh6@gmail.com,9346502547,Kolkata,West Bengal,Laptop,Electronics,-1,499,10,UPI,Cancelled,29-03-2025
+ORD1761,14-05-2025,Arjun,arjun95@gmail.com,9658140676,Ahmedabad,Gujarat,Backpack,Fashion,4,,5,Wallet,Cancelled,18-05-2025
+ORD1762,02-01-2025,Kavita,kavita95@gmail.com,9174725150,Ahmedabad,Gujarat,Lamp,Home,1,999,5,Card,Pending,05-01-2025
+ORD1763,16-01-2025,Neha,neha67@gmail.com,9870457628,Ahmedabad,Gujarat,Mouse,Electronics,4,499,5,COD,Delivered,22-01-2025
+ORD1764,03-04-2025,Rahul,rahul49@gmail.com,N/A,Jaipur,Rajasthan,Headphones,Electronics,5,499,20,Wallet,Pending,07-04-2025
+ORD1765,17-01-2025,Vikas,vikas92@gmail.com,9299875360,Delhi,Delhi,Backpack,Fashion,5,1999,0,COD,Pending,22-01-2025
+ORD1766,22-05-2025,Vikas,vikas42@gmail.com,9720198809,Ahmedabad,Gujarat,Bottle,Home,1,9999,15,Wallet,Cancelled,24-05-2025
+ORD1767,27-05-2025,Kavita,kavita64@gmail.com,9579776538,Kolkata,West Bengal,Headphones,Electronics,N/A,1999,N/A,Card,Delivered,05-06-2025
+ORD1768,29-01-2025,Divya,divya42@gmail.com,9657212859,Bengaluru,Karnataka,Watch,Fashion,-1,9999,0,Card,Pending,04-02-2025
+ORD1769,22-05-2025,Manish,manish60@gmail.com,9475071892,Bengaluru,Karnataka,Shoes,Fashion,3,9999,0,UPI,Returned,
+ORD1770,19-03-2025,Priya,priya74@gmail.com,9171305518,Lucknow,UP,Laptop,Electronics,5,499,N/A,NetBanking,Returned,26-03-2025
+ORD1771,19-06-2025,Rahul,rahul36@gmail.com,9757216085,Bengaluru,Karnataka,Headphones,Electronics,NULL,1999,NULL,Card,Delivered,
+ORD1772,08-02-2025,Rohit,rohit16@gmail.com,9540353886,Chennai,Tamil Nadu,Watch,Fashion,1,N/A,0,Card,Pending,10-02-2025
+ORD1773,25-04-2025,Sneha,sneha68@gmail.com,9768913252,Bengaluru,Karnataka,Table,Furniture,2,9999,10,UPI,Returned,01-05-2025
+ORD1774,15-02-2025,rahul,rahul72@gmail.com,9462018091,Delhi,Delhi,Mouse,Electronics,,999,N/A,Card,Cancelled,22-02-2025
+ORD1775,08-04-2025,Rohit,rohit95@gmail.com,9816132706,Kolkata,West Bengal,Backpack,Fashion,1,999,0,Card,Delivered,18-04-2025
+ORD1776,25-03-2025,Priya,N/A,9897409429,Jaipur,Rajasthan,Chair,Furniture,3,1999,15,Card,Pending,28-03-2025
+ORD1777,21-04-2025,pooja,pooja30@gmail.com,9214932980,Lucknow,UP,Mouse,Electronics,1,9999,0,UPI,Pending,29-04-2025
+ORD1778,08-05-2025,Manish,manish48@gmail.com,9498237964,Chennai,Tamil Nadu,Shoes,Fashion,4,999,0,COD,Delivered,11-05-2025
+ORD1779,12-01-2025,Manish,manish66@gmail.com,9891007412,Hyderabad,Telangana,Table,Furniture,1,1999,20,,Pending,19-01-2025
+ORD1780,25-04-2025,pooja,pooja93@gmail.com,,Pune,Maharashtra,Headphones,Electronics,-1,NULL,10,UPI,Cancelled,05-05-2025
+ORD1781,12-03-2025,Vikas,vikas23@gmail.com,N/A,Hyderabad,Telangana,Lamp,Home,4,1999,15,,Pending,19-03-2025
+ORD1782,20-02-2025,Manish,manish26@gmail.com,9571884011,Mumbai,Maharashtra,Table,Furniture,1,499,5,Wallet,Pending,
+ORD1783,10-03-2025,Priya,N/A,,Pune,Maharashtra,Headphones,Electronics,-1,499,10,NetBanking,Pending,16-03-2025
+ORD1784,27-05-2025,Vikas,vikas91@gmail.com,,Kolkata,West Bengal,Backpack,Fashion,5,1999,20,Card,Pending,05-06-2025
+ORD1785,25-06-2025,Priya,priya72@gmail.com,9206919738,Jaipur,Rajasthan,Chair,Furniture,5,999,10,Card,Cancelled,28-06-2025
+ORD1786,06-06-2025,Neha,neha34@gmail.com,9809015667,Jaipur,Rajasthan,Lamp,Home,5,499,NULL,Card,Pending,12-06-2025
+ORD1787,25-01-2025,Suresh,suresh11@gmail.com,9713710527,Ahmedabad,Gujarat,Backpack,Fashion,2,499,0,NetBanking,Cancelled,04-02-2025
+ORD1788,08-01-2025,Kavita,kavita70@gmail.com,9248434765,Jaipur,Rajasthan,Shoes,Fashion,2,1999,10,UPI,Returned,
+ORD1789,07-01-2025,Neha,neha41@gmail.com,9302845227,Hyderabad,Telangana,Table,Furniture,NULL,499,20,NetBanking,Cancelled,15-01-2025
+ORD1790,24-05-2025,Amit,amit97@gmail.com,9612320575,Delhi,Delhi,Laptop,Electronics,3,499,15,Wallet,Pending,03-06-2025
+ORD1791,14-06-2025,Anjali,anjali89@gmail.com,9480150328,Pune,Maharashtra,Table,Furniture,1,1999,10,Wallet,Delivered,20-06-2025
+ORD1792,06-06-2025,Rahul,rahul40@gmail.com,9462943972,Pune,Maharashtra,Shoes,Fashion,2,1999,20,NetBanking,Returned,14-06-2025
+ORD1793,17-05-2025,Vikas,vikas56@gmail.com,9908415147,Ahmedabad,Gujarat,Table,Furniture,N/A,499,5,UPI,Returned,21-05-2025
+ORD1794,22-02-2025,Rohit,rohit61@gmail.com,9366959463,Delhi,Delhi,Lamp,Home,NULL,9999,N/A,COD,Cancelled,28-02-2025
+ORD1795,01-02-2025,Priya,priya5@gmail.com,9945784252,Kolkata,West Bengal,Headphones,Electronics,4,9999,N/A,COD,Pending,03-02-2025
+ORD1796,13-04-2025,Karan,karan35@gmail.com,9212298648,Bengaluru,Karnataka,Table,Furniture,3,4999,20,Card,Delivered,23-04-2025
+ORD1797,23-04-2025,Karan,karan40@gmail.com,9731738359,Mumbai,Maharashtra,Chair,Furniture,-1,9999,5,Wallet,Cancelled,01-05-2025
+ORD1798,27-06-2025,Rohit,rohit11@gmail.com,9739957151,Ahmedabad,Gujarat,Table,Furniture,3,9999,0,COD,Cancelled,29-06-2025
+ORD1799,08-04-2025,neha,neha84@gmail.com,9669462036,Kolkata,West Bengal,Table,Furniture,3,9999,20,Wallet,Delivered,
+ORD1800,22-04-2025,Neha,neha40@gmail.com,9575770773,Lucknow,UP,Headphones,Electronics,3,999,20,UPI,Delivered,29-04-2025
+ORD1801,08-03-2025,Suresh,suresh17@gmail.com,9852261831,Mumbai,Maharashtra,Shoes,Fashion,3,499,N/A,Wallet,Returned,11-03-2025
+ORD1802,14-02-2025,Amit,amit58@gmail.com,9608898251,Mumbai,Maharashtra,Backpack,Fashion,NULL,NULL,N/A,UPI,Pending,24-02-2025
+ORD1803,06-03-2025,Karan,karan8gmail.com,9676438777,Delhi,Delhi,Table,Furniture,4,999,0,NetBanking,Cancelled,08-03-2025
+ORD1804,11-03-2025,Divya,divya34@gmail.com,9258135051,Pune,Maharashtra,Lamp,Home,4,1999,20,NetBanking,Pending,18-03-2025
+ORD1805,12-06-2025,Rahul,rahul23@gmail.com,9906571826,Bengaluru,Karnataka,Shoes,Fashion,3,NULL,15,COD,Cancelled,19-06-2025
+ORD1806,07-02-2025,Kavita,kavita15@gmail.com,9580445138,Mumbai,Maharashtra,Headphones,Electronics,5,499,15,Card,Cancelled,11-02-2025
+ORD1807,06-05-2025,Vikas,vikas72@gmail.com,9609740476,Lucknow,UP,Chair,Furniture,1,1999,0,Card,Pending,11-05-2025
+ORD1808,25-03-2025,Karan,karan35@gmail.com,9428117986,Delhi,Delhi,Watch,Fashion,4,4999,0,COD,Returned,31-03-2025
+ORD1809,21-06-2025,Rahul,rahul7@gmail.com,9488299146,Pune,Maharashtra,Headphones,Electronics,5,N/A,10,NetBanking,Pending,30-06-2025
+ORD1810,09-05-2025,Rahul,rahul95@gmail.com,9729562581,Ahmedabad,Gujarat,Backpack,Fashion,NULL,1499,5,UPI,Cancelled,13-05-2025
+ORD1811,06-03-2025,Neha,neha94@gmail.com,9862864148,Mumbai,Maharashtra,Laptop,Electronics,2,999,5,UPI,Returned,16-03-2025
+ORD1812,08-05-2025,Suresh,suresh73@gmail.com,9153017184,Kolkata,West Bengal,Mouse,Electronics,-1,499,5,UPI,Pending,16-05-2025
+ORD1813,29-04-2025,Rohit,rohit4@gmail.com,9699264339,Chennai,Tamil Nadu,Lamp,Home,NULL,1499,0,Card,Cancelled,04-05-2025
+ORD1814,14-06-2025,Pooja,pooja7@gmail.com,9922952629,Ahmedabad,Gujarat,Bottle,Home,5,9999,0,,Pending,22-06-2025
+ORD1815,16-02-2025,Kavita,kavita43@gmail.com,9180029065,,UP,Table,Furniture,4,499,N/A,Wallet,Cancelled,19-02-2025
+ORD1816,24-01-2025,Suresh,N/A,9447818273,Pune,Maharashtra,Backpack,Fashion,5,4999,10,Card,Delivered,29-01-2025
+ORD1817,17-03-2025,Priya,priya73@gmail.com,9592969186,Delhi,Delhi,Lamp,Home,5,N/A,15,UPI,Cancelled,
+ORD1818,01-06-2025,Sneha,sneha10@gmail.com,N/A,Kolkata,West Bengal,Watch,Fashion,-1,1499,20,Card,Delivered,
+ORD1819,21-01-2025,Neha,neha74@gmail.com,9594979425,Lucknow,UP,Watch,Fashion,4,499,5,Wallet,Returned,24-01-2025
+ORD1820,19-05-2025,Kavita,kavita19@gmail.com,9247930241,Hyderabad,Telangana,Backpack,Fashion,3,499,10,COD,Cancelled,22-05-2025
+ORD1821,22-05-2025,Rahul,rahul6@gmail.com,9720599003,Jaipur,Rajasthan,Headphones,Electronics,5,NULL,0,Card,Cancelled,24-05-2025
+ORD1822,28-04-2025,Kavita,kavita61@gmail.com,9756084755,Lucknow,UP,Bottle,Home,N/A,NULL,20,COD,Delivered,02-05-2025
+ORD1823,18-04-2025,Suresh,suresh99@gmail.com,,Lucknow,UP,Chair,Furniture,NULL,499,15,UPI,Pending,26-04-2025
+ORD1824,21-01-2025,Neha,neha30@gmail.com,9981343937,Kolkata,West Bengal,Headphones,Electronics,NULL,1499,0,COD,Pending,27-01-2025
+ORD1825,24-05-2025,Divya,divya83@gmail.com,9736834208,Ahmedabad,Gujarat,Table,Furniture,5,1999,15,UPI,Returned,29-05-2025
+ORD1826,21-03-2025,Rohit,rohit99@gmail.com,9148752105,Jaipur,Rajasthan,Backpack,Fashion,2,NULL,5,COD,Delivered,26-03-2025
+ORD1827,28-03-2025,Amit,amit8@gmail.com,9141787662,Hyderabad,Telangana,Laptop,Electronics,3,4999,20,Card,Cancelled,05-04-2025
+ORD1828,11-06-2025,Rahul,rahul18@gmail.com,,Chennai,Tamil Nadu,Table,Furniture,5,499,15,NetBanking,Returned,13-06-2025
+ORD1829,02-06-2025,Suresh,suresh99@gmail.com,9432294431,Delhi,Delhi,Laptop,Electronics,NULL,NULL,NULL,Wallet,Pending,04-06-2025
+ORD1830,06-02-2025,Rahul,rahul57@gmail.com,9280592735,Delhi,Delhi,Laptop,Electronics,3,499,0,Card,Returned,13-02-2025
+ORD1831,25-05-2025,neha,neha54@gmail.com,,Lucknow,UP,Mouse,Electronics,3,9999,20,NetBanking,Cancelled,
+ORD1832,14-03-2025,Kavita,kavita98@gmail.com,9738833926,Ahmedabad,Gujarat,Backpack,Fashion,1,9999,0,N/A,Delivered,19-03-2025
+ORD1833,19-03-2025,Neha,neha75@gmail.com,9133750631,Bengaluru,Karnataka,Bottle,Home,NULL,9999,0,COD,Returned,26-03-2025
+ORD1834,30-03-2025,Vikas,vikas88@gmail.com,9175872400,Delhi,Delhi,Backpack,Fashion,1,1999,20,NetBanking,Delivered,08-04-2025
+ORD1835,09-03-2025,Divya,divya62@gmail.com,9333865216,Bengaluru,Karnataka,Backpack,Fashion,3,499,N/A,Wallet,Returned,11-03-2025
+ORD1836,25-02-2025,Sneha,sneha10@gmail.com,9239594898,Hyderabad,Telangana,Lamp,Home,5,NULL,20,Card,Returned,03-03-2025
+ORD1837,26-03-2025,rohit,rohit5@gmail.com,9826672921,Delhi,N/A,Lamp,Home,4,999,N/A,UPI,Pending,04-04-2025
+ORD1838,26-02-2025,Pooja,pooja37@gmail.com,9590204531,Lucknow,UP,Lamp,Home,5,4999,0,NetBanking,Delivered,06-03-2025
+ORD1839,12-01-2025,Kavita,kavita86@gmail.com,N/A,Jaipur,Rajasthan,Mouse,Electronics,NULL,1999,20,Wallet,Pending,N/A
+ORD1840,30-03-2025,Vikas,vikas71gmail.com,9852074582,Jaipur,Rajasthan,Mouse,Electronics,NULL,4999,20,Wallet,Pending,02-04-2025
+ORD1841,22-04-2025,Rohit,rohit28@gmail.com,9884185895,Kolkata,West Bengal,Headphones,Electronics,4,9999,NULL,UPI,Pending,29-04-2025
+ORD1842,02-03-2025,Manish,manish78@gmail.com,9753539923,Jaipur,Rajasthan,Mouse,Electronics,3,1499,0,Card,Returned,11-03-2025
+ORD1843,11-02-2025,Amit,amit79@gmail.com,9345498683,Jaipur,Rajasthan,Bottle,Home,NULL,1499,5,NetBanking,Pending,
+ORD1844,03-04-2025,Divya,divya2@gmail.com,9236988709,Delhi,Delhi,Bottle,Home,2,999,,COD,Returned,06-04-2025
+ORD1845,04-03-2025,Vikas,vikas98@gmail.com,9150503264,Hyderabad,Telangana,Chair,Furniture,5,1999,10,NetBanking,Pending,09-03-2025
+ORD1846,03-02-2025,arjun,arjun21@gmail.com,9972903432,Pune,Maharashtra,Backpack,Fashion,N/A,4999,20,UPI,Cancelled,13-02-2025
+ORD1847,12-03-2025,Priya,priya20@gmail.com,9227254987,Hyderabad,Telangana,Shoes,Fashion,3,1999,15,UPI,Delivered,20-03-2025
+ORD1848,09-02-2025,Karan,karan47@gmail.com,9919337022,Mumbai,Maharashtra,Table,Furniture,2,4999,5,COD,Pending,17-02-2025
+ORD1849,12-02-2025,Amit,amit50@gmail.com,9417309724,Jaipur,Rajasthan,Mouse,Electronics,3,4999,10,UPI,Pending,21-02-2025
+ORD1850,02-06-2025,Pooja,pooja80@gmail.com,9434078559,Pune,Maharashtra,Table,Furniture,2,999,10,Card,Cancelled,09-06-2025
+ORD1851,17-05-2025,Vikas,vikas26@gmail.com,9183266881,Pune,Maharashtra,Lamp,Home,1,9999,15,Wallet,Cancelled,26-05-2025
+ORD1852,13-04-2025,Suresh,suresh35@gmail.com,9460244197,Bengaluru,Karnataka,Shoes,Fashion,3,9999,20,UPI,Delivered,19-04-2025
+ORD1853,02-02-2025,Sneha,sneha3@gmail.com,9763921816,Mumbai,Maharashtra,Mouse,Electronics,5,,10,Wallet,Cancelled,06-02-2025
+ORD1854,29-01-2025,vikas,vikas36@gmail.com,9227413900,Mumbai,Maharashtra,Bottle,Home,N/A,1499,20,Card,Delivered,04-02-2025
+ORD1855,23-03-2025,Vikas,vikas8@gmail.com,9591663969,Bengaluru,Karnataka,Chair,Furniture,N/A,9999,,COD,Returned,26-03-2025
+ORD1856,21-01-2025,Karan,karan72@gmail.com,9806459312,Mumbai,Maharashtra,Lamp,Home,3,9999,15,N/A,Delivered,25-01-2025
+ORD1857,15-06-2025,arjun,arjun68@gmail.com,9258471305,Bengaluru,Karnataka,Mouse,Electronics,4,1999,15,,Cancelled,17-06-2025
+ORD1858,11-06-2025,Kavita,kavita57@gmail.com,9494586855,Lucknow,UP,Chair,Furniture,N/A,1999,5,UPI,Cancelled,20-06-2025
+ORD1859,19-06-2025,Vikas,vikas4@gmail.com,9950146508,Pune,Maharashtra,Table,Furniture,1,999,5,Wallet,Cancelled,23-06-2025
+ORD1860,13-05-2025,Amit,amit4@gmail.com,9620377893,Bengaluru,Karnataka,Backpack,Fashion,2,999,15,NetBanking,Returned,17-05-2025
+ORD1861,01-01-2025,Kavita,kavita89@gmail.com,9480146287,Bengaluru,Karnataka,Watch,Fashion,1,499,20,UPI,Returned,10-01-2025
+ORD1862,31-01-2025,Manish,manish26@gmail.com,9267472502,Hyderabad,Telangana,Lamp,Home,5,9999,0,Wallet,Delivered,06-02-2025
+ORD1863,17-05-2025,Manish,manish26@gmail.com,9325292708,Bengaluru,Karnataka,Mouse,Electronics,5,NULL,NULL,COD,Returned,21-05-2025
+ORD1864,20-06-2025,Arjun,arjun23@gmail.com,,Jaipur,Rajasthan,Shoes,Fashion,1,999,15,Card,Pending,23-06-2025
+ORD1865,17-05-2025,Priya,priya63@gmail.com,N/A,Lucknow,UP,Bottle,Home,5,499,0,Wallet,Returned,19-05-2025
+ORD1866,11-05-2025,Arjun,arjun74@gmail.com,9167922272,Lucknow,UP,Chair,Furniture,3,999,0,Wallet,Cancelled,
+ORD1867,25-05-2025,Arjun,arjun55@gmail.com,9718724373,Hyderabad,Telangana,Shoes,Fashion,4,999,N/A,Card,Pending,02-06-2025
+ORD1868,10-02-2025,Rohit,rohit84@gmail.com,9260708160,Mumbai,Maharashtra,Laptop,Electronics,4,4999,20,Wallet,Delivered,
+ORD1869,14-05-2025,Rohit,rohit63@gmail.com,9927308670,Jaipur,Rajasthan,Chair,Furniture,3,4999,15,Wallet,Cancelled,19-05-2025
+ORD1870,11-06-2025,Suresh,suresh89@gmail.com,9926741898,Hyderabad,Telangana,Lamp,Home,5,999,5,N/A,Pending,18-06-2025
+ORD1871,07-01-2025,Anjali,anjali35@gmail.com,9405041898,,Tamil Nadu,Mouse,Electronics,5,1499,15,COD,Delivered,13-01-2025
+ORD1872,23-01-2025,Vikas,vikas45@gmail.com,9455006827,Delhi,Delhi,Shoes,Fashion,4,4999,10,NetBanking,Returned,01-02-2025
+ORD1873,21-01-2025,Arjun,arjun46@gmail.com,9321071257,Delhi,Delhi,Chair,Furniture,,999,15,Card,Delivered,24-01-2025
+ORD1874,22-03-2025,Suresh,suresh72@gmail.com,9474393308,Mumbai,Maharashtra,Bottle,Home,3,1499,10,UPI,Cancelled,30-03-2025
+ORD1875,26-05-2025,Pooja,pooja78@gmail.com,9396125051,Kolkata,West Bengal,Bottle,Home,3,NULL,20,Card,Pending,05-06-2025
+ORD1876,18-04-2025,Divya,divya28@gmail.com,9927357824,Ahmedabad,Gujarat,Watch,Fashion,1,4999,0,UPI,Delivered,27-04-2025
+ORD1877,25-03-2025,Kavita,kavita25@gmail.com,9461505382,Chennai,Tamil Nadu,Mouse,Electronics,N/A,NULL,20,COD,Delivered,29-03-2025
+ORD1878,06-06-2025,Neha,neha19@gmail.com,9936214183,Pune,Maharashtra,Shoes,Fashion,3,4999,10,Wallet,Pending,14-06-2025
+ORD1879,21-01-2025,Pooja,pooja9@gmail.com,9378501683,Lucknow,UP,Watch,Fashion,5,499,10,Card,Delivered,25-01-2025
+ORD1880,09-01-2025,Vikas,vikas38@gmail.com,9120096765,Mumbai,Maharashtra,Backpack,Fashion,4,4999,0,COD,Returned,15-01-2025
+ORD1881,08-04-2025,Neha,neha84@gmail.com,9407139956,Pune,Maharashtra,Chair,Furniture,3,NULL,10,Card,Returned,14-04-2025
+ORD1882,19-04-2025,Amit,amit44@gmail.com,9313642767,Bengaluru,Karnataka,Backpack,Fashion,1,,,UPI,Returned,21-04-2025
+ORD1883,28-02-2025,Vikas,vikas60@gmail.com,9559321282,Chennai,Tamil Nadu,Headphones,Electronics,2,4999,10,UPI,Returned,07-03-2025
+ORD1884,23-02-2025,Suresh,suresh30@gmail.com,9623595439,Jaipur,Rajasthan,Mouse,Electronics,N/A,1999,N/A,NetBanking,Pending,N/A
+ORD1885,11-02-2025,Arjun,arjun38@gmail.com,9875469593,Hyderabad,Telangana,Lamp,Home,1,1999,15,COD,Delivered,N/A
+ORD1886,03-06-2025,Amit,amit7@gmail.com,9573204730,Jaipur,Rajasthan,Mouse,Electronics,1,1499,20,COD,Delivered,13-06-2025
+ORD1887,14-03-2025,Suresh,suresh95@gmail.com,9301462400,Chennai,Tamil Nadu,Mouse,Electronics,NULL,NULL,0,NetBanking,Pending,21-03-2025
+ORD1888,26-06-2025,Manish,manish79@gmail.com,9179385935,Chennai,Tamil Nadu,Headphones,Electronics,1,999,10,NetBanking,Cancelled,30-06-2025
+ORD1889,03-06-2025,Suresh,suresh15@gmail.com,9628527920,Hyderabad,Telangana,Lamp,Home,2,NULL,5,Wallet,Returned,10-06-2025
+ORD1890,25-06-2025,Pooja,pooja49@gmail.com,9890210175,Delhi,Delhi,Laptop,Electronics,3,499,20,NetBanking,Cancelled,
+ORD1891,29-04-2025,amit,amit48@gmail.com,9475123379,Pune,Maharashtra,Laptop,Electronics,4,4999,5,Card,Returned,06-05-2025
+ORD1892,17-04-2025,Amit,amit64@gmail.com,9485143378,Kolkata,West Bengal,Table,Furniture,1,,0,NetBanking,Returned,23-04-2025
+ORD1893,30-01-2025,Suresh,suresh99@gmail.com,9439092647,Kolkata,West Bengal,Headphones,Electronics,2,999,10,Card,Pending,02-02-2025
+ORD1894,27-03-2025,Pooja,pooja83@gmail.com,9877229487,Pune,Maharashtra,Chair,Furniture,N/A,999,5,UPI,Returned,30-03-2025
+ORD1895,14-02-2025,Sneha,sneha66@gmail.com,9678023583,Jaipur,Rajasthan,Lamp,Home,4,499,NULL,NetBanking,Cancelled,24-02-2025
+ORD1896,15-01-2025,Rahul,rahul87gmail.com,9290762432,Kolkata,West Bengal,Headphones,Electronics,5,1499,15,COD,Delivered,18-01-2025
+ORD1897,02-06-2025,Amit,amit85@gmail.com,9568278900,Jaipur,Rajasthan,Chair,Furniture,1,NULL,10,UPI,Cancelled,12-06-2025
+ORD1898,26-05-2025,Divya,divya12@gmail.com,9916421109,Hyderabad,Telangana,Backpack,Fashion,5,NULL,5,NetBanking,Pending,
+ORD1899,21-04-2025,Neha,N/A,N/A,Bengaluru,Karnataka,Laptop,Electronics,2,499,0,Card,Cancelled,01-05-2025
+ORD1900,02-03-2025,Neha,neha71@gmail.com,9761365316,Jaipur,Rajasthan,Backpack,Fashion,NULL,4999,5,Wallet,Returned,06-03-2025
+ORD1901,23-05-2025,Vikas,vikas65@gmail.com,9318878658,Bengaluru,Karnataka,Watch,Fashion,1,4999,15,Wallet,Pending,02-06-2025
+ORD1902,20-03-2025,rohit,rohit10@gmail.com,9315956412,Bengaluru,Karnataka,Lamp,Home,2,999,20,UPI,Delivered,22-03-2025
+ORD1903,14-04-2025,Anjali,anjali13@gmail.com,9497535805,Kolkata,West Bengal,Lamp,Home,3,499,15,Wallet,Pending,24-04-2025
+ORD1904,27-06-2025,Pooja,pooja69@gmail.com,9809465411,Chennai,Tamil Nadu,Mouse,Electronics,4,1999,5,COD,Pending,06-07-2025
+ORD1905,22-02-2025,Karan,karan21@gmail.com,9567244461,Delhi,Delhi,Mouse,Electronics,5,NULL,15,NetBanking,Delivered,28-02-2025
+ORD1906,17-01-2025,Pooja,pooja63gmail.com,N/A,Kolkata,West Bengal,Headphones,Electronics,3,4999,10,NetBanking,Returned,27-01-2025
+ORD1907,19-03-2025,Anjali,anjali59@gmail.com,9887134505,Kolkata,West Bengal,Table,Furniture,5,1499,0,Card,Delivered,26-03-2025
+ORD1908,13-02-2025,Suresh,suresh21@gmail.com,N/A,Hyderabad,Telangana,Chair,Furniture,N/A,1499,10,UPI,Returned,
+ORD1909,19-05-2025,Vikas,vikas6@gmail.com,9691701787,Bengaluru,Karnataka,Bottle,Home,1,1999,5,,Delivered,21-05-2025
+ORD1910,13-01-2025,Neha,neha93@gmail.com,9935966295,Kolkata,West Bengal,Shoes,Fashion,1,4999,15,COD,Delivered,15-01-2025
+ORD1911,09-05-2025,Suresh,suresh3@gmail.com,9790135801,Delhi,Delhi,Laptop,Electronics,1,NULL,10,COD,Returned,11-05-2025
+ORD1912,11-04-2025,Arjun,arjun55@gmail.com,9501821297,Jaipur,Rajasthan,Mouse,Electronics,2,N/A,20,Wallet,Returned,19-04-2025
+ORD1913,15-02-2025,Kavita,kavita78gmail.com,9782043247,Mumbai,Maharashtra,Headphones,Electronics,4,1499,10,Card,Delivered,18-02-2025
+ORD1914,01-03-2025,sneha,sneha11@gmail.com,9334248982,Pune,Maharashtra,Backpack,Fashion,N/A,1999,,UPI,Pending,10-03-2025
+ORD1915,02-03-2025,Arjun,arjun60@gmail.com,9789919981,Ahmedabad,Gujarat,Lamp,Home,3,999,10,COD,Returned,09-03-2025
+ORD1916,26-01-2025,Karan,karan48@gmail.com,,Delhi,Delhi,Shoes,Fashion,1,1999,15,COD,Returned,30-01-2025
+ORD1917,18-03-2025,Karan,karan94@gmail.com,9227863848,Lucknow,UP,Backpack,Fashion,3,4999,10,NetBanking,Pending,21-03-2025
+ORD1918,16-05-2025,Rohit,rohit9@gmail.com,9745185020,Jaipur,Rajasthan,Headphones,Electronics,2,4999,N/A,Wallet,Delivered,22-05-2025
+ORD1919,23-05-2025,Sneha,sneha41@gmail.com,9450807271,Bengaluru,Karnataka,Headphones,Electronics,5,NULL,0,Wallet,Returned,31-05-2025
+ORD1920,08-05-2025,Anjali,anjali49@gmail.com,9170120064,Mumbai,Maharashtra,Mouse,Electronics,5,1999,15,COD,Pending,10-05-2025
+ORD1921,26-06-2025,Neha,neha71@gmail.com,N/A,Bengaluru,Karnataka,Shoes,Fashion,,4999,20,COD,Returned,04-07-2025
+ORD1922,12-03-2025,Karan,karan39@gmail.com,9760428699,Chennai,Tamil Nadu,Lamp,Home,3,1999,20,NetBanking,Returned,15-03-2025
+ORD1923,01-06-2025,Amit,amit96@gmail.com,9811434048,Pune,Maharashtra,Lamp,Home,5,1999,15,,Cancelled,11-06-2025
+ORD1924,18-03-2025,Rahul,rahul13@gmail.com,9632940741,Jaipur,Rajasthan,Lamp,Home,-1,999,5,COD,Delivered,21-03-2025
+ORD1925,21-01-2025,Pooja,pooja63@gmail.com,9461377871,,West Bengal,Backpack,Fashion,5,999,15,UPI,Cancelled,31-01-2025
+ORD1926,19-04-2025,Pooja,pooja48@gmail.com,9641802139,Ahmedabad,Gujarat,Headphones,Electronics,1,9999,5,UPI,Pending,24-04-2025
+ORD1927,30-05-2025,Vikas,vikas69@gmail.com,9244312092,Lucknow,UP,Table,Furniture,N/A,NULL,20,NetBanking,Pending,
+ORD1928,25-03-2025,Amit,amit92@gmail.com,9848569845,Ahmedabad,Gujarat,Table,Furniture,-1,999,20,Wallet,Returned,30-03-2025
+ORD1929,08-06-2025,Neha,neha70@gmail.com,9561925672,Pune,Maharashtra,Headphones,Electronics,1,1999,5,NetBanking,Returned,11-06-2025
+ORD1930,26-01-2025,Vikas,vikas87@gmail.com,9357681067,Chennai,Tamil Nadu,Mouse,Electronics,4,9999,0,Card,Cancelled,29-01-2025
+ORD1931,07-04-2025,Rahul,rahul91@gmail.com,9769426316,Chennai,Tamil Nadu,Laptop,Electronics,3,1499,N/A,UPI,Pending,17-04-2025
+ORD1932,20-05-2025,Anjali,anjali2@gmail.com,9244225974,Ahmedabad,Gujarat,Bottle,Home,4,N/A,5,Card,Pending,22-05-2025
+ORD1933,18-04-2025,Rahul,rahul85@gmail.com,9103858794,Kolkata,West Bengal,Bottle,Home,5,1499,10,Card,Cancelled,27-04-2025
+ORD1934,04-02-2025,Rohit,rohit26gmail.com,9965483263,Ahmedabad,Gujarat,Watch,Fashion,3,499,5,NetBanking,Pending,09-02-2025
+ORD1935,21-05-2025,Arjun,arjun66@gmail.com,9917097058,Chennai,Tamil Nadu,Watch,Fashion,1,4999,10,Wallet,Pending,25-05-2025
+ORD1936,12-04-2025,Rahul,rahul6@gmail.com,9349799332,Pune,Maharashtra,Shoes,Fashion,2,NULL,0,,Delivered,18-04-2025
+ORD1937,26-01-2025,Amit,amit31@gmail.com,,Chennai,Tamil Nadu,Mouse,Electronics,-1,1999,N/A,NetBanking,Delivered,03-02-2025
+ORD1938,07-03-2025,Pooja,pooja24@gmail.com,9420562730,Jaipur,N/A,Laptop,Electronics,,NULL,20,Card,Cancelled,15-03-2025
+ORD1939,26-01-2025,Vikas,vikas2@gmail.com,9282359183,Delhi,Delhi,Chair,Furniture,N/A,999,15,UPI,Cancelled,05-02-2025
+ORD1940,30-05-2025,Sneha,sneha78@gmail.com,9246631786,Lucknow,UP,Chair,Furniture,N/A,4999,5,UPI,Delivered,02-06-2025
+ORD1941,28-01-2025,Kavita,kavita6@gmail.com,9518595628,Chennai,Tamil Nadu,Bottle,Home,3,499,0,NetBanking,Pending,30-01-2025
+ORD1942,27-04-2025,Vikas,vikas19@gmail.com,9944517782,Jaipur,Rajasthan,Table,Furniture,N/A,999,10,Card,Pending,03-05-2025
+ORD1943,25-04-2025,Anjali,anjali49@gmail.com,9788862069,Lucknow,UP,Mouse,Electronics,1,4999,20,,Returned,02-05-2025
+ORD1944,27-06-2025,Karan,karan49@gmail.com,9218584160,Lucknow,UP,Watch,Fashion,,1999,10,NetBanking,Delivered,07-07-2025
+ORD1945,20-04-2025,Suresh,suresh87@gmail.com,9163122517,Delhi,Delhi,Headphones,Electronics,5,1999,20,NetBanking,Pending,29-04-2025
+ORD1946,16-03-2025,Pooja,pooja56@gmail.com,9879643548,Ahmedabad,Gujarat,Laptop,Electronics,2,1499,10,NetBanking,Delivered,18-03-2025
+ORD1947,10-05-2025,Vikas,vikas68@gmail.com,9867098228,Delhi,Delhi,Laptop,Electronics,4,9999,,,Cancelled,
+ORD1948,23-02-2025,Neha,neha3@gmail.com,9898624180,Hyderabad,Telangana,Backpack,Fashion,N/A,4999,20,UPI,Cancelled,25-02-2025
+ORD1949,06-01-2025,Kavita,kavita50@gmail.com,9352433425,Jaipur,Rajasthan,Headphones,Electronics,5,4999,20,N/A,Pending,13-01-2025
+ORD1950,18-03-2025,Kavita,kavita71@gmail.com,9143626628,Delhi,Delhi,Backpack,Fashion,2,499,5,UPI,Pending,21-03-2025
+ORD1951,23-03-2025,Pooja,pooja48@gmail.com,9715609589,Mumbai,N/A,Bottle,Home,1,NULL,5,Wallet,Pending,31-03-2025
+ORD1952,28-05-2025,Rahul,rahul91@gmail.com,9868921597,Delhi,Delhi,Bottle,Home,1,9999,0,Card,Returned,07-06-2025
+ORD1953,25-04-2025,Manish,manish1@gmail.com,9670026395,Lucknow,UP,Bottle,Home,2,1499,5,Card,Returned,04-05-2025
+ORD1954,05-01-2025,Rohit,rohit13@gmail.com,9852928709,Lucknow,UP,Table,Furniture,2,1499,0,Wallet,Pending,07-01-2025
+ORD1955,29-04-2025,Vikas,vikas55@gmail.com,9360170812,Ahmedabad,Gujarat,Watch,Fashion,2,999,15,UPI,Returned,
+ORD1956,09-03-2025,Divya,divya64@gmail.com,9974988696,Mumbai,Maharashtra,Bottle,Home,2,1999,10,UPI,Pending,16-03-2025
+ORD1957,02-03-2025,Anjali,anjali81@gmail.com,9259880979,Mumbai,Maharashtra,Table,Furniture,NULL,4999,10,Card,Delivered,06-03-2025
+ORD1958,11-04-2025,Neha,neha54@gmail.com,9850320018,Hyderabad,Telangana,Bottle,Home,5,1999,15,COD,Cancelled,14-04-2025
+ORD1959,19-06-2025,Neha,neha47gmail.com,9216880122,Ahmedabad,Gujarat,Bottle,Home,2,1499,10,Wallet,Delivered,22-06-2025
+ORD1960,08-02-2025,Manish,manish33@gmail.com,9375713180,Kolkata,N/A,Table,Furniture,3,9999,0,NetBanking,Delivered,18-02-2025
+ORD1961,21-05-2025,Amit,amit1@gmail.com,9462240948,Kolkata,West Bengal,Lamp,Home,1,1499,15,Wallet,Delivered,23-05-2025
+ORD1962,30-03-2025,Kavita,kavita6@gmail.com,9433935946,Bengaluru,Karnataka,Mouse,Electronics,1,N/A,10,NetBanking,Delivered,
+ORD1963,03-03-2025,Rohit,rohit83@gmail.com,9317578493,Jaipur,Rajasthan,Watch,Fashion,5,4999,0,COD,Pending,08-03-2025
+ORD1964,18-03-2025,Anjali,anjali31@gmail.com,9733179112,Chennai,Tamil Nadu,Chair,Furniture,1,1999,5,COD,Pending,24-03-2025
+ORD1965,26-01-2025,Rahul,rahul82@gmail.com,9110120646,Pune,Maharashtra,Shoes,Fashion,5,499,N/A,NetBanking,Delivered,28-01-2025
+ORD1966,01-05-2025,Anjali,anjali8@gmail.com,9213584298,Hyderabad,Telangana,Watch,Fashion,4,999,,NetBanking,Delivered,10-05-2025
+ORD1967,31-01-2025,Anjali,anjali30@gmail.com,9213862140,Delhi,Delhi,Chair,Furniture,5,1499,20,N/A,Returned,06-02-2025
+ORD1968,19-02-2025,Amit,amit51@gmail.com,9519514230,Kolkata,West Bengal,Backpack,Fashion,4,1999,15,,Delivered,26-02-2025
+ORD1969,17-01-2025,Divya,divya74@gmail.com,9903768566,Jaipur,Rajasthan,Watch,Fashion,3,1999,N/A,UPI,Returned,19-01-2025
+ORD1970,16-06-2025,Rahul,rahul21@gmail.com,9220802644,Kolkata,West Bengal,Mouse,Electronics,3,999,N/A,UPI,Delivered,19-06-2025
+ORD1971,04-01-2025,Vikas,vikas13@gmail.com,9491624145,Ahmedabad,Gujarat,Table,Furniture,2,4999,5,UPI,Pending,
+ORD1972,05-01-2025,Suresh,suresh64@gmail.com,9642845581,Kolkata,West Bengal,Watch,Fashion,2,1499,0,UPI,Delivered,12-01-2025
+ORD1973,26-01-2025,Pooja,pooja73@gmail.com,9266177088,Hyderabad,Telangana,Backpack,Fashion,2,499,,Wallet,Cancelled,03-02-2025
+ORD1974,29-04-2025,Neha,neha57@gmail.com,,Ahmedabad,Gujarat,Bottle,Home,4,9999,15,UPI,Returned,N/A
+ORD1975,23-03-2025,Vikas,vikas24@gmail.com,9423963056,Ahmedabad,Gujarat,Mouse,Electronics,2,1499,15,Wallet,Returned,27-03-2025
+ORD1976,23-05-2025,Rahul,rahul58@gmail.com,N/A,Hyderabad,Telangana,Watch,Fashion,2,999,15,Card,Cancelled,28-05-2025
+ORD1977,16-05-2025,Karan,karan78@gmail.com,9956127755,Mumbai,Maharashtra,Table,Furniture,2,9999,10,COD,Pending,18-05-2025
+ORD1978,25-06-2025,Kavita,kavita19@gmail.com,9451512881,Kolkata,West Bengal,Bottle,Home,3,9999,15,Wallet,Delivered,02-07-2025
+ORD1979,30-03-2025,Priya,N/A,9665828379,Mumbai,Maharashtra,Laptop,Electronics,2,999,5,Card,Delivered,N/A
+ORD1980,20-01-2025,Kavita,kavita63@gmail.com,9554122340,Jaipur,Rajasthan,Backpack,Fashion,3,N/A,20,NetBanking,Returned,
+ORD1981,14-02-2025,Kavita,kavita75gmail.com,9965942293,Jaipur,Rajasthan,Table,Furniture,5,499,NULL,COD,Returned,20-02-2025
+ORD1982,07-05-2025,Neha,neha4@gmail.com,9915478157,Delhi,Delhi,Watch,Fashion,2,499,0,COD,Returned,15-05-2025
+ORD1983,28-04-2025,Suresh,suresh74@gmail.com,9271701718,Kolkata,West Bengal,Laptop,Electronics,1,4999,N/A,COD,Cancelled,
+ORD1984,31-03-2025,Pooja,pooja71@gmail.com,9749303788,Bengaluru,Karnataka,Headphones,Electronics,1,4999,,COD,Pending,08-04-2025
+ORD1985,16-01-2025,Priya,priya58@gmail.com,9278460662,Ahmedabad,Gujarat,Laptop,Electronics,3,9999,0,UPI,Delivered,18-01-2025
+ORD1986,18-04-2025,Sneha,sneha3@gmail.com,9210898998,Kolkata,West Bengal,Backpack,Fashion,N/A,499,10,Card,Pending,28-04-2025
+ORD1987,27-05-2025,Pooja,pooja21@gmail.com,9107044325,Jaipur,Rajasthan,Mouse,Electronics,3,499,,Card,Cancelled,29-05-2025
+ORD1988,27-02-2025,Pooja,pooja71@gmail.com,9769780425,Bengaluru,Karnataka,Mouse,Electronics,2,999,5,,Pending,09-03-2025
+ORD1989,15-06-2025,Amit,amit35@gmail.com,9161774738,Chennai,Tamil Nadu,Table,Furniture,5,999,0,Wallet,Delivered,24-06-2025
+ORD1990,28-04-2025,Sneha,sneha9@gmail.com,9387979376,Pune,Maharashtra,Shoes,Fashion,1,999,0,UPI,Delivered,06-05-2025
+ORD1991,02-02-2025,Kavita,kavita61@gmail.com,9528038396,Mumbai,Maharashtra,Mouse,Electronics,5,1999,5,,Returned,12-02-2025
+ORD1992,10-03-2025,Amit,amit25@gmail.com,9347252354,Lucknow,UP,Bottle,Home,2,N/A,10,UPI,Delivered,19-03-2025
+ORD1993,13-06-2025,Anjali,anjali17@gmail.com,9264631914,Pune,Maharashtra,Bottle,Home,3,4999,20,UPI,Cancelled,22-06-2025
+ORD1994,07-05-2025,Anjali,anjali74@gmail.com,9282703106,Kolkata,West Bengal,Shoes,Fashion,NULL,499,15,COD,Delivered,17-05-2025
+ORD1995,27-03-2025,Manish,manish95@gmail.com,9284464806,Lucknow,UP,Headphones,Electronics,-1,499,10,Card,Returned,01-04-2025
+ORD1996,13-06-2025,Divya,divya75@gmail.com,9476199474,Delhi,Delhi,Shoes,Fashion,4,1499,20,NetBanking,Cancelled,15-06-2025
+ORD1997,24-01-2025,Amit,amit32@gmail.com,9287908153,,N/A,Table,Furniture,4,NULL,0,COD,Pending,31-01-2025
+ORD1998,21-04-2025,Rohit,N/A,9180392318,Delhi,Delhi,Laptop,Electronics,2,999,,Wallet,Pending,N/A
+ORD1999,01-06-2025,kavita,N/A,9595428333,Chennai,Tamil Nadu,Bottle,Home,4,499,15,Wallet,Cancelled,11-06-2025
+ORD2000,01-04-2025,Pooja,pooja60@gmail.com,9987085078,Hyderabad,Telangana,Watch,Fashion,2,499,N/A,NetBanking,Cancelled,04-04-2025
+ORD2001,22-04-2025,Vikas,vikas50@gmail.com,9904088531,Bengaluru,Karnataka,Table,Furniture,4,499,5,NetBanking,Cancelled,24-04-2025
+ORD1137,20-01-2025,Amit,amit75@gmail.com,9437190678,Hyderabad,Telangana,Laptop,Electronics,4,499,NULL,COD,Pending,27-01-2025
+ORD1138,07-02-2025,Vikas,vikas51@gmail.com,9286689063,Delhi,Delhi,Lamp,Home,2,NULL,NULL,UPI,Pending,
+ORD1139,26-02-2025,Kavita,kavita88@gmail.com,9377906552,Pune,Maharashtra,Headphones,Electronics,1,1499,,UPI,Returned,06-03-2025
+ORD1140,12-04-2025,Priya,priya23@gmail.com,9578901124,Jaipur,Rajasthan,Laptop,Electronics,4,4999,0,Card,Delivered,22-04-2025
+ORD1141,05-03-2025,Manish,manish3@gmail.com,9684671539,Chennai,Tamil Nadu,Shoes,Fashion,2,NULL,0,COD,Pending,14-03-2025
+ORD1142,16-05-2025,Pooja,pooja21@gmail.com,9976479512,Delhi,Delhi,Backpack,Fashion,4,999,20,COD,Pending,23-05-2025
+ORD1143,26-05-2025,Pooja,pooja64@gmail.com,N/A,Delhi,Delhi,Lamp,Home,3,999,10,COD,Pending,
+ORD1959,19-06-2025,Neha,neha47gmail.com,9216880122,Ahmedabad,Gujarat,Bottle,Home,2,1499,10,Wallet,Delivered,22-06-2025
+ORD1960,08-02-2025,Manish,manish33@gmail.com,9375713180,Kolkata,N/A,Table,Furniture,3,9999,0,NetBanking,Delivered,18-02-2025
+ORD1961,21-05-2025,Amit,amit1@gmail.com,9462240948,Kolkata,West Bengal,Lamp,Home,1,1499,15,Wallet,Delivered,23-05-2025
+ORD1962,30-03-2025,Kavita,kavita6@gmail.com,9433935946,Bengaluru,Karnataka,Mouse,Electronics,1,N/A,10,NetBanking,Delivered,
+ORD1963,03-03-2025,Rohit,rohit83@gmail.com,9317578493,Jaipur,Rajasthan,Watch,Fashion,5,4999,0,COD,Pending,08-03-2025
+ORD1964,18-03-2025,Anjali,anjali31@gmail.com,9733179112,Chennai,Tamil Nadu,Chair,Furniture,1,1999,5,COD,Pending,24-03-2025
+ORD1965,26-01-2025,Rahul,rahul82@gmail.com,9110120646,Pune,Maharashtra,Shoes,Fashion,5,499,N/A,NetBanking,Delivered,28-01-2025
+ORD1939,26-01-2025,Vikas,vikas2@gmail.com,9282359183,Delhi,Delhi,Chair,Furniture,N/A,999,15,UPI,Cancelled,05-02-2025
+ORD1940,30-05-2025,Sneha,sneha78@gmail.com,9246631786,Lucknow,UP,Chair,Furniture,N/A,4999,5,UPI,Delivered,02-06-2025
+ORD1941,28-01-2025,Kavita,kavita6@gmail.com,9518595628,Chennai,Tamil Nadu,Bottle,Home,3,499,0,NetBanking,Pending,30-01-2025

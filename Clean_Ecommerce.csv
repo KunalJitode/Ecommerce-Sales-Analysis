@@ -1,0 +1,782 @@
+Order_ID,Order_Date,Customer_Name,Email,Phone,City,State,Product,Category,Qty,Unit_Price,Discount,Payment_Mode,Order_Status,Delivery_Date,Sales,Net_Amount,Profit,Month,Year,Weekday
+ORD1002,2025-06-13,Divya,divya29@gmail.com,9685582861.0,Pune,Maharashtra,Watch,Fashion,5.0,4999.0,20.0,Wallet,Cancelled,2025-06-15,24995.0,19996.0,3999.2000000000003,June,2025,Friday
+ORD1003,2025-02-10,Sneha,sneha28@gmail.com,9203848421.0,Lucknow,Up,Chair,Furniture,5.0,,0.0,NetBanking,Cancelled,2025-02-13,,,,February,2025,Monday
+ORD1004,2025-01-12,Manish,manish11@gmail.com,9586845604.0,Lucknow,Up,Bottle,Home,1.0,999.0,5.0,Wallet,Cancelled,2025-01-22,999.0,949.05,189.81,January,2025,Sunday
+ORD1005,2025-02-26,Kavita,kavita8@gmail.com,9387484583.0,Pune,Maharashtra,Shoes,Fashion,4.0,9999.0,10.0,NetBanking,Cancelled,2025-03-06,39996.0,35996.4,7199.280000000001,February,2025,Wednesday
+ORD1006,2025-05-30,Vikas,vikas18@gmail.com,Unknown,Pune,Maharashtra,Table,Furniture,4.0,1999.0,20.0,UPI,Pending,2025-06-09,7996.0,6396.8,1279.3600000000001,May,2025,Friday
+ORD1008,2025-01-05,Sneha,sneha40@gmail.com,9184564737.0,Pune,Maharashtra,Lamp,Home,2.0,4999.0,20.0,Wallet,Returned,2025-01-10,9998.0,7998.4,1599.68,January,2025,Sunday
+ORD1009,2025-03-21,Arjun,arjun57@gmail.com,9168747287.0,Lucknow,Up,Backpack,Fashion,1.0,499.0,0.0,UPI,Returned,2025-03-30,499.0,499.0,99.80000000000001,March,2025,Friday
+ORD1010,2025-02-24,Divya,divya74@gmail.com,9537077308.0,Bengaluru,Karnataka,Shoes,Fashion,4.0,499.0,0.0,COD,Pending,2025-03-01,1996.0,1996.0,399.20000000000005,February,2025,Monday
+ORD1011,2025-05-18,Priya,priya60@gmail.com,9690907304.0,Pune,Maharashtra,Chair,Furniture,2.0,1999.0,15.0,Card,Delivered,2025-05-18,3998.0,3398.3,679.6600000000001,May,2025,Sunday
+ORD1012,2025-04-10,Manish,manish37@gmail.com,9696751693.0,Chennai,Tamil Nadu,Chair,Furniture,5.0,,0.0,NetBanking,Returned,2025-04-10,,,,April,2025,Thursday
+ORD1013,2025-05-11,Amit,amit9@gmail.com,9711684318.0,Bengaluru,Karnataka,Watch,Fashion,5.0,1499.0,5.0,COD,Returned,2025-05-15,7495.0,7120.25,1424.0500000000002,May,2025,Sunday
+ORD1015,2025-01-03,Karan,karan85@gmail.com,9214929002.0,Ahmedabad,Gujarat,Laptop,Electronics,2.0,1499.0,10.0,UPI,Pending,2025-01-09,2998.0,2698.2,539.64,January,2025,Friday
+ORD1016,2025-01-12,Manish,manish34@gmail.com,9702269164.0,Delhi,Delhi,Mouse,Electronics,3.0,999.0,0.0,UPI,Cancelled,2025-01-17,2997.0,2997.0,599.4,January,2025,Sunday
+ORD1018,2025-04-08,Kavita,kavita26@gmail.com,9953995721.0,Bengaluru,Karnataka,Table,Furniture,1.0,1499.0,20.0,NetBanking,Cancelled,2025-04-11,1499.0,1199.2,239.84000000000003,April,2025,Tuesday
+ORD1019,2025-03-08,Rahul,rahul77@gmail.com,9750911797.0,Ahmedabad,Gujarat,Laptop,Electronics,4.0,,20.0,Card,Cancelled,2025-03-15,,,,March,2025,Saturday
+ORD1020,2025-06-09,Kavita,kavita39@gmail.com,9848621833.0,Mumbai,Maharashtra,Table,Furniture,2.0,1499.0,0.0,Card,Delivered,2025-06-16,2998.0,2998.0,599.6,June,2025,Monday
+ORD1021,2025-04-30,Arjun,arjun61@gmail.com,9807435606.0,Pune,Maharashtra,Backpack,Fashion,2.0,999.0,5.0,,Returned,2025-05-03,1998.0,1898.1,379.62,April,2025,Wednesday
+ORD1022,2025-04-27,Arjun,arjun92@gmail.com,9804436922.0,Delhi,Delhi,Watch,Fashion,2.0,9999.0,0.0,UPI,Delivered,2025-05-06,19998.0,19998.0,3999.6000000000004,April,2025,Sunday
+ORD1023,2025-06-20,Karan,karan97@gmail.com,9642001424.0,Hyderabad,Telangana,Mouse,Electronics,4.0,999.0,10.0,NetBanking,Delivered,2025-06-26,3996.0,3596.4,719.2800000000001,June,2025,Friday
+ORD1024,2025-04-23,Rahul,rahul43@gmail.com,9348315126.0,Hyderabad,Telangana,Watch,Fashion,3.0,1999.0,0.0,Wallet,Pending,2025-05-01,5997.0,5997.0,1199.4,April,2025,Wednesday
+ORD1025,2025-05-03,Sneha,sneha50@gmail.com,9902638839.0,Ahmedabad,Gujarat,Headphones,Electronics,4.0,1999.0,15.0,Wallet,Returned,2025-05-13,7996.0,6796.6,1359.3200000000002,May,2025,Saturday
+ORD1026,2025-01-07,Pooja,pooja4@gmail.com,9295130056.0,Delhi,Delhi,Headphones,Electronics,4.0,1999.0,0.0,NetBanking,Pending,2025-01-14,7996.0,7996.0,1599.2,January,2025,Tuesday
+ORD1027,2025-02-27,Manish,manish6@gmail.com,9121882877.0,Kolkata,West Bengal,Watch,Fashion,2.0,1499.0,5.0,UPI,Returned,2025-03-02,2998.0,2848.1,569.62,February,2025,Thursday
+ORD1028,2025-05-29,Rahul,rahul49@gmail.com,9841541582.0,Bengaluru,Karnataka,Backpack,Fashion,5.0,1499.0,10.0,COD,Pending,2025-06-07,7495.0,6745.5,1349.1000000000001,May,2025,Thursday
+ORD1029,2025-01-28,Sneha,sneha59@gmail.com,9798423334.0,Mumbai,Maharashtra,Headphones,Electronics,5.0,999.0,0.0,Wallet,Returned,2025-02-05,4995.0,4995.0,999.0,January,2025,Tuesday
+ORD1031,2025-03-17,Divya,divya85@gmail.com,9556881239.0,Ahmedabad,Gujarat,Bottle,Home,2.0,,0.0,Card,Returned,2025-03-26,,,,March,2025,Monday
+ORD1032,2025-03-12,Manish,manish37@gmail.com,9487493096.0,Jaipur,Rajasthan,Mouse,Electronics,1.0,9999.0,15.0,UPI,Cancelled,2025-03-21,9999.0,8499.15,1699.83,March,2025,Wednesday
+ORD1034,2025-04-26,Rahul,rahul55@gmail.com,9894664845.0,Pune,Maharashtra,Laptop,Electronics,1.0,999.0,5.0,,Delivered,2025-05-05,999.0,949.05,189.81,April,2025,Saturday
+ORD1036,2025-04-23,Divya,divya52@gmail.com,9186373782.0,Kolkata,West Bengal,Shoes,Fashion,1.0,,20.0,UPI,Cancelled,2025-04-27,,,,April,2025,Wednesday
+ORD1037,2025-05-01,Anjali,anjali24@gmail.com,9197970787.0,Chennai,Tamil Nadu,Watch,Fashion,3.0,1999.0,15.0,NetBanking,Pending,2025-05-08,5997.0,5097.45,1019.49,May,2025,Thursday
+ORD1039,2025-02-10,Neha,neha12@gmail.com,9226128312.0,Jaipur,Rajasthan,Lamp,Home,4.0,1999.0,20.0,Card,Returned,2025-02-16,7996.0,6396.8,1279.3600000000001,February,2025,Monday
+ORD1040,2025-04-17,Manish,manish1@gmail.com,9808605988.0,Chennai,Tamil Nadu,Headphones,Electronics,5.0,1999.0,10.0,Card,Delivered,2025-04-25,9995.0,8995.5,1799.1000000000001,April,2025,Thursday
+ORD1041,2025-01-12,Anjali,anjali49@gmail.com,9263321843.0,Chennai,Tamil Nadu,Backpack,Fashion,1.0,1999.0,0.0,UPI,Returned,2025-01-16,1999.0,1999.0,399.8,January,2025,Sunday
+ORD1042,2025-01-20,Rahul,rahul89@gmail.com,9824085842.0,Ahmedabad,Gujarat,Headphones,Electronics,1.0,999.0,10.0,UPI,Delivered,2025-01-23,999.0,899.1,179.82000000000002,January,2025,Monday
+ORD1044,2025-04-28,Neha,neha60@gmail.com,9574303740.0,Lucknow,Up,Table,Furniture,4.0,999.0,15.0,Wallet,Cancelled,2025-05-04,3996.0,3396.6,679.32,April,2025,Monday
+ORD1045,2025-01-06,Arjun,arjun2@gmail.com,9152660856.0,Kolkata,West Bengal,Bottle,Home,2.0,1499.0,5.0,Card,Pending,2025-01-08,2998.0,2848.1,569.62,January,2025,Monday
+ORD1046,2025-03-21,Neha,neha94@gmail.com,9546143048.0,Jaipur,Rajasthan,Shoes,Fashion,3.0,1499.0,15.0,COD,Cancelled,2025-03-30,4497.0,3822.45,764.49,March,2025,Friday
+ORD1047,2025-01-20,Vikas,vikas93@gmail.com,9698409868.0,Lucknow,Up,Bottle,Home,4.0,9999.0,20.0,COD,Pending,2025-01-29,39996.0,31996.8,6399.360000000001,January,2025,Monday
+ORD1048,2025-01-07,Karan,karan79@gmail.com,9852775879.0,Mumbai,Maharashtra,Chair,Furniture,3.0,499.0,0.0,Card,Delivered,2025-01-17,1497.0,1497.0,299.40000000000003,January,2025,Tuesday
+ORD1049,2025-04-18,Divya,divya54@gmail.com,9400368694.0,Delhi,Delhi,Headphones,Electronics,3.0,,20.0,COD,Pending,2025-04-23,,,,April,2025,Friday
+ORD1050,2025-02-01,Kavita,kavita85@gmail.com,9154308262.0,Lucknow,Up,Backpack,Fashion,5.0,999.0,5.0,Card,Pending,2025-02-05,4995.0,4745.25,949.0500000000001,February,2025,Saturday
+ORD1052,2025-04-26,Pooja,pooja85@gmail.com,9165310776.0,Chennai,Tamil Nadu,Watch,Fashion,4.0,,0.0,UPI,Returned,2025-05-06,,,,April,2025,Saturday
+ORD1053,2025-03-25,Pooja,pooja59@gmail.com,9222851168.0,Ahmedabad,Gujarat,Headphones,Electronics,4.0,1999.0,0.0,COD,Cancelled,2025-03-29,7996.0,7996.0,1599.2,March,2025,Tuesday
+ORD1054,2025-06-25,Rohit,rohit11@gmail.com,9971630639.0,Jaipur,Rajasthan,Lamp,Home,1.0,9999.0,15.0,UPI,Cancelled,2025-07-02,9999.0,8499.15,1699.83,June,2025,Wednesday
+ORD1055,2025-01-27,Vikas,vikas62@gmail.com,9494665673.0,Pune,Maharashtra,Table,Furniture,5.0,9999.0,20.0,COD,Pending,2025-02-02,49995.0,39996.0,7999.200000000001,January,2025,Monday
+ORD1056,2025-03-28,Amit,amit73@gmail.com,9132917811.0,Pune,Maharashtra,Table,Furniture,2.0,9999.0,20.0,UPI,Returned,2025-03-30,19998.0,15998.4,3199.6800000000003,March,2025,Friday
+ORD1057,2025-06-22,Anjali,anjali63@gmail.com,9650127661.0,Pune,Maharashtra,Backpack,Fashion,3.0,,20.0,Card,Cancelled,2025-06-26,,,,June,2025,Sunday
+ORD1059,2025-03-16,Neha,neha22@gmail.com,9488536370.0,Pune,Maharashtra,Table,Furniture,5.0,,10.0,Card,Pending,2025-03-19,,,,March,2025,Sunday
+ORD1062,2025-01-11,Manish,manish25@gmail.com,9166436383.0,Chennai,Tamil Nadu,Shoes,Fashion,1.0,999.0,0.0,Wallet,Returned,2025-01-17,999.0,999.0,199.8,January,2025,Saturday
+ORD1063,2025-04-10,Sneha,sneha7@gmail.com,Unknown,Pune,Maharashtra,Bottle,Home,5.0,1499.0,0.0,COD,Cancelled,2025-04-18,7495.0,7495.0,1499.0,April,2025,Thursday
+ORD1064,2025-02-03,Rohit,rohit49@gmail.com,9854658900.0,Ahmedabad,Gujarat,Lamp,Home,3.0,999.0,15.0,Card,Returned,2025-02-03,2997.0,2547.45,509.49,February,2025,Monday
+ORD1065,2025-01-26,Karan,karan68@gmail.com,9240712839.0,Kolkata,West Bengal,Backpack,Fashion,2.0,499.0,5.0,NetBanking,Cancelled,2025-02-04,998.0,948.1,189.62,January,2025,Sunday
+ORD1066,2025-03-01,Rahul,rahul61@gmail.com,9712483158.0,Chennai,Tamil Nadu,Table,Furniture,4.0,999.0,5.0,UPI,Delivered,2025-03-11,3996.0,3796.2,759.24,March,2025,Saturday
+ORD1067,2025-01-27,Karan,karan37@gmail.com,9651208305.0,Jaipur,Rajasthan,Laptop,Electronics,3.0,1999.0,0.0,Card,Delivered,2025-02-03,5997.0,5997.0,1199.4,January,2025,Monday
+ORD1068,2025-02-27,Suresh,suresh92@gmail.com,9408034406.0,Chennai,Tamil Nadu,Headphones,Electronics,1.0,499.0,5.0,NetBanking,Delivered,2025-03-05,499.0,474.05,94.81,February,2025,Thursday
+ORD1069,2025-03-02,Neha,neha82@gmail.com,9636687537.0,Kolkata,West Bengal,Backpack,Fashion,2.0,499.0,5.0,Card,Pending,2025-03-09,998.0,948.1,189.62,March,2025,Sunday
+ORD1070,2025-01-18,Karan,karan65@gmail.com,9782546314.0,Hyderabad,Telangana,Chair,Furniture,1.0,9999.0,0.0,COD,Returned,2025-01-18,9999.0,9999.0,1999.8000000000002,January,2025,Saturday
+ORD1072,2025-05-02,Manish,manish37@gmail.com,9456401418.0,Mumbai,Maharashtra,Table,Furniture,4.0,999.0,15.0,NetBanking,Cancelled,2025-05-10,3996.0,3396.6,679.32,May,2025,Friday
+ORD1073,2025-01-21,Kavita,kavita38@gmail.com,9429097422.0,Chennai,Tamil Nadu,Headphones,Electronics,1.0,1499.0,15.0,UPI,Pending,2025-01-29,1499.0,1274.15,254.83000000000004,January,2025,Tuesday
+ORD1074,2025-04-04,Divya,divya4@gmail.com,9137365109.0,Jaipur,Rajasthan,Shoes,Fashion,5.0,,0.0,COD,Cancelled,2025-04-07,,,,April,2025,Friday
+ORD1076,2025-04-26,Divya,divya12@gmail.com,9817087513.0,Lucknow,Up,Bottle,Home,2.0,9999.0,10.0,UPI,Returned,2025-05-01,19998.0,17998.2,3599.6400000000003,April,2025,Saturday
+ORD1077,2025-05-07,Karan,karan60@gmail.com,9192573170.0,Pune,Maharashtra,Headphones,Electronics,4.0,499.0,0.0,UPI,Delivered,2025-05-17,1996.0,1996.0,399.20000000000005,May,2025,Wednesday
+ORD1079,2025-03-12,Rahul,rahul12@gmail.com,9265564833.0,Jaipur,Rajasthan,Backpack,Fashion,5.0,,0.0,,Cancelled,2025-03-20,,,,March,2025,Wednesday
+ORD1081,2025-04-05,Rohit,rohit60@gmail.com,9154337019.0,Mumbai,Maharashtra,Table,Furniture,2.0,4999.0,5.0,Wallet,Delivered,2025-04-11,9998.0,9498.1,1899.6200000000001,April,2025,Saturday
+ORD1082,2025-05-08,Priya,priya31@gmail.com,Unknown,Chennai,Tamil Nadu,Headphones,Electronics,1.0,1999.0,0.0,COD,Delivered,2025-05-16,1999.0,1999.0,399.8,May,2025,Thursday
+ORD1083,2025-01-14,Vikas,vikas37@gmail.com,9400347789.0,Kolkata,West Bengal,Watch,Fashion,3.0,1499.0,5.0,Wallet,Pending,2025-01-14,4497.0,4272.15,854.43,January,2025,Tuesday
+ORD1084,2025-02-05,Manish,manish59@gmail.com,9758276886.0,Lucknow,Up,Bottle,Home,5.0,4999.0,20.0,UPI,Cancelled,2025-02-08,24995.0,19996.0,3999.2000000000003,February,2025,Wednesday
+ORD1085,2025-04-17,Manish,manish89@gmail.com,9803935444.0,Kolkata,West Bengal,Backpack,Fashion,5.0,4999.0,15.0,Card,Pending,2025-04-20,24995.0,21245.75,4249.150000000001,April,2025,Thursday
+ORD1086,2025-02-18,Sneha,sneha53@gmail.com,9606382505.0,Delhi,Delhi,Lamp,Home,4.0,1499.0,15.0,COD,Cancelled,2025-02-24,5996.0,5096.6,1019.3200000000002,February,2025,Tuesday
+ORD1087,2025-06-06,Vikas,vikas39@gmail.com,9410315830.0,Bengaluru,Karnataka,Headphones,Electronics,3.0,4999.0,15.0,Wallet,Cancelled,2025-06-10,14997.0,12747.45,2549.4900000000002,June,2025,Friday
+ORD1090,2025-02-14,Kavita,kavita5@gmail.com,9904236062.0,Mumbai,,Backpack,Fashion,3.0,9999.0,15.0,Card,Delivered,2025-02-17,29997.0,25497.45,5099.490000000001,February,2025,Friday
+ORD1091,2025-03-26,Anjali,anjali92@gmail.com,9709650444.0,Bengaluru,Karnataka,Table,Furniture,5.0,1999.0,5.0,Wallet,Cancelled,2025-03-28,9995.0,9495.25,1899.0500000000002,March,2025,Wednesday
+ORD1092,2025-03-08,Anjali,anjali43@gmail.com,Unknown,Lucknow,Up,Watch,Fashion,2.0,4999.0,10.0,COD,Cancelled,2025-03-13,9998.0,8998.2,1799.6400000000003,March,2025,Saturday
+ORD1093,2025-02-04,Anjali,anjali78@gmail.com,9913198930.0,Ahmedabad,Gujarat,Laptop,Electronics,5.0,499.0,20.0,UPI,Pending,2025-02-04,2495.0,1996.0,399.20000000000005,February,2025,Tuesday
+ORD1094,2025-05-21,Vikas,vikas20@gmail.com,9830461452.0,Bengaluru,Karnataka,Lamp,Home,1.0,4999.0,20.0,Wallet,Cancelled,2025-05-29,4999.0,3999.2,799.84,May,2025,Wednesday
+ORD1096,2025-04-07,Arjun,arjun18@gmail.com,9676876906.0,Hyderabad,Telangana,Laptop,Electronics,1.0,1999.0,20.0,Wallet,Returned,2025-04-14,1999.0,1599.2,319.84000000000003,April,2025,Monday
+ORD1098,2025-01-15,Rahul,rahul94@gmail.com,9978731508.0,Lucknow,Up,Lamp,Home,3.0,4999.0,5.0,Wallet,Delivered,2025-01-15,14997.0,14247.15,2849.4300000000003,January,2025,Wednesday
+ORD1099,2025-03-30,Arjun,arjun68@gmail.com,9504221050.0,Jaipur,Rajasthan,Laptop,Electronics,2.0,499.0,15.0,Card,Delivered,2025-04-04,998.0,848.3,169.66,March,2025,Sunday
+ORD1100,2025-03-26,Suresh,suresh48@gmail.com,9388258432.0,Hyderabad,Telangana,Watch,Fashion,5.0,4999.0,5.0,COD,Cancelled,2025-03-28,24995.0,23745.25,4749.05,March,2025,Wednesday
+ORD1101,2025-02-24,Divya,divya97@gmail.com,9319594317.0,Hyderabad,Telangana,Bottle,Home,5.0,1499.0,20.0,Wallet,Pending,2025-03-05,7495.0,5996.0,1199.2,February,2025,Monday
+ORD1102,2025-03-23,Sneha,sneha6@gmail.com,9380004069.0,Ahmedabad,Gujarat,Table,Furniture,2.0,1999.0,5.0,COD,Cancelled,2025-04-01,3998.0,3798.1,759.62,March,2025,Sunday
+ORD1103,2025-06-14,Anjali,anjali46@gmail.com,9682115008.0,Delhi,Delhi,Watch,Fashion,1.0,1999.0,0.0,UPI,Returned,2025-06-14,1999.0,1999.0,399.8,June,2025,Saturday
+ORD1104,2025-05-10,Neha,neha86@gmail.com,9116891857.0,Delhi,Delhi,Chair,Furniture,3.0,1499.0,0.0,Wallet,Returned,2025-05-10,4497.0,4497.0,899.4000000000001,May,2025,Saturday
+ORD1105,2025-01-25,Vikas,vikas68@gmail.com,9184846271.0,Lucknow,Up,Laptop,Electronics,2.0,499.0,0.0,Wallet,Delivered,2025-01-27,998.0,998.0,199.60000000000002,January,2025,Saturday
+ORD1106,2025-06-13,Amit,amit56@gmail.com,9202393989.0,Ahmedabad,Gujarat,Backpack,Fashion,1.0,9999.0,20.0,UPI,Returned,2025-06-20,9999.0,7999.2,1599.8400000000001,June,2025,Friday
+ORD1107,2025-01-05,Pooja,pooja92@gmail.com,9705545509.0,Bengaluru,Karnataka,Lamp,Home,2.0,9999.0,20.0,COD,Pending,2025-01-05,19998.0,15998.4,3199.6800000000003,January,2025,Sunday
+ORD1108,2025-03-01,Sneha,sneha79@gmail.com,9131810311.0,Mumbai,Maharashtra,Laptop,Electronics,4.0,9999.0,15.0,NetBanking,Cancelled,2025-03-04,39996.0,33996.6,6799.32,March,2025,Saturday
+ORD1111,2025-04-22,Rahul,rahul10@gmail.com,9632363811.0,Kolkata,West Bengal,Mouse,Electronics,4.0,4999.0,10.0,Wallet,Returned,2025-04-27,19996.0,17996.4,3599.2800000000007,April,2025,Tuesday
+ORD1112,2025-05-03,Priya,priya38@gmail.com,9939638591.0,Bengaluru,Karnataka,Table,Furniture,5.0,4999.0,20.0,,Delivered,2025-05-08,24995.0,19996.0,3999.2000000000003,May,2025,Saturday
+ORD1113,2025-04-23,Kavita,kavita53@gmail.com,9371314895.0,Jaipur,Rajasthan,Watch,Fashion,5.0,1999.0,15.0,COD,Pending,2025-04-23,9995.0,8495.75,1699.15,April,2025,Wednesday
+ORD1115,2025-06-23,Karan,karan4@gmail.com,9192185888.0,Pune,Maharashtra,Shoes,Fashion,4.0,4999.0,15.0,Wallet,Cancelled,2025-06-23,19996.0,16996.6,3399.3199999999997,June,2025,Monday
+ORD1116,2025-01-12,Rohit,rohit44@gmail.com,9895094534.0,Bengaluru,Karnataka,Shoes,Fashion,4.0,1999.0,5.0,Wallet,Delivered,2025-01-12,7996.0,7596.2,1519.24,January,2025,Sunday
+ORD1118,2025-03-31,Anjali,anjali87@gmail.com,9191001735.0,Jaipur,Rajasthan,Watch,Fashion,2.0,1999.0,20.0,Card,Delivered,2025-04-04,3998.0,3198.4,639.6800000000001,March,2025,Monday
+ORD1119,2025-05-23,Rahul,rahul41@gmail.com,9110290140.0,Chennai,Tamil Nadu,Lamp,Home,4.0,1999.0,15.0,UPI,Pending,2025-05-28,7996.0,6796.6,1359.3200000000002,May,2025,Friday
+ORD1120,2025-03-16,Vikas,vikas22@gmail.com,9631838653.0,Ahmedabad,Gujarat,Bottle,Home,3.0,499.0,15.0,Wallet,Pending,2025-03-21,1497.0,1272.45,254.49,March,2025,Sunday
+ORD1121,2025-03-18,Neha,neha45@gmail.com,9226042285.0,Bengaluru,Karnataka,Shoes,Fashion,5.0,999.0,5.0,UPI,Cancelled,2025-03-28,4995.0,4745.25,949.0500000000001,March,2025,Tuesday
+ORD1122,2025-02-13,Divya,divya74@gmail.com,9829392084.0,Pune,Maharashtra,Table,Furniture,3.0,999.0,5.0,COD,Returned,2025-02-21,2997.0,2847.15,569.4300000000001,February,2025,Thursday
+ORD1123,2025-05-06,Arjun,arjun54@gmail.com,9925583165.0,Pune,Maharashtra,Shoes,Fashion,4.0,499.0,0.0,Wallet,Cancelled,2025-05-16,1996.0,1996.0,399.20000000000005,May,2025,Tuesday
+ORD1124,2025-04-12,Priya,priya64@gmail.com,9720551525.0,Jaipur,Rajasthan,Shoes,Fashion,1.0,,15.0,,Returned,2025-04-14,,,,April,2025,Saturday
+ORD1127,2025-05-25,Arjun,arjun45@gmail.com,9542070132.0,Kolkata,West Bengal,Watch,Fashion,2.0,4999.0,10.0,COD,Returned,2025-05-28,9998.0,8998.2,1799.6400000000003,May,2025,Sunday
+ORD1128,2025-03-05,Pooja,pooja37@gmail.com,9806957378.0,Mumbai,Maharashtra,Laptop,Electronics,3.0,999.0,0.0,NetBanking,Pending,2025-03-07,2997.0,2997.0,599.4,March,2025,Wednesday
+ORD1129,2025-04-03,Amit,amit73@gmail.com,9605748101.0,,Maharashtra,Bottle,Home,1.0,1999.0,20.0,Wallet,Delivered,2025-04-03,1999.0,1599.2,319.84000000000003,April,2025,Thursday
+ORD1130,2025-05-18,Amit,amit40@gmail.com,9266834924.0,Ahmedabad,Gujarat,Watch,Fashion,4.0,999.0,0.0,Wallet,Pending,2025-05-20,3996.0,3996.0,799.2,May,2025,Sunday
+ORD1132,2025-03-11,Rahul,rahul74@gmail.com,9159527291.0,Chennai,Tamil Nadu,Mouse,Electronics,1.0,9999.0,5.0,UPI,Pending,2025-03-13,9999.0,9499.05,1899.81,March,2025,Tuesday
+ORD1133,2025-03-04,Sneha,sneha20@gmail.com,Unknown,Hyderabad,Telangana,Shoes,Fashion,1.0,499.0,0.0,NetBanking,Pending,2025-03-07,499.0,499.0,99.80000000000001,March,2025,Tuesday
+ORD1134,2025-04-30,Manish,manish42@gmail.com,9413097844.0,Kolkata,West Bengal,Laptop,Electronics,5.0,999.0,20.0,Card,Returned,2025-04-30,4995.0,3996.0,799.2,April,2025,Wednesday
+ORD1135,2025-04-15,Karan,karan89@gmail.com,Unknown,Hyderabad,Telangana,Watch,Fashion,2.0,499.0,5.0,UPI,Pending,2025-04-25,998.0,948.1,189.62,April,2025,Tuesday
+ORD1136,2025-04-16,Sneha,sneha96@gmail.com,9980428452.0,Hyderabad,Telangana,Table,Furniture,2.0,1499.0,15.0,COD,Cancelled,2025-04-21,2998.0,2548.3,509.6600000000001,April,2025,Wednesday
+ORD1137,2025-01-20,Amit,amit75@gmail.com,9437190678.0,Hyderabad,Telangana,Laptop,Electronics,4.0,499.0,0.0,COD,Pending,2025-01-27,1996.0,1996.0,399.20000000000005,January,2025,Monday
+ORD1138,2025-02-07,Vikas,vikas51@gmail.com,9286689063.0,Delhi,Delhi,Lamp,Home,2.0,,0.0,UPI,Pending,2025-02-07,,,,February,2025,Friday
+ORD1139,2025-02-26,Kavita,kavita88@gmail.com,9377906552.0,Pune,Maharashtra,Headphones,Electronics,1.0,1499.0,0.0,UPI,Returned,2025-03-06,1499.0,1499.0,299.8,February,2025,Wednesday
+ORD1140,2025-04-12,Priya,priya23@gmail.com,9578901124.0,Jaipur,Rajasthan,Laptop,Electronics,4.0,4999.0,0.0,Card,Delivered,2025-04-22,19996.0,19996.0,3999.2000000000003,April,2025,Saturday
+ORD1141,2025-03-05,Manish,manish3@gmail.com,9684671539.0,Chennai,Tamil Nadu,Shoes,Fashion,2.0,,0.0,COD,Pending,2025-03-14,,,,March,2025,Wednesday
+ORD1142,2025-05-16,Pooja,pooja21@gmail.com,9976479512.0,Delhi,Delhi,Backpack,Fashion,4.0,999.0,20.0,COD,Pending,2025-05-23,3996.0,3196.8,639.3600000000001,May,2025,Friday
+ORD1143,2025-05-26,Pooja,pooja64@gmail.com,Unknown,Delhi,Delhi,Lamp,Home,3.0,999.0,10.0,COD,Pending,2025-05-26,2997.0,2697.3,539.46,May,2025,Monday
+ORD1145,2025-04-07,Divya,divya23@gmail.com,9520478827.0,Kolkata,West Bengal,Backpack,Fashion,5.0,,10.0,Card,Cancelled,2025-04-11,,,,April,2025,Monday
+ORD1146,2025-06-12,Rohit,rohit86@gmail.com,9384769690.0,Bengaluru,Karnataka,Bottle,Home,1.0,,15.0,Wallet,Delivered,2025-06-19,,,,June,2025,Thursday
+ORD1148,2025-06-30,Arjun,arjun56@gmail.com,9303994042.0,Hyderabad,Telangana,Lamp,Home,3.0,499.0,0.0,Wallet,Returned,2025-06-30,1497.0,1497.0,299.40000000000003,June,2025,Monday
+ORD1149,2025-01-01,Rahul,rahul81@gmail.com,Unknown,Jaipur,Rajasthan,Headphones,Electronics,3.0,1999.0,10.0,NetBanking,Delivered,2025-01-09,5997.0,5397.3,1079.46,January,2025,Wednesday
+ORD1150,2025-04-05,Neha,neha60@gmail.com,9262275325.0,Pune,Maharashtra,Lamp,Home,5.0,499.0,20.0,NetBanking,Delivered,2025-04-10,2495.0,1996.0,399.20000000000005,April,2025,Saturday
+ORD1152,2025-02-21,Arjun,arjun77@gmail.com,9171953537.0,Pune,Maharashtra,Shoes,Fashion,5.0,499.0,20.0,Wallet,Pending,2025-02-25,2495.0,1996.0,399.20000000000005,February,2025,Friday
+ORD1153,2025-05-26,Manish,manish13@gmail.com,9407189861.0,Ahmedabad,Gujarat,Bottle,Home,4.0,1999.0,0.0,Card,Delivered,2025-05-26,7996.0,7996.0,1599.2,May,2025,Monday
+ORD1155,2025-02-18,Suresh,suresh95@gmail.com,9160350543.0,Ahmedabad,Gujarat,Lamp,Home,5.0,499.0,5.0,Card,Pending,2025-02-25,2495.0,2370.25,474.05,February,2025,Tuesday
+ORD1156,2025-06-30,Sneha,sneha65@gmail.com,9359779054.0,Lucknow,Up,Headphones,Electronics,3.0,1499.0,0.0,Wallet,Pending,2025-07-05,4497.0,4497.0,899.4000000000001,June,2025,Monday
+ORD1158,2025-04-28,Anjali,anjali67@gmail.com,9649233665.0,Lucknow,Up,Bottle,Home,1.0,1499.0,10.0,COD,Cancelled,2025-05-08,1499.0,1349.1,269.82,April,2025,Monday
+ORD1159,2025-03-03,Manish,manish77@gmail.com,9127332385.0,Chennai,Tamil Nadu,Table,Furniture,1.0,4999.0,10.0,Card,Delivered,2025-03-10,4999.0,4499.1,899.8200000000002,March,2025,Monday
+ORD1160,2025-05-10,Amit,amit72@gmail.com,9377725308.0,Ahmedabad,Gujarat,Shoes,Fashion,2.0,9999.0,15.0,COD,Cancelled,2025-05-16,19998.0,16998.3,3399.66,May,2025,Saturday
+ORD1161,2025-04-29,Anjali,anjali82@gmail.com,9308889819.0,Ahmedabad,Gujarat,Lamp,Home,1.0,999.0,0.0,Wallet,Delivered,2025-05-03,999.0,999.0,199.8,April,2025,Tuesday
+ORD1164,2025-03-29,Anjali,anjali25@gmail.com,9120535029.0,Bengaluru,Karnataka,Laptop,Electronics,5.0,499.0,0.0,COD,Pending,2025-03-31,2495.0,2495.0,499.0,March,2025,Saturday
+ORD1165,2025-06-19,Kavita,kavita89@gmail.com,9371375678.0,Chennai,Tamil Nadu,Chair,Furniture,1.0,1499.0,5.0,UPI,Pending,2025-06-22,1499.0,1424.05,284.81,June,2025,Thursday
+ORD1166,2025-05-08,Vikas,vikas67@gmail.com,9272199842.0,Delhi,Delhi,Headphones,Electronics,1.0,,0.0,NetBanking,Delivered,2025-05-11,,,,May,2025,Thursday
+ORD1167,2025-05-11,Divya,divya33@gmail.com,9383602087.0,Chennai,Tamil Nadu,Chair,Furniture,3.0,1499.0,0.0,UPI,Pending,2025-05-15,4497.0,4497.0,899.4000000000001,May,2025,Sunday
+ORD1168,2025-03-26,Anjali,anjali35@gmail.com,9296354549.0,Pune,Maharashtra,Bottle,Home,4.0,9999.0,5.0,UPI,Returned,2025-03-26,39996.0,37996.2,7599.24,March,2025,Wednesday
+ORD1169,2025-06-01,Pooja,pooja24@gmail.com,9834937767.0,Jaipur,Rajasthan,Table,Furniture,1.0,1499.0,0.0,NetBanking,Returned,2025-06-08,1499.0,1499.0,299.8,June,2025,Sunday
+ORD1171,2025-03-03,Rahul,rahul29@gmail.com,9184643708.0,Chennai,Tamil Nadu,Watch,Fashion,4.0,1999.0,0.0,Wallet,Pending,2025-03-05,7996.0,7996.0,1599.2,March,2025,Monday
+ORD1172,2025-01-24,Pooja,pooja66@gmail.com,9465989408.0,Lucknow,Up,Headphones,Electronics,5.0,9999.0,15.0,Card,Pending,2025-01-30,49995.0,42495.75,8499.15,January,2025,Friday
+ORD1173,2025-05-21,Divya,divya22@gmail.com,9539386707.0,Pune,Maharashtra,Watch,Fashion,4.0,999.0,0.0,UPI,Pending,2025-05-30,3996.0,3996.0,799.2,May,2025,Wednesday
+ORD1175,2025-04-18,Suresh,suresh32@gmail.com,9586239368.0,Jaipur,Rajasthan,Lamp,Home,5.0,9999.0,20.0,Card,Returned,2025-04-24,49995.0,39996.0,7999.200000000001,April,2025,Friday
+ORD1176,2025-06-25,Arjun,arjun91@gmail.com,9845511804.0,Lucknow,Up,Lamp,Home,5.0,9999.0,20.0,Wallet,Pending,2025-06-27,49995.0,39996.0,7999.200000000001,June,2025,Wednesday
+ORD1177,2025-04-08,Arjun,arjun35@gmail.com,9369037833.0,Jaipur,Rajasthan,Bottle,Home,5.0,,0.0,NetBanking,Returned,2025-04-18,,,,April,2025,Tuesday
+ORD1178,2025-04-10,Manish,manish90@gmail.com,9516133637.0,Hyderabad,Telangana,Shoes,Fashion,1.0,,20.0,Wallet,Returned,2025-04-17,,,,April,2025,Thursday
+ORD1184,2025-03-08,Anjali,anjali56@gmail.com,9106333920.0,Kolkata,West Bengal,Chair,Furniture,1.0,4999.0,0.0,COD,Pending,2025-03-17,4999.0,4999.0,999.8000000000001,March,2025,Saturday
+ORD1185,2025-04-08,Arjun,arjun21@gmail.com,9956292577.0,Ahmedabad,Gujarat,Bottle,Home,3.0,499.0,20.0,UPI,Pending,2025-04-16,1497.0,1197.6,239.51999999999998,April,2025,Tuesday
+ORD1186,2025-05-18,Rohit,rohit96@gmail.com,9793563667.0,Ahmedabad,Gujarat,Backpack,Fashion,2.0,,20.0,NetBanking,Delivered,2025-05-21,,,,May,2025,Sunday
+ORD1187,2025-03-16,Rahul,rahul93@gmail.com,9820798124.0,Bengaluru,Karnataka,Laptop,Electronics,4.0,9999.0,20.0,NetBanking,Cancelled,2025-03-24,39996.0,31996.8,6399.360000000001,March,2025,Sunday
+ORD1188,2025-02-13,Vikas,vikas92@gmail.com,9244209787.0,Lucknow,Up,Shoes,Fashion,4.0,999.0,0.0,Card,Returned,2025-02-16,3996.0,3996.0,799.2,February,2025,Thursday
+ORD1189,2025-01-20,Kavita,kavita4@gmail.com,9328450041.0,Delhi,Delhi,Lamp,Home,2.0,999.0,20.0,COD,Returned,2025-01-30,1998.0,1598.4,319.68000000000006,January,2025,Monday
+ORD1190,2025-01-24,Karan,karan31@gmail.com,9278073155.0,Ahmedabad,Gujarat,Backpack,Fashion,2.0,1999.0,0.0,Wallet,Returned,2025-01-24,3998.0,3998.0,799.6,January,2025,Friday
+ORD1191,2025-04-05,Arjun,arjun47@gmail.com,9142847338.0,Lucknow,Up,Bottle,Home,3.0,4999.0,15.0,UPI,Cancelled,2025-04-10,14997.0,12747.45,2549.4900000000002,April,2025,Saturday
+ORD1192,2025-05-13,Kavita,kavita63@gmail.com,Unknown,Jaipur,Rajasthan,Lamp,Home,2.0,999.0,0.0,Wallet,Cancelled,2025-05-22,1998.0,1998.0,399.6,May,2025,Tuesday
+ORD1194,2025-01-22,Pooja,pooja62@gmail.com,9953212504.0,Kolkata,West Bengal,Lamp,Home,3.0,4999.0,5.0,Card,Pending,2025-01-22,14997.0,14247.15,2849.4300000000003,January,2025,Wednesday
+ORD1196,2025-06-28,Vikas,vikas62@gmail.com,9896065791.0,Kolkata,West Bengal,Headphones,Electronics,1.0,4999.0,5.0,,Pending,2025-07-01,4999.0,4749.05,949.8100000000001,June,2025,Saturday
+ORD1197,2025-05-14,Arjun,arjun41@gmail.com,9728536453.0,Mumbai,Maharashtra,Backpack,Fashion,3.0,1999.0,15.0,NetBanking,Delivered,2025-05-24,5997.0,5097.45,1019.49,May,2025,Wednesday
+ORD1199,2025-01-24,Anjali,anjali56@gmail.com,9753939761.0,Delhi,Delhi,Table,Furniture,5.0,4999.0,0.0,Card,Delivered,2025-01-29,24995.0,24995.0,4999.0,January,2025,Friday
+ORD1200,2025-06-18,Karan,karan5@gmail.com,9760555221.0,Jaipur,Rajasthan,Chair,Furniture,1.0,1999.0,15.0,Card,Pending,2025-06-21,1999.0,1699.15,339.83000000000004,June,2025,Wednesday
+ORD1201,2025-01-24,Divya,divya75@gmail.com,9751077748.0,Bengaluru,Karnataka,Chair,Furniture,4.0,4999.0,0.0,UPI,Cancelled,2025-01-30,19996.0,19996.0,3999.2000000000003,January,2025,Friday
+ORD1203,2025-05-13,Divya,divya32@gmail.com,9467212061.0,Pune,Maharashtra,Shoes,Fashion,5.0,9999.0,5.0,Card,Returned,2025-05-19,49995.0,47495.25,9499.050000000001,May,2025,Tuesday
+ORD1204,2025-02-22,Kavita,kavita80@gmail.com,9184275390.0,Chennai,Tamil Nadu,Lamp,Home,4.0,1499.0,20.0,Wallet,Returned,2025-03-04,5996.0,4796.8,959.3600000000001,February,2025,Saturday
+ORD1205,2025-03-13,Manish,manish7@gmail.com,9134963873.0,Ahmedabad,Gujarat,Mouse,Electronics,1.0,1999.0,0.0,,Returned,2025-03-16,1999.0,1999.0,399.8,March,2025,Thursday
+ORD1206,2025-03-25,Kavita,kavita71@gmail.com,9468397022.0,Lucknow,Up,Table,Furniture,3.0,1999.0,5.0,NetBanking,Returned,2025-03-31,5997.0,5697.15,1139.43,March,2025,Tuesday
+ORD1207,2025-03-02,Kavita,kavita19@gmail.com,9110460711.0,Jaipur,Rajasthan,Lamp,Home,3.0,1499.0,20.0,,Pending,2025-03-04,4497.0,3597.6,719.52,March,2025,Sunday
+ORD1208,2025-02-25,Anjali,anjali13@gmail.com,9701671267.0,Ahmedabad,Gujarat,Chair,Furniture,3.0,4999.0,20.0,NetBanking,Returned,2025-03-03,14997.0,11997.6,2399.52,February,2025,Tuesday
+ORD1209,2025-04-01,Karan,karan95@gmail.com,9597950004.0,Jaipur,Rajasthan,Shoes,Fashion,5.0,499.0,0.0,COD,Cancelled,2025-04-07,2495.0,2495.0,499.0,April,2025,Tuesday
+ORD1210,2025-06-04,Rahul,rahul47@gmail.com,9279656450.0,Jaipur,Rajasthan,Laptop,Electronics,1.0,1999.0,0.0,Wallet,Pending,2025-06-04,1999.0,1999.0,399.8,June,2025,Wednesday
+ORD1212,2025-03-11,Amit,amit90@gmail.com,9904137710.0,Kolkata,West Bengal,Lamp,Home,3.0,999.0,15.0,Wallet,Cancelled,2025-03-13,2997.0,2547.45,509.49,March,2025,Tuesday
+ORD1213,2025-01-01,Manish,manish45@gmail.com,9628207587.0,Chennai,Tamil Nadu,Bottle,Home,1.0,999.0,20.0,Card,Returned,2025-01-09,999.0,799.2,159.84000000000003,January,2025,Wednesday
+ORD1214,2025-04-07,Rohit,rohit31@gmail.com,9845095823.0,Mumbai,Maharashtra,Bottle,Home,1.0,1499.0,0.0,Wallet,Cancelled,2025-04-16,1499.0,1499.0,299.8,April,2025,Monday
+ORD1216,2025-03-26,Manish,manish8@gmail.com,9294995530.0,Bengaluru,Karnataka,Table,Furniture,1.0,9999.0,15.0,UPI,Returned,2025-03-29,9999.0,8499.15,1699.83,March,2025,Wednesday
+ORD1217,2025-05-14,Vikas,vikas88@gmail.com,9881938614.0,Delhi,Delhi,Watch,Fashion,3.0,499.0,5.0,Card,Delivered,2025-05-18,1497.0,1422.15,284.43,May,2025,Wednesday
+ORD1219,2025-03-23,Manish,manish45@gmail.com,9840076530.0,Hyderabad,Telangana,Chair,Furniture,4.0,4999.0,5.0,NetBanking,Cancelled,2025-04-01,19996.0,18996.2,3799.2400000000002,March,2025,Sunday
+ORD1220,2025-03-12,Pooja,pooja71@gmail.com,9979843968.0,Mumbai,Maharashtra,Lamp,Home,2.0,4999.0,20.0,UPI,Delivered,2025-03-21,9998.0,7998.4,1599.68,March,2025,Wednesday
+ORD1221,2025-05-22,Rahul,rahul83@gmail.com,9147005473.0,Jaipur,Rajasthan,Watch,Fashion,1.0,,15.0,NetBanking,Cancelled,2025-05-22,,,,May,2025,Thursday
+ORD1222,2025-02-26,Rohit,rohit27@gmail.com,9602574675.0,Delhi,Delhi,Table,Furniture,1.0,1499.0,0.0,UPI,Returned,2025-03-01,1499.0,1499.0,299.8,February,2025,Wednesday
+ORD1223,2025-01-26,Karan,karan25@gmail.com,9292090149.0,Ahmedabad,Gujarat,Watch,Fashion,5.0,1999.0,15.0,Card,Returned,2025-02-05,9995.0,8495.75,1699.15,January,2025,Sunday
+ORD1224,2025-03-28,Karan,karan57@gmail.com,9448594692.0,Lucknow,Up,Shoes,Fashion,5.0,1999.0,10.0,Wallet,Delivered,2025-03-30,9995.0,8995.5,1799.1000000000001,March,2025,Friday
+ORD1225,2025-01-09,Pooja,pooja18@gmail.com,9338249032.0,Bengaluru,Karnataka,Bottle,Home,5.0,4999.0,0.0,,Cancelled,2025-01-15,24995.0,24995.0,4999.0,January,2025,Thursday
+ORD1226,2025-04-04,Vikas,vikas39@gmail.com,9888412068.0,Pune,Maharashtra,Mouse,Electronics,5.0,499.0,10.0,,Delivered,2025-04-04,2495.0,2245.5,449.1,April,2025,Friday
+ORD1228,2025-04-11,Manish,manish65@gmail.com,9258927104.0,Jaipur,Rajasthan,Chair,Furniture,3.0,,5.0,Wallet,Returned,2025-04-16,,,,April,2025,Friday
+ORD1229,2025-05-24,Divya,divya32@gmail.com,9718494872.0,Pune,Maharashtra,Shoes,Fashion,3.0,9999.0,0.0,COD,Delivered,2025-06-02,29997.0,29997.0,5999.400000000001,May,2025,Saturday
+ORD1230,2025-01-12,Vikas,vikas48@gmail.com,9894119729.0,Delhi,Delhi,Mouse,Electronics,3.0,,0.0,Wallet,Pending,2025-01-22,,,,January,2025,Sunday
+ORD1234,2025-06-18,Divya,divya87@gmail.com,9358085454.0,Kolkata,West Bengal,Backpack,Fashion,5.0,,20.0,Card,Returned,2025-06-28,,,,June,2025,Wednesday
+ORD1235,2025-02-04,Suresh,suresh19@gmail.com,9172814771.0,Ahmedabad,Gujarat,Mouse,Electronics,2.0,1499.0,15.0,COD,Delivered,2025-02-10,2998.0,2548.3,509.6600000000001,February,2025,Tuesday
+ORD1236,2025-02-08,Rohit,rohit4@gmail.com,9708857885.0,Kolkata,West Bengal,Chair,Furniture,4.0,,15.0,COD,Returned,2025-02-17,,,,February,2025,Saturday
+ORD1238,2025-06-05,Priya,priya51@gmail.com,9663961987.0,Delhi,Delhi,Chair,Furniture,2.0,1999.0,0.0,NetBanking,Pending,2025-06-14,3998.0,3998.0,799.6,June,2025,Thursday
+ORD1240,2025-04-27,Divya,divya59@gmail.com,9863934819.0,Jaipur,Rajasthan,Watch,Fashion,3.0,,20.0,Card,Delivered,2025-04-29,,,,April,2025,Sunday
+ORD1241,2025-02-13,Pooja,pooja20@gmail.com,9155094221.0,Hyderabad,Telangana,Headphones,Electronics,2.0,,0.0,NetBanking,Cancelled,2025-02-13,,,,February,2025,Thursday
+ORD1243,2025-06-17,Amit,amit86@gmail.com,9194170046.0,Delhi,Delhi,Mouse,Electronics,5.0,9999.0,20.0,Wallet,Cancelled,2025-06-20,49995.0,39996.0,7999.200000000001,June,2025,Tuesday
+ORD1244,2025-03-18,Suresh,suresh9@gmail.com,Unknown,Chennai,Tamil Nadu,Bottle,Home,4.0,9999.0,0.0,NetBanking,Pending,2025-03-24,39996.0,39996.0,7999.200000000001,March,2025,Tuesday
+ORD1245,2025-04-20,Sneha,sneha74@gmail.com,9704124018.0,Chennai,Tamil Nadu,Headphones,Electronics,5.0,1499.0,0.0,Wallet,Pending,2025-04-25,7495.0,7495.0,1499.0,April,2025,Sunday
+ORD1246,2025-06-07,Priya,priya45@gmail.com,Unknown,Bengaluru,Karnataka,Watch,Fashion,5.0,499.0,0.0,Wallet,Pending,2025-06-12,2495.0,2495.0,499.0,June,2025,Saturday
+ORD1247,2025-03-26,Suresh,suresh61@gmail.com,9773451395.0,Chennai,Tamil Nadu,Shoes,Fashion,4.0,499.0,10.0,COD,Pending,2025-04-02,1996.0,1796.4,359.28000000000003,March,2025,Wednesday
+ORD1248,2025-04-01,Amit,amit4@gmail.com,9278208378.0,Kolkata,West Bengal,Watch,Fashion,3.0,1499.0,10.0,Wallet,Returned,2025-04-07,4497.0,4047.3,809.46,April,2025,Tuesday
+ORD1249,2025-02-25,Amit,amit5@gmail.com,9126773507.0,Chennai,Tamil Nadu,Shoes,Fashion,5.0,1499.0,0.0,NetBanking,Returned,2025-02-27,7495.0,7495.0,1499.0,February,2025,Tuesday
+ORD1250,2025-04-28,Kavita,kavita1@gmail.com,9193497030.0,Lucknow,Up,Lamp,Home,3.0,,5.0,Card,Cancelled,2025-05-05,,,,April,2025,Monday
+ORD1252,2025-02-03,Suresh,suresh14@gmail.com,9856641801.0,Kolkata,West Bengal,Headphones,Electronics,3.0,999.0,20.0,Wallet,Returned,2025-02-03,2997.0,2397.6,479.52,February,2025,Monday
+ORD1253,2025-06-28,Anjali,anjali83@gmail.com,9340297471.0,Jaipur,Rajasthan,Shoes,Fashion,3.0,1499.0,0.0,UPI,Cancelled,2025-07-02,4497.0,4497.0,899.4000000000001,June,2025,Saturday
+ORD1254,2025-03-14,Pooja,pooja66@gmail.com,9449899956.0,Ahmedabad,Gujarat,Lamp,Home,5.0,4999.0,5.0,Wallet,Pending,2025-03-22,24995.0,23745.25,4749.05,March,2025,Friday
+ORD1255,2025-04-22,Sneha,sneha31@gmail.com,9864406274.0,Kolkata,West Bengal,Backpack,Fashion,5.0,,10.0,UPI,Pending,2025-04-30,,,,April,2025,Tuesday
+ORD1256,2025-03-25,Arjun,arjun28@gmail.com,9783042414.0,Delhi,Delhi,Headphones,Electronics,4.0,1999.0,10.0,COD,Delivered,2025-04-01,7996.0,7196.4,1439.28,March,2025,Tuesday
+ORD1257,2025-01-23,Pooja,pooja52@gmail.com,Unknown,Ahmedabad,,Lamp,Home,3.0,,0.0,NetBanking,Delivered,2025-01-31,,,,January,2025,Thursday
+ORD1259,2025-01-22,Manish,manish59@gmail.com,9769207967.0,Jaipur,Rajasthan,Headphones,Electronics,2.0,4999.0,0.0,Card,Cancelled,2025-02-01,9998.0,9998.0,1999.6000000000001,January,2025,Wednesday
+ORD1260,2025-05-28,Neha,neha91@gmail.com,9185967108.0,Jaipur,Rajasthan,Bottle,Home,1.0,4999.0,0.0,UPI,Cancelled,2025-06-04,4999.0,4999.0,999.8000000000001,May,2025,Wednesday
+ORD1261,2025-05-17,Anjali,anjali61@gmail.com,9957085656.0,Mumbai,Maharashtra,Backpack,Fashion,5.0,9999.0,5.0,COD,Pending,2025-05-20,49995.0,47495.25,9499.050000000001,May,2025,Saturday
+ORD1262,2025-02-02,Kavita,kavita33@gmail.com,9115250362.0,Pune,Maharashtra,Mouse,Electronics,3.0,1499.0,5.0,NetBanking,Pending,2025-02-05,4497.0,4272.15,854.43,February,2025,Sunday
+ORD1263,2025-02-07,Kavita,kavita64@gmail.com,9809386103.0,Chennai,Tamil Nadu,Backpack,Fashion,3.0,,0.0,Wallet,Delivered,2025-02-16,,,,February,2025,Friday
+ORD1264,2025-05-17,Arjun,arjun61@gmail.com,9410088282.0,Chennai,Tamil Nadu,Lamp,Home,1.0,,10.0,Wallet,Cancelled,2025-05-23,,,,May,2025,Saturday
+ORD1265,2025-01-26,Pooja,pooja99@gmail.com,9927315167.0,Bengaluru,Karnataka,Mouse,Electronics,1.0,499.0,0.0,UPI,Delivered,2025-02-01,499.0,499.0,99.80000000000001,January,2025,Sunday
+ORD1267,2025-06-13,Rahul,rahul89@gmail.com,9273909699.0,Pune,Maharashtra,Table,Furniture,1.0,1499.0,0.0,Card,Delivered,2025-06-22,1499.0,1499.0,299.8,June,2025,Friday
+ORD1268,2025-01-28,Manish,manish79@gmail.com,9210903699.0,Delhi,Delhi,Bottle,Home,1.0,999.0,0.0,Wallet,Cancelled,2025-02-04,999.0,999.0,199.8,January,2025,Tuesday
+ORD1270,2025-01-21,Manish,manish83@gmail.com,9809457825.0,Bengaluru,Karnataka,Watch,Fashion,3.0,9999.0,5.0,Card,Pending,2025-01-26,29997.0,28497.15,5699.43,January,2025,Tuesday
+ORD1271,2025-05-06,Manish,manish40@gmail.com,9117629000.0,Delhi,Delhi,Chair,Furniture,2.0,9999.0,20.0,NetBanking,Returned,2025-05-08,19998.0,15998.4,3199.6800000000003,May,2025,Tuesday
+ORD1272,2025-02-06,Neha,neha80@gmail.com,9284950962.0,Delhi,Delhi,Watch,Fashion,2.0,499.0,0.0,NetBanking,Returned,2025-02-06,998.0,998.0,199.60000000000002,February,2025,Thursday
+ORD1273,2025-02-21,Manish,manish95@gmail.com,9718439865.0,Ahmedabad,Gujarat,Laptop,Electronics,5.0,499.0,0.0,Wallet,Returned,2025-03-03,2495.0,2495.0,499.0,February,2025,Friday
+ORD1275,2025-05-14,Vikas,vikas79@gmail.com,9757183487.0,Pune,Maharashtra,Shoes,Fashion,5.0,499.0,0.0,NetBanking,Returned,2025-05-19,2495.0,2495.0,499.0,May,2025,Wednesday
+ORD1276,2025-03-12,Rohit,rohit88@gmail.com,9271540556.0,Delhi,Delhi,Laptop,Electronics,3.0,1999.0,0.0,NetBanking,Returned,2025-03-14,5997.0,5997.0,1199.4,March,2025,Wednesday
+ORD1279,2025-02-26,Pooja,pooja82@gmail.com,9693516844.0,Bengaluru,Karnataka,Headphones,Electronics,2.0,1999.0,15.0,Card,Returned,2025-03-03,3998.0,3398.3,679.6600000000001,February,2025,Wednesday
+ORD1280,2025-06-01,Suresh,suresh1@gmail.com,9887564180.0,Ahmedabad,Gujarat,Headphones,Electronics,1.0,999.0,0.0,Wallet,Returned,2025-06-07,999.0,999.0,199.8,June,2025,Sunday
+ORD1281,2025-03-03,Rohit,rohit86@gmail.com,9902392977.0,Kolkata,West Bengal,Mouse,Electronics,4.0,1499.0,0.0,UPI,Delivered,2025-03-10,5996.0,5996.0,1199.2,March,2025,Monday
+ORD1282,2025-05-16,Priya,priya90@gmail.com,9945777677.0,Pune,Maharashtra,Chair,Furniture,3.0,499.0,15.0,COD,Cancelled,2025-05-26,1497.0,1272.45,254.49,May,2025,Friday
+ORD1283,2025-06-30,Divya,divya18@gmail.com,9613778444.0,Kolkata,West Bengal,Laptop,Electronics,3.0,1999.0,0.0,Wallet,Delivered,2025-07-03,5997.0,5997.0,1199.4,June,2025,Monday
+ORD1285,2025-02-08,Karan,karan3@gmail.com,9241763305.0,Chennai,Tamil Nadu,Chair,Furniture,1.0,,20.0,Wallet,Cancelled,2025-02-15,,,,February,2025,Saturday
+ORD1286,2025-05-05,Divya,divya71@gmail.com,9947556242.0,Mumbai,Maharashtra,Headphones,Electronics,3.0,499.0,0.0,Card,Returned,2025-05-11,1497.0,1497.0,299.40000000000003,May,2025,Monday
+ORD1287,2025-02-16,Kavita,kavita86@gmail.com,9439974407.0,Kolkata,West Bengal,Mouse,Electronics,1.0,1499.0,0.0,Card,Cancelled,2025-02-18,1499.0,1499.0,299.8,February,2025,Sunday
+ORD1288,2025-04-14,Manish,manish59@gmail.com,9686419353.0,Ahmedabad,Gujarat,Headphones,Electronics,5.0,4999.0,15.0,UPI,Delivered,2025-04-18,24995.0,21245.75,4249.150000000001,April,2025,Monday
+ORD1289,2025-06-23,Rahul,rahul80@gmail.com,9159091919.0,Kolkata,West Bengal,Laptop,Electronics,3.0,499.0,15.0,UPI,Delivered,2025-06-30,1497.0,1272.45,254.49,June,2025,Monday
+ORD1290,2025-06-04,Neha,neha47@gmail.com,9514585268.0,,Up,Bottle,Home,5.0,,15.0,Wallet,Delivered,2025-06-12,,,,June,2025,Wednesday
+ORD1292,2025-03-16,Neha,neha39@gmail.com,9597627622.0,Bengaluru,,Bottle,Home,4.0,,10.0,Wallet,Returned,2025-03-16,,,,March,2025,Sunday
+ORD1293,2025-03-12,Rohit,rohit47@gmail.com,9774305616.0,Chennai,Tamil Nadu,Shoes,Fashion,5.0,,20.0,COD,Delivered,2025-03-16,,,,March,2025,Wednesday
+ORD1294,2025-04-02,Rahul,rahul82@gmail.com,9668666911.0,Pune,Maharashtra,Mouse,Electronics,5.0,4999.0,10.0,COD,Cancelled,2025-04-09,24995.0,22495.5,4499.1,April,2025,Wednesday
+ORD1298,2025-05-31,Amit,amit4@gmail.com,9722503273.0,Lucknow,Up,Backpack,Fashion,5.0,,0.0,Card,Cancelled,2025-06-10,,,,May,2025,Saturday
+ORD1299,2025-01-02,Rohit,rohit65@gmail.com,9298777291.0,Chennai,Tamil Nadu,Shoes,Fashion,4.0,999.0,10.0,UPI,Returned,2025-01-09,3996.0,3596.4,719.2800000000001,January,2025,Thursday
+ORD1300,2025-06-30,Divya,divya42@gmail.com,9890461268.0,Mumbai,Maharashtra,Laptop,Electronics,3.0,1999.0,0.0,Wallet,Cancelled,2025-07-09,5997.0,5997.0,1199.4,June,2025,Monday
+ORD1302,2025-06-14,Sneha,sneha78@gmail.com,9258241728.0,Chennai,Tamil Nadu,Headphones,Electronics,2.0,,0.0,UPI,Returned,2025-06-21,,,,June,2025,Saturday
+ORD1303,2025-02-09,Pooja,pooja10@gmail.com,9600387133.0,Bengaluru,Karnataka,Lamp,Home,3.0,4999.0,0.0,UPI,Delivered,2025-02-17,14997.0,14997.0,2999.4,February,2025,Sunday
+ORD1304,2025-04-24,Neha,neha85@gmail.com,9627722211.0,Hyderabad,Telangana,Headphones,Electronics,5.0,9999.0,20.0,Wallet,Returned,2025-05-02,49995.0,39996.0,7999.200000000001,April,2025,Thursday
+ORD1305,2025-03-09,Priya,priya46@gmail.com,Unknown,Kolkata,West Bengal,Shoes,Fashion,5.0,,10.0,Wallet,Cancelled,2025-03-17,,,,March,2025,Sunday
+ORD1307,2025-05-27,Pooja,pooja63@gmail.com,9639843588.0,Lucknow,Up,Table,Furniture,1.0,4999.0,10.0,,Delivered,2025-05-30,4999.0,4499.1,899.8200000000002,May,2025,Tuesday
+ORD1308,2025-05-29,Sneha,sneha73@gmail.com,9954324560.0,Pune,Maharashtra,Bottle,Home,5.0,1999.0,20.0,NetBanking,Returned,2025-06-08,9995.0,7996.0,1599.2,May,2025,Thursday
+ORD1309,2025-02-17,Vikas,vikas96@gmail.com,9968585704.0,Kolkata,West Bengal,Backpack,Fashion,1.0,1499.0,5.0,COD,Delivered,2025-02-20,1499.0,1424.05,284.81,February,2025,Monday
+ORD1310,2025-06-12,Priya,priya37@gmail.com,9535795238.0,Bengaluru,Karnataka,Laptop,Electronics,3.0,4999.0,15.0,UPI,Returned,2025-06-16,14997.0,12747.45,2549.4900000000002,June,2025,Thursday
+ORD1311,2025-01-08,Manish,manish71@gmail.com,9621668838.0,Delhi,Delhi,Shoes,Fashion,1.0,1999.0,0.0,Card,Returned,2025-01-18,1999.0,1999.0,399.8,January,2025,Wednesday
+ORD1312,2025-01-31,Kavita,kavita68@gmail.com,9231293747.0,Lucknow,Up,Table,Furniture,2.0,999.0,0.0,COD,Delivered,2025-02-02,1998.0,1998.0,399.6,January,2025,Friday
+ORD1314,2025-03-21,Divya,divya88@gmail.com,9517117581.0,Delhi,Delhi,Bottle,Home,2.0,999.0,10.0,Wallet,Pending,2025-03-24,1998.0,1798.2,359.64000000000004,March,2025,Friday
+ORD1315,2025-05-06,Priya,priya43@gmail.com,9985193689.0,Jaipur,Rajasthan,Shoes,Fashion,5.0,1999.0,0.0,Card,Delivered,2025-05-10,9995.0,9995.0,1999.0,May,2025,Tuesday
+ORD1316,2025-01-01,Arjun,arjun74@gmail.com,9924212122.0,Jaipur,Rajasthan,Shoes,Fashion,2.0,9999.0,10.0,Card,Pending,2025-01-05,19998.0,17998.2,3599.6400000000003,January,2025,Wednesday
+ORD1318,2025-02-13,Rohit,rohit68@gmail.com,9823283276.0,Chennai,Tamil Nadu,Laptop,Electronics,3.0,1999.0,15.0,NetBanking,Returned,2025-02-19,5997.0,5097.45,1019.49,February,2025,Thursday
+ORD1320,2025-06-02,Rohit,rohit7@gmail.com,9751089619.0,Kolkata,West Bengal,Chair,Furniture,5.0,1999.0,5.0,NetBanking,Pending,2025-06-08,9995.0,9495.25,1899.0500000000002,June,2025,Monday
+ORD1321,2025-02-13,Suresh,suresh60@gmail.com,9252252010.0,Mumbai,Maharashtra,Mouse,Electronics,3.0,1999.0,10.0,COD,Cancelled,2025-02-17,5997.0,5397.3,1079.46,February,2025,Thursday
+ORD1323,2025-05-05,Rohit,rohit19@gmail.com,9293976787.0,Jaipur,Rajasthan,Backpack,Fashion,5.0,499.0,20.0,UPI,Returned,2025-05-08,2495.0,1996.0,399.20000000000005,May,2025,Monday
+ORD1324,2025-03-26,Arjun,arjun16@gmail.com,9998697433.0,Lucknow,Up,Headphones,Electronics,3.0,499.0,0.0,Wallet,Cancelled,2025-03-30,1497.0,1497.0,299.40000000000003,March,2025,Wednesday
+ORD1325,2025-02-24,Manish,manish42@gmail.com,9746705600.0,Hyderabad,Telangana,Laptop,Electronics,4.0,,5.0,Wallet,Cancelled,2025-02-28,,,,February,2025,Monday
+ORD1326,2025-01-31,Manish,manish40@gmail.com,9203198935.0,Lucknow,Up,Table,Furniture,5.0,499.0,10.0,Wallet,Delivered,2025-01-31,2495.0,2245.5,449.1,January,2025,Friday
+ORD1327,2025-05-12,Anjali,anjali83@gmail.com,9775984454.0,Ahmedabad,Gujarat,Watch,Fashion,4.0,999.0,10.0,NetBanking,Delivered,2025-05-14,3996.0,3596.4,719.2800000000001,May,2025,Monday
+ORD1329,2025-03-22,Anjali,anjali58@gmail.com,9969737332.0,Jaipur,Rajasthan,Backpack,Fashion,1.0,499.0,0.0,Card,Delivered,2025-03-30,499.0,499.0,99.80000000000001,March,2025,Saturday
+ORD1331,2025-06-16,Kavita,kavita69@gmail.com,9608941911.0,Hyderabad,Telangana,Mouse,Electronics,4.0,1999.0,0.0,Card,Returned,2025-06-24,7996.0,7996.0,1599.2,June,2025,Monday
+ORD1332,2025-01-14,Rohit,rohit92@gmail.com,9721332807.0,Kolkata,West Bengal,Chair,Furniture,4.0,9999.0,15.0,UPI,Pending,2025-01-21,39996.0,33996.6,6799.32,January,2025,Tuesday
+ORD1333,2025-05-22,Suresh,suresh61@gmail.com,9581385722.0,Hyderabad,Telangana,Laptop,Electronics,4.0,999.0,10.0,Wallet,Returned,2025-05-30,3996.0,3596.4,719.2800000000001,May,2025,Thursday
+ORD1335,2025-01-13,Sneha,sneha46@gmail.com,9640606355.0,Delhi,Delhi,Watch,Fashion,1.0,1999.0,10.0,UPI,Cancelled,2025-01-23,1999.0,1799.1,359.82,January,2025,Monday
+ORD1336,2025-06-04,Divya,divya57@gmail.com,9213700517.0,Kolkata,West Bengal,Watch,Fashion,1.0,999.0,5.0,Card,Cancelled,2025-06-14,999.0,949.05,189.81,June,2025,Wednesday
+ORD1337,2025-05-08,Rohit,rohit47@gmail.com,9571489117.0,Hyderabad,,Headphones,Electronics,5.0,1499.0,15.0,Card,Returned,2025-05-18,7495.0,6370.75,1274.15,May,2025,Thursday
+ORD1338,2025-04-18,Amit,amit53@gmail.com,9654217523.0,Lucknow,Up,Chair,Furniture,5.0,499.0,15.0,Card,Delivered,2025-04-18,2495.0,2120.75,424.15000000000003,April,2025,Friday
+ORD1339,2025-01-10,Arjun,arjun74@gmail.com,9809057899.0,Ahmedabad,Gujarat,Lamp,Home,3.0,499.0,20.0,Card,Delivered,2025-01-15,1497.0,1197.6,239.51999999999998,January,2025,Friday
+ORD1340,2025-05-20,Pooja,pooja90@gmail.com,9932579769.0,Bengaluru,Karnataka,Lamp,Home,2.0,4999.0,0.0,COD,Cancelled,2025-05-24,9998.0,9998.0,1999.6000000000001,May,2025,Tuesday
+ORD1341,2025-01-06,Manish,manish34@gmail.com,9642534457.0,Pune,Maharashtra,Bottle,Home,3.0,,0.0,NetBanking,Pending,2025-01-11,,,,January,2025,Monday
+ORD1342,2025-05-29,Suresh,suresh86@gmail.com,9405517657.0,Kolkata,West Bengal,Lamp,Home,1.0,4999.0,10.0,Card,Delivered,2025-06-01,4999.0,4499.1,899.8200000000002,May,2025,Thursday
+ORD1343,2025-01-24,Suresh,suresh28@gmail.com,9731617307.0,Ahmedabad,Gujarat,Bottle,Home,4.0,9999.0,15.0,Wallet,Returned,2025-01-28,39996.0,33996.6,6799.32,January,2025,Friday
+ORD1344,2025-05-05,Amit,amit66@gmail.com,9608261670.0,Delhi,Delhi,Shoes,Fashion,1.0,1999.0,0.0,COD,Pending,2025-05-08,1999.0,1999.0,399.8,May,2025,Monday
+ORD1348,2025-01-05,Suresh,suresh3@gmail.com,9722290025.0,Chennai,Tamil Nadu,Shoes,Fashion,1.0,499.0,5.0,NetBanking,Cancelled,2025-01-08,499.0,474.05,94.81,January,2025,Sunday
+ORD1351,2025-06-16,Rahul,rahul58@gmail.com,9252865437.0,Lucknow,Up,Laptop,Electronics,4.0,4999.0,0.0,NetBanking,Cancelled,2025-06-20,19996.0,19996.0,3999.2000000000003,June,2025,Monday
+ORD1353,2025-06-06,Manish,manish88@gmail.com,9859945169.0,Chennai,Tamil Nadu,Shoes,Fashion,4.0,1499.0,0.0,UPI,Delivered,2025-06-06,5996.0,5996.0,1199.2,June,2025,Friday
+ORD1354,2025-01-03,Priya,priya90@gmail.com,9945362558.0,Pune,Maharashtra,Headphones,Electronics,3.0,1999.0,10.0,UPI,Pending,2025-01-08,5997.0,5397.3,1079.46,January,2025,Friday
+ORD1355,2025-04-24,Divya,divya36@gmail.com,9976474860.0,Kolkata,West Bengal,Laptop,Electronics,4.0,499.0,20.0,Card,Delivered,2025-04-30,1996.0,1596.8,319.36,April,2025,Thursday
+ORD1356,2025-05-26,Amit,amit85@gmail.com,9288472661.0,Pune,Maharashtra,Mouse,Electronics,5.0,4999.0,10.0,UPI,Cancelled,2025-06-04,24995.0,22495.5,4499.1,May,2025,Monday
+ORD1357,2025-01-01,Arjun,arjun84@gmail.com,9536879666.0,Mumbai,Maharashtra,Headphones,Electronics,1.0,999.0,0.0,NetBanking,Delivered,2025-01-09,999.0,999.0,199.8,January,2025,Wednesday
+ORD1358,2025-02-19,Suresh,suresh4@gmail.com,9179929734.0,Bengaluru,Karnataka,Watch,Fashion,1.0,,0.0,COD,Cancelled,2025-02-28,,,,February,2025,Wednesday
+ORD1359,2025-03-03,Kavita,kavita43@gmail.com,9744207194.0,Kolkata,West Bengal,Headphones,Electronics,1.0,499.0,0.0,UPI,Delivered,2025-03-03,499.0,499.0,99.80000000000001,March,2025,Monday
+ORD1360,2025-06-06,Rohit,rohit8@gmail.com,9202896950.0,Kolkata,West Bengal,Backpack,Fashion,5.0,,15.0,NetBanking,Pending,2025-06-08,,,,June,2025,Friday
+ORD1362,2025-05-12,Manish,manish75@gmail.com,9431436631.0,Kolkata,West Bengal,Chair,Furniture,2.0,,20.0,Wallet,Cancelled,2025-05-17,,,,May,2025,Monday
+ORD1363,2025-06-13,Manish,manish25@gmail.com,9743989866.0,Lucknow,Up,Shoes,Fashion,4.0,499.0,0.0,UPI,Returned,2025-06-22,1996.0,1996.0,399.20000000000005,June,2025,Friday
+ORD1364,2025-06-09,Anjali,anjali43@gmail.com,9987001282.0,Delhi,Delhi,Chair,Furniture,2.0,999.0,10.0,,Pending,2025-06-15,1998.0,1798.2,359.64000000000004,June,2025,Monday
+ORD1365,2025-02-14,Rahul,rahul44@gmail.com,9289061692.0,Mumbai,Maharashtra,Mouse,Electronics,1.0,999.0,5.0,COD,Returned,2025-02-22,999.0,949.05,189.81,February,2025,Friday
+ORD1366,2025-01-17,Suresh,suresh25@gmail.com,9743761010.0,Hyderabad,Telangana,Chair,Furniture,5.0,4999.0,5.0,UPI,Cancelled,2025-01-27,24995.0,23745.25,4749.05,January,2025,Friday
+ORD1367,2025-05-30,Vikas,vikas61@gmail.com,9516736210.0,Ahmedabad,Gujarat,Mouse,Electronics,3.0,1999.0,15.0,NetBanking,Delivered,2025-06-01,5997.0,5097.45,1019.49,May,2025,Friday
+ORD1369,2025-04-20,Priya,priya64@gmail.com,9351030533.0,Mumbai,Maharashtra,Watch,Fashion,5.0,9999.0,0.0,Card,Pending,2025-04-27,49995.0,49995.0,9999.0,April,2025,Sunday
+ORD1370,2025-01-10,Sneha,sneha43@gmail.com,9394704072.0,Bengaluru,Karnataka,Lamp,Home,1.0,1499.0,15.0,NetBanking,Pending,2025-01-20,1499.0,1274.15,254.83000000000004,January,2025,Friday
+ORD1371,2025-02-08,Vikas,vikas96@gmail.com,9693366110.0,Chennai,Tamil Nadu,Watch,Fashion,2.0,9999.0,15.0,NetBanking,Pending,2025-02-12,19998.0,16998.3,3399.66,February,2025,Saturday
+ORD1372,2025-03-20,Neha,neha85@gmail.com,9836332204.0,Hyderabad,Telangana,Bottle,Home,1.0,499.0,5.0,COD,Delivered,2025-03-25,499.0,474.05,94.81,March,2025,Thursday
+ORD1375,2025-05-31,Divya,divya36@gmail.com,9985388850.0,Hyderabad,Telangana,Shoes,Fashion,4.0,4999.0,0.0,Wallet,Cancelled,2025-06-06,19996.0,19996.0,3999.2000000000003,May,2025,Saturday
+ORD1377,2025-06-28,Suresh,suresh64@gmail.com,9495923044.0,Pune,Maharashtra,Shoes,Fashion,2.0,4999.0,0.0,,Delivered,2025-07-06,9998.0,9998.0,1999.6000000000001,June,2025,Saturday
+ORD1378,2025-02-19,Neha,neha91@gmail.com,9620506264.0,Chennai,Tamil Nadu,Laptop,Electronics,4.0,,5.0,UPI,Pending,2025-02-22,,,,February,2025,Wednesday
+ORD1380,2025-01-02,Priya,priya32@gmail.com,9552778389.0,Delhi,Delhi,Laptop,Electronics,1.0,499.0,5.0,UPI,Delivered,2025-01-09,499.0,474.05,94.81,January,2025,Thursday
+ORD1382,2025-02-25,Manish,manish14@gmail.com,9711179281.0,Jaipur,Rajasthan,Shoes,Fashion,4.0,9999.0,0.0,COD,Delivered,2025-02-25,39996.0,39996.0,7999.200000000001,February,2025,Tuesday
+ORD1383,2025-01-05,Pooja,pooja66@gmail.com,9114271832.0,Bengaluru,Karnataka,Watch,Fashion,4.0,4999.0,0.0,Wallet,Cancelled,2025-01-13,19996.0,19996.0,3999.2000000000003,January,2025,Sunday
+ORD1384,2025-02-22,Vikas,vikas77@gmail.com,9244168106.0,Mumbai,Maharashtra,Chair,Furniture,4.0,1499.0,5.0,COD,Cancelled,2025-03-04,5996.0,5696.2,1139.24,February,2025,Saturday
+ORD1385,2025-01-14,Arjun,arjun88@gmail.com,9659926223.0,Lucknow,Up,Watch,Fashion,1.0,499.0,5.0,Card,Pending,2025-01-24,499.0,474.05,94.81,January,2025,Tuesday
+ORD1386,2025-02-22,Rohit,rohit60@gmail.com,9289446179.0,Kolkata,West Bengal,Headphones,Electronics,2.0,1999.0,0.0,Wallet,Delivered,2025-03-03,3998.0,3998.0,799.6,February,2025,Saturday
+ORD1387,2025-04-19,Divya,divya20@gmail.com,Unknown,Hyderabad,Telangana,Bottle,Home,2.0,999.0,15.0,COD,Delivered,2025-04-28,1998.0,1698.3,339.66,April,2025,Saturday
+ORD1389,2025-02-19,Rahul,rahul97@gmail.com,9839259862.0,Lucknow,Up,Table,Furniture,2.0,1499.0,0.0,Card,Cancelled,2025-02-23,2998.0,2998.0,599.6,February,2025,Wednesday
+ORD1391,2025-01-23,Pooja,pooja45@gmail.com,9903470543.0,Hyderabad,,Mouse,Electronics,1.0,,15.0,COD,Delivered,2025-01-30,,,,January,2025,Thursday
+ORD1392,2025-02-17,Vikas,vikas65@gmail.com,9299327335.0,Bengaluru,Karnataka,Laptop,Electronics,4.0,4999.0,0.0,UPI,Cancelled,2025-02-17,19996.0,19996.0,3999.2000000000003,February,2025,Monday
+ORD1393,2025-02-01,Sneha,sneha31@gmail.com,9165558887.0,Mumbai,,Backpack,Fashion,1.0,,0.0,NetBanking,Cancelled,2025-02-10,,,,February,2025,Saturday
+ORD1394,2025-03-28,Sneha,sneha44@gmail.com,9814122368.0,Hyderabad,Telangana,Shoes,Fashion,1.0,,15.0,Card,Pending,2025-04-07,,,,March,2025,Friday
+ORD1396,2025-03-31,Suresh,suresh61@gmail.com,9888424722.0,Hyderabad,Telangana,Mouse,Electronics,5.0,9999.0,5.0,UPI,Cancelled,2025-04-10,49995.0,47495.25,9499.050000000001,March,2025,Monday
+ORD1398,2025-06-12,Rohit,rohit43@gmail.com,9744974623.0,Pune,Maharashtra,Table,Furniture,5.0,1999.0,5.0,COD,Pending,2025-06-19,9995.0,9495.25,1899.0500000000002,June,2025,Thursday
+ORD1399,2025-06-01,Divya,divya74@gmail.com,9719459743.0,Delhi,Delhi,Laptop,Electronics,4.0,1499.0,5.0,NetBanking,Returned,2025-06-01,5996.0,5696.2,1139.24,June,2025,Sunday
+ORD1400,2025-01-03,Anjali,anjali38@gmail.com,9745818574.0,Mumbai,Maharashtra,Chair,Furniture,3.0,9999.0,0.0,NetBanking,Delivered,2025-01-08,29997.0,29997.0,5999.400000000001,January,2025,Friday
+ORD1401,2025-05-07,Priya,priya43@gmail.com,9970180403.0,Bengaluru,Karnataka,Mouse,Electronics,4.0,9999.0,5.0,NetBanking,Delivered,2025-05-16,39996.0,37996.2,7599.24,May,2025,Wednesday
+ORD1402,2025-03-31,Priya,priya94@gmail.com,9688421294.0,Hyderabad,Telangana,Backpack,Fashion,1.0,9999.0,5.0,Wallet,Delivered,2025-04-04,9999.0,9499.05,1899.81,March,2025,Monday
+ORD1404,2025-05-12,Pooja,pooja20@gmail.com,Unknown,Bengaluru,Karnataka,Backpack,Fashion,4.0,9999.0,15.0,Wallet,Cancelled,2025-05-21,39996.0,33996.6,6799.32,May,2025,Monday
+ORD1405,2025-04-05,Rohit,rohit63@gmail.com,9730125913.0,Kolkata,West Bengal,Watch,Fashion,2.0,9999.0,10.0,UPI,Cancelled,2025-04-05,19998.0,17998.2,3599.6400000000003,April,2025,Saturday
+ORD1406,2025-05-18,Kavita,kavita51@gmail.com,9624590810.0,Pune,Maharashtra,Watch,Fashion,2.0,499.0,20.0,UPI,Delivered,2025-05-21,998.0,798.4,159.68,May,2025,Sunday
+ORD1408,2025-02-05,Divya,divya46@gmail.com,9811479581.0,Delhi,Delhi,Bottle,Home,2.0,4999.0,20.0,Card,Delivered,2025-02-05,9998.0,7998.4,1599.68,February,2025,Wednesday
+ORD1409,2025-03-07,Arjun,arjun52@gmail.com,9845730200.0,Jaipur,Rajasthan,Bottle,Home,2.0,4999.0,20.0,Wallet,Returned,2025-03-15,9998.0,7998.4,1599.68,March,2025,Friday
+ORD1410,2025-04-08,Pooja,pooja35@gmail.com,9170823325.0,Lucknow,Up,Shoes,Fashion,2.0,999.0,0.0,Card,Delivered,2025-04-11,1998.0,1998.0,399.6,April,2025,Tuesday
+ORD1412,2025-01-03,Divya,divya17@gmail.com,9878913009.0,Lucknow,Up,Backpack,Fashion,4.0,1499.0,20.0,Wallet,Returned,2025-01-06,5996.0,4796.8,959.3600000000001,January,2025,Friday
+ORD1413,2025-03-20,Sneha,sneha82@gmail.com,9277288866.0,Kolkata,West Bengal,Lamp,Home,1.0,1999.0,5.0,NetBanking,Pending,2025-03-25,1999.0,1899.05,379.81,March,2025,Thursday
+ORD1414,2025-01-02,Divya,divya45@gmail.com,9984079709.0,Ahmedabad,Gujarat,Headphones,Electronics,5.0,999.0,0.0,NetBanking,Cancelled,2025-01-10,4995.0,4995.0,999.0,January,2025,Thursday
+ORD1415,2025-05-07,Sneha,sneha44@gmail.com,9922930671.0,Pune,Maharashtra,Bottle,Home,5.0,1499.0,20.0,UPI,Delivered,2025-05-16,7495.0,5996.0,1199.2,May,2025,Wednesday
+ORD1417,2025-04-06,Priya,priya69@gmail.com,9571755668.0,Jaipur,Rajasthan,Chair,Furniture,2.0,,5.0,COD,Pending,2025-04-11,,,,April,2025,Sunday
+ORD1419,2025-03-29,Pooja,pooja56@gmail.com,9560583638.0,Bengaluru,Karnataka,Mouse,Electronics,1.0,9999.0,15.0,UPI,Returned,2025-04-02,9999.0,8499.15,1699.83,March,2025,Saturday
+ORD1420,2025-02-28,Priya,priya25@gmail.com,9197641175.0,Delhi,Delhi,Laptop,Electronics,4.0,4999.0,0.0,COD,Cancelled,2025-03-07,19996.0,19996.0,3999.2000000000003,February,2025,Friday
+ORD1422,2025-05-31,Sneha,sneha36@gmail.com,9240107634.0,Kolkata,West Bengal,Laptop,Electronics,4.0,499.0,20.0,Wallet,Returned,2025-06-04,1996.0,1596.8,319.36,May,2025,Saturday
+ORD1423,2025-01-12,Priya,priya33@gmail.com,9701666987.0,Lucknow,Up,Watch,Fashion,1.0,4999.0,20.0,Card,Cancelled,2025-01-16,4999.0,3999.2,799.84,January,2025,Sunday
+ORD1424,2025-03-16,Pooja,pooja89@gmail.com,9671735145.0,Ahmedabad,Gujarat,Lamp,Home,4.0,1499.0,0.0,Card,Pending,2025-03-26,5996.0,5996.0,1199.2,March,2025,Sunday
+ORD1426,2025-05-17,Arjun,arjun78@gmail.com,9689779617.0,Mumbai,Maharashtra,Backpack,Fashion,1.0,499.0,5.0,COD,Returned,2025-05-19,499.0,474.05,94.81,May,2025,Saturday
+ORD1427,2025-05-18,Kavita,kavita75@gmail.com,9802038944.0,Mumbai,Maharashtra,Lamp,Home,4.0,1499.0,15.0,Card,Delivered,2025-05-27,5996.0,5096.6,1019.3200000000002,May,2025,Sunday
+ORD1428,2025-01-24,Anjali,anjali23@gmail.com,9795316843.0,Mumbai,Maharashtra,Mouse,Electronics,5.0,999.0,0.0,Wallet,Pending,2025-01-28,4995.0,4995.0,999.0,January,2025,Friday
+ORD1429,2025-01-04,Priya,priya15@gmail.com,9146965512.0,Jaipur,Rajasthan,Mouse,Electronics,5.0,,0.0,COD,Pending,2025-01-13,,,,January,2025,Saturday
+ORD1430,2025-05-25,Kavita,kavita43@gmail.com,9387179376.0,Ahmedabad,Gujarat,Watch,Fashion,1.0,1999.0,0.0,UPI,Returned,2025-05-29,1999.0,1999.0,399.8,May,2025,Sunday
+ORD1431,2025-04-01,Vikas,vikas88@gmail.com,9220697890.0,Chennai,Tamil Nadu,Watch,Fashion,3.0,4999.0,10.0,UPI,Pending,2025-04-05,14997.0,13497.3,2699.46,April,2025,Tuesday
+ORD1432,2025-04-20,Pooja,pooja55@gmail.com,9977851100.0,Mumbai,Maharashtra,Headphones,Electronics,3.0,9999.0,0.0,Card,Returned,2025-04-28,29997.0,29997.0,5999.400000000001,April,2025,Sunday
+ORD1433,2025-04-25,Manish,manish9@gmail.com,9255335893.0,Pune,Maharashtra,Table,Furniture,4.0,9999.0,20.0,COD,Returned,2025-04-30,39996.0,31996.8,6399.360000000001,April,2025,Friday
+ORD1434,2025-04-09,Anjali,anjali64@gmail.com,9723805279.0,Hyderabad,Telangana,Laptop,Electronics,2.0,999.0,0.0,Wallet,Returned,2025-04-11,1998.0,1998.0,399.6,April,2025,Wednesday
+ORD1437,2025-04-24,Divya,divya15@gmail.com,Unknown,Jaipur,,Table,Furniture,4.0,1499.0,20.0,Card,Delivered,2025-04-30,5996.0,4796.8,959.3600000000001,April,2025,Thursday
+ORD1438,2025-01-24,Amit,amit52@gmail.com,9901006821.0,Ahmedabad,Gujarat,Headphones,Electronics,4.0,999.0,0.0,Wallet,Returned,2025-01-27,3996.0,3996.0,799.2,January,2025,Friday
+ORD1439,2025-01-20,Manish,manish4@gmail.com,9327536570.0,,West Bengal,Laptop,Electronics,1.0,499.0,20.0,,Delivered,2025-01-20,499.0,399.2,79.84,January,2025,Monday
+ORD1440,2025-03-22,Rahul,rahul46@gmail.com,9437662209.0,Hyderabad,Telangana,Watch,Fashion,5.0,,5.0,,Delivered,2025-03-24,,,,March,2025,Saturday
+ORD1441,2025-03-16,Arjun,arjun81@gmail.com,9967020791.0,Jaipur,Rajasthan,Lamp,Home,5.0,1499.0,5.0,COD,Delivered,2025-03-16,7495.0,7120.25,1424.0500000000002,March,2025,Sunday
+ORD1442,2025-06-24,Vikas,vikas78@gmail.com,9634211070.0,Pune,Maharashtra,Bottle,Home,1.0,1999.0,10.0,COD,Cancelled,2025-06-27,1999.0,1799.1,359.82,June,2025,Tuesday
+ORD1443,2025-02-15,Anjali,anjali61@gmail.com,9250804079.0,Pune,Maharashtra,Shoes,Fashion,4.0,4999.0,5.0,NetBanking,Cancelled,2025-02-23,19996.0,18996.2,3799.2400000000002,February,2025,Saturday
+ORD1444,2025-05-10,Suresh,suresh88@gmail.com,Unknown,Bengaluru,Karnataka,Mouse,Electronics,3.0,4999.0,0.0,Wallet,Pending,2025-05-19,14997.0,14997.0,2999.4,May,2025,Saturday
+ORD1445,2025-06-14,Kavita,kavita11@gmail.com,9526216314.0,Hyderabad,Telangana,Shoes,Fashion,5.0,9999.0,0.0,UPI,Returned,2025-06-18,49995.0,49995.0,9999.0,June,2025,Saturday
+ORD1446,2025-06-13,Pooja,pooja77@gmail.com,9947782657.0,Hyderabad,Telangana,Laptop,Electronics,4.0,9999.0,5.0,Wallet,Pending,2025-06-22,39996.0,37996.2,7599.24,June,2025,Friday
+ORD1447,2025-04-18,Arjun,arjun24@gmail.com,9467240263.0,Mumbai,Maharashtra,Table,Furniture,5.0,999.0,15.0,NetBanking,Delivered,2025-04-28,4995.0,4245.75,849.1500000000001,April,2025,Friday
+ORD1448,2025-06-02,Divya,divya79@gmail.com,9888509380.0,,Up,Mouse,Electronics,3.0,,15.0,UPI,Delivered,2025-06-06,,,,June,2025,Monday
+ORD1449,2025-06-12,Pooja,pooja28@gmail.com,9931488913.0,Jaipur,Rajasthan,Laptop,Electronics,5.0,1499.0,0.0,COD,Pending,2025-06-21,7495.0,7495.0,1499.0,June,2025,Thursday
+ORD1451,2025-01-23,Pooja,pooja14@gmail.com,9207054287.0,Chennai,Tamil Nadu,Bottle,Home,2.0,1999.0,0.0,Wallet,Pending,2025-02-01,3998.0,3998.0,799.6,January,2025,Thursday
+ORD1452,2025-04-16,Arjun,arjun95@gmail.com,9644989272.0,Mumbai,Maharashtra,Bottle,Home,4.0,499.0,15.0,,Pending,2025-04-23,1996.0,1696.6,339.32,April,2025,Wednesday
+ORD1453,2025-05-13,Pooja,pooja22@gmail.com,9520222172.0,Bengaluru,Karnataka,Chair,Furniture,5.0,9999.0,5.0,COD,Returned,2025-05-16,49995.0,47495.25,9499.050000000001,May,2025,Tuesday
+ORD1455,2025-02-03,Arjun,arjun46@gmail.com,9308122210.0,Ahmedabad,Gujarat,Table,Furniture,1.0,999.0,20.0,UPI,Delivered,2025-02-06,999.0,799.2,159.84000000000003,February,2025,Monday
+ORD1458,2025-01-30,Neha,neha29@gmail.com,9393847145.0,Chennai,Tamil Nadu,Lamp,Home,4.0,1999.0,15.0,COD,Returned,2025-02-05,7996.0,6796.6,1359.3200000000002,January,2025,Thursday
+ORD1459,2025-04-11,Manish,manish40@gmail.com,9565436656.0,Chennai,Tamil Nadu,Shoes,Fashion,5.0,999.0,10.0,UPI,Delivered,2025-04-13,4995.0,4495.5,899.1,April,2025,Friday
+ORD1460,2025-05-11,Priya,priya83@gmail.com,9223104450.0,Jaipur,Rajasthan,Mouse,Electronics,1.0,1499.0,10.0,COD,Pending,2025-05-16,1499.0,1349.1,269.82,May,2025,Sunday
+ORD1461,2025-04-30,Sneha,sneha72@gmail.com,9333499573.0,Pune,Maharashtra,Watch,Fashion,4.0,1999.0,10.0,UPI,Delivered,2025-05-06,7996.0,7196.4,1439.28,April,2025,Wednesday
+ORD1462,2025-04-18,Anjali,anjali42@gmail.com,Unknown,Delhi,Delhi,Chair,Furniture,3.0,,0.0,NetBanking,Pending,2025-04-20,,,,April,2025,Friday
+ORD1463,2025-01-18,Kavita,kavita93@gmail.com,9185649391.0,Ahmedabad,Gujarat,Chair,Furniture,4.0,9999.0,0.0,NetBanking,Pending,2025-01-18,39996.0,39996.0,7999.200000000001,January,2025,Saturday
+ORD1464,2025-01-13,Amit,amit42@gmail.com,9194507238.0,Bengaluru,Karnataka,Lamp,Home,1.0,499.0,0.0,UPI,Cancelled,2025-01-21,499.0,499.0,99.80000000000001,January,2025,Monday
+ORD1465,2025-03-11,Suresh,suresh59@gmail.com,9727205133.0,Hyderabad,Telangana,Lamp,Home,5.0,1999.0,10.0,Wallet,Returned,2025-03-11,9995.0,8995.5,1799.1000000000001,March,2025,Tuesday
+ORD1466,2025-03-17,Sneha,sneha32@gmail.com,9183769826.0,Pune,Maharashtra,Chair,Furniture,4.0,999.0,10.0,NetBanking,Cancelled,2025-03-23,3996.0,3596.4,719.2800000000001,March,2025,Monday
+ORD1467,2025-04-27,Kavita,kavita17@gmail.com,9766233236.0,Ahmedabad,Gujarat,Watch,Fashion,2.0,4999.0,5.0,UPI,Pending,2025-05-06,9998.0,9498.1,1899.6200000000001,April,2025,Sunday
+ORD1468,2025-02-17,Anjali,anjali58@gmail.com,9480562915.0,Hyderabad,Telangana,Table,Furniture,1.0,1499.0,0.0,Wallet,Returned,2025-02-25,1499.0,1499.0,299.8,February,2025,Monday
+ORD1469,2025-02-15,Karan,karan67@gmail.com,9219274240.0,Bengaluru,Karnataka,Backpack,Fashion,1.0,1499.0,20.0,Wallet,Delivered,2025-02-20,1499.0,1199.2,239.84000000000003,February,2025,Saturday
+ORD1470,2025-06-27,Vikas,vikas27@gmail.com,9888000093.0,Delhi,Delhi,Backpack,Fashion,3.0,9999.0,10.0,Card,Returned,2025-07-06,29997.0,26997.3,5399.46,June,2025,Friday
+ORD1472,2025-05-09,Amit,amit13@gmail.com,9889001603.0,Lucknow,Up,Headphones,Electronics,4.0,,10.0,NetBanking,Delivered,2025-05-19,,,,May,2025,Friday
+ORD1473,2025-06-13,Priya,priya85@gmail.com,Unknown,Kolkata,West Bengal,Shoes,Fashion,1.0,1999.0,10.0,NetBanking,Delivered,2025-06-23,1999.0,1799.1,359.82,June,2025,Friday
+ORD1474,2025-02-14,Arjun,arjun43@gmail.com,9432133365.0,Bengaluru,Karnataka,Shoes,Fashion,1.0,1999.0,10.0,UPI,Delivered,2025-02-18,1999.0,1799.1,359.82,February,2025,Friday
+ORD1475,2025-04-30,Karan,karan80@gmail.com,9169381431.0,,Maharashtra,Bottle,Home,1.0,,15.0,UPI,Pending,2025-05-07,,,,April,2025,Wednesday
+ORD1476,2025-03-14,Karan,karan99@gmail.com,9253163103.0,Bengaluru,Karnataka,Bottle,Home,4.0,999.0,15.0,UPI,Cancelled,2025-03-20,3996.0,3396.6,679.32,March,2025,Friday
+ORD1477,2025-02-14,Arjun,arjun75@gmail.com,9547011930.0,Ahmedabad,Gujarat,Bottle,Home,4.0,1999.0,15.0,NetBanking,Delivered,2025-02-24,7996.0,6796.6,1359.3200000000002,February,2025,Friday
+ORD1478,2025-06-25,Anjali,anjali60@gmail.com,Unknown,Ahmedabad,Gujarat,Watch,Fashion,5.0,999.0,10.0,NetBanking,Cancelled,2025-06-25,4995.0,4495.5,899.1,June,2025,Wednesday
+ORD1479,2025-04-11,Arjun,arjun98@gmail.com,Unknown,Delhi,Delhi,Watch,Fashion,1.0,4999.0,10.0,UPI,Pending,2025-04-21,4999.0,4499.1,899.8200000000002,April,2025,Friday
+ORD1481,2025-01-07,Anjali,anjali16@gmail.com,9352251857.0,Ahmedabad,Gujarat,Headphones,Electronics,5.0,,0.0,,Returned,2025-01-12,,,,January,2025,Tuesday
+ORD1482,2025-02-13,Divya,divya61@gmail.com,9732180317.0,Chennai,Tamil Nadu,Table,Furniture,1.0,1999.0,0.0,UPI,Delivered,2025-02-13,1999.0,1999.0,399.8,February,2025,Thursday
+ORD1483,2025-03-19,Arjun,arjun80@gmail.com,9249576019.0,Chennai,Tamil Nadu,Chair,Furniture,3.0,4999.0,20.0,UPI,Returned,2025-03-26,14997.0,11997.6,2399.52,March,2025,Wednesday
+ORD1484,2025-06-17,Sneha,sneha18@gmail.com,9522977752.0,Pune,Maharashtra,Table,Furniture,5.0,4999.0,20.0,NetBanking,Cancelled,2025-06-24,24995.0,19996.0,3999.2000000000003,June,2025,Tuesday
+ORD1487,2025-04-22,Manish,manish12@gmail.com,9318548994.0,Delhi,Delhi,Shoes,Fashion,5.0,499.0,20.0,Card,Delivered,2025-04-29,2495.0,1996.0,399.20000000000005,April,2025,Tuesday
+ORD1489,2025-01-18,Amit,amit10@gmail.com,9756321848.0,Ahmedabad,Gujarat,Lamp,Home,1.0,1499.0,0.0,COD,Returned,2025-01-20,1499.0,1499.0,299.8,January,2025,Saturday
+ORD1490,2025-02-05,Kavita,kavita97@gmail.com,9178288557.0,Kolkata,West Bengal,Chair,Furniture,1.0,4999.0,0.0,Wallet,Returned,2025-02-07,4999.0,4999.0,999.8000000000001,February,2025,Wednesday
+ORD1491,2025-01-27,Karan,karan45@gmail.com,9344550216.0,Delhi,Delhi,Laptop,Electronics,4.0,9999.0,0.0,Wallet,Delivered,2025-02-04,39996.0,39996.0,7999.200000000001,January,2025,Monday
+ORD1493,2025-01-15,Amit,amit41@gmail.com,9413975774.0,Jaipur,Rajasthan,Watch,Fashion,1.0,4999.0,10.0,Card,Delivered,2025-01-22,4999.0,4499.1,899.8200000000002,January,2025,Wednesday
+ORD1496,2025-06-18,Neha,neha5@gmail.com,Unknown,Kolkata,West Bengal,Bottle,Home,5.0,499.0,20.0,Wallet,Pending,2025-06-28,2495.0,1996.0,399.20000000000005,June,2025,Wednesday
+ORD1498,2025-01-10,Sneha,sneha33@gmail.com,9233472999.0,Mumbai,Maharashtra,Bottle,Home,4.0,1999.0,0.0,,Cancelled,2025-01-20,7996.0,7996.0,1599.2,January,2025,Friday
+ORD1499,2025-02-25,Pooja,pooja36@gmail.com,9572918333.0,Jaipur,Rajasthan,Bottle,Home,2.0,999.0,0.0,UPI,Returned,2025-02-27,1998.0,1998.0,399.6,February,2025,Tuesday
+ORD1500,2025-02-17,Kavita,kavita41@gmail.com,Unknown,Mumbai,,Shoes,Fashion,1.0,1499.0,0.0,UPI,Pending,2025-02-24,1499.0,1499.0,299.8,February,2025,Monday
+ORD1501,2025-05-27,Kavita,kavita10@gmail.com,9450620232.0,Kolkata,West Bengal,Table,Furniture,3.0,1499.0,5.0,COD,Returned,2025-05-29,4497.0,4272.15,854.43,May,2025,Tuesday
+ORD1502,2025-01-28,Manish,manish92@gmail.com,9469423819.0,Bengaluru,Karnataka,Mouse,Electronics,1.0,999.0,20.0,Wallet,Pending,2025-02-07,999.0,799.2,159.84000000000003,January,2025,Tuesday
+ORD1503,2025-01-14,Arjun,arjun57@gmail.com,9362024137.0,Lucknow,Up,Shoes,Fashion,3.0,499.0,15.0,Wallet,Cancelled,2025-01-14,1497.0,1272.45,254.49,January,2025,Tuesday
+ORD1504,2025-05-24,Suresh,suresh62@gmail.com,9711326587.0,Jaipur,Rajasthan,Table,Furniture,2.0,1499.0,0.0,Wallet,Returned,2025-05-29,2998.0,2998.0,599.6,May,2025,Saturday
+ORD1506,2025-06-28,Divya,divya44@gmail.com,9762100986.0,Pune,Maharashtra,Shoes,Fashion,4.0,9999.0,10.0,Card,Returned,2025-07-08,39996.0,35996.4,7199.280000000001,June,2025,Saturday
+ORD1507,2025-01-22,Neha,neha48@gmail.com,9289754082.0,Ahmedabad,Gujarat,Watch,Fashion,4.0,4999.0,20.0,Wallet,Cancelled,2025-01-29,19996.0,15996.8,3199.36,January,2025,Wednesday
+ORD1508,2025-02-15,Neha,neha95@gmail.com,9398775349.0,Kolkata,West Bengal,Shoes,Fashion,1.0,1999.0,5.0,COD,Pending,2025-02-21,1999.0,1899.05,379.81,February,2025,Saturday
+ORD1509,2025-02-06,Karan,karan97@gmail.com,Unknown,Ahmedabad,Gujarat,Headphones,Electronics,1.0,1499.0,20.0,Wallet,Returned,2025-02-12,1499.0,1199.2,239.84000000000003,February,2025,Thursday
+ORD1510,2025-01-29,Suresh,suresh57@gmail.com,9246907242.0,Mumbai,Maharashtra,Shoes,Fashion,2.0,1499.0,0.0,Wallet,Pending,2025-02-05,2998.0,2998.0,599.6,January,2025,Wednesday
+ORD1513,2025-03-18,Suresh,suresh63@gmail.com,9683485601.0,Chennai,Tamil Nadu,Bottle,Home,4.0,9999.0,5.0,COD,Pending,2025-03-26,39996.0,37996.2,7599.24,March,2025,Tuesday
+ORD1515,2025-03-10,Vikas,vikas6@gmail.com,9278815751.0,Ahmedabad,Gujarat,Backpack,Fashion,2.0,499.0,0.0,UPI,Cancelled,2025-03-20,998.0,998.0,199.60000000000002,March,2025,Monday
+ORD1516,2025-01-17,Karan,karan69@gmail.com,9870753896.0,Bengaluru,Karnataka,Shoes,Fashion,2.0,999.0,0.0,NetBanking,Pending,2025-01-26,1998.0,1998.0,399.6,January,2025,Friday
+ORD1517,2025-01-11,Rahul,rahul81@gmail.com,9232760474.0,Hyderabad,Telangana,Bottle,Home,1.0,,15.0,,Returned,2025-01-11,,,,January,2025,Saturday
+ORD1518,2025-05-31,Vikas,vikas40@gmail.com,9424435363.0,Mumbai,Maharashtra,Backpack,Fashion,3.0,999.0,20.0,COD,Returned,2025-06-09,2997.0,2397.6,479.52,May,2025,Saturday
+ORD1519,2025-04-11,Manish,manish14@gmail.com,Unknown,Bengaluru,Karnataka,Watch,Fashion,3.0,,0.0,Card,Returned,2025-04-20,,,,April,2025,Friday
+ORD1520,2025-06-01,Amit,amit61@gmail.com,9163278782.0,Chennai,Tamil Nadu,Shoes,Fashion,1.0,4999.0,0.0,Card,Delivered,2025-06-08,4999.0,4999.0,999.8000000000001,June,2025,Sunday
+ORD1523,2025-03-26,Divya,divya18@gmail.com,9441114921.0,Hyderabad,Telangana,Chair,Furniture,2.0,499.0,10.0,NetBanking,Delivered,2025-03-29,998.0,898.2,179.64000000000001,March,2025,Wednesday
+ORD1525,2025-05-25,Manish,manish83@gmail.com,9735837671.0,Kolkata,West Bengal,Backpack,Fashion,4.0,499.0,5.0,NetBanking,Returned,2025-06-03,1996.0,1896.2,379.24,May,2025,Sunday
+ORD1526,2025-01-01,Suresh,suresh18@gmail.com,9451209528.0,Mumbai,Maharashtra,Lamp,Home,4.0,1499.0,20.0,UPI,Returned,2025-01-07,5996.0,4796.8,959.3600000000001,January,2025,Wednesday
+ORD1527,2025-02-06,Karan,karan89@gmail.com,9567521545.0,Lucknow,Up,Headphones,Electronics,3.0,999.0,5.0,Card,Pending,2025-02-13,2997.0,2847.15,569.4300000000001,February,2025,Thursday
+ORD1528,2025-05-15,Pooja,pooja13@gmail.com,9113952742.0,Kolkata,West Bengal,Headphones,Electronics,3.0,499.0,0.0,Wallet,Delivered,2025-05-24,1497.0,1497.0,299.40000000000003,May,2025,Thursday
+ORD1530,2025-06-17,Neha,neha87@gmail.com,9730122695.0,Lucknow,Up,Table,Furniture,1.0,,20.0,COD,Pending,2025-06-19,,,,June,2025,Tuesday
+ORD1531,2025-03-12,Divya,divya23@gmail.com,9434110361.0,Mumbai,Maharashtra,Headphones,Electronics,1.0,1999.0,0.0,Card,Pending,2025-03-14,1999.0,1999.0,399.8,March,2025,Wednesday
+ORD1534,2025-02-23,Karan,karan96@gmail.com,9377255013.0,Bengaluru,Karnataka,Watch,Fashion,2.0,1999.0,10.0,NetBanking,Pending,2025-02-26,3998.0,3598.2,719.64,February,2025,Sunday
+ORD1535,2025-06-11,Suresh,suresh54@gmail.com,9300909460.0,Lucknow,Up,Mouse,Electronics,4.0,1999.0,15.0,Wallet,Returned,2025-06-18,7996.0,6796.6,1359.3200000000002,June,2025,Wednesday
+ORD1536,2025-06-03,Arjun,arjun6@gmail.com,9644344970.0,Pune,Maharashtra,Backpack,Fashion,1.0,999.0,20.0,NetBanking,Returned,2025-06-07,999.0,799.2,159.84000000000003,June,2025,Tuesday
+ORD1537,2025-02-03,Manish,manish12@gmail.com,9592539893.0,Hyderabad,,Mouse,Electronics,2.0,499.0,5.0,Card,Returned,2025-02-10,998.0,948.1,189.62,February,2025,Monday
+ORD1538,2025-01-02,Sneha,sneha71@gmail.com,9817728605.0,Hyderabad,Telangana,Watch,Fashion,3.0,999.0,10.0,Wallet,Delivered,2025-01-09,2997.0,2697.3,539.46,January,2025,Thursday
+ORD1539,2025-05-06,Pooja,pooja78@gmail.com,9638434202.0,Delhi,Delhi,Watch,Fashion,2.0,499.0,15.0,Wallet,Returned,2025-05-12,998.0,848.3,169.66,May,2025,Tuesday
+ORD1540,2025-03-21,Kavita,kavita34@gmail.com,9832656759.0,Ahmedabad,Gujarat,Watch,Fashion,1.0,1999.0,0.0,Card,Delivered,2025-03-23,1999.0,1999.0,399.8,March,2025,Friday
+ORD1541,2025-05-05,Arjun,arjun99@gmail.com,9224509405.0,Kolkata,West Bengal,Lamp,Home,4.0,4999.0,0.0,Wallet,Delivered,2025-05-08,19996.0,19996.0,3999.2000000000003,May,2025,Monday
+ORD1542,2025-02-08,Suresh,suresh34@gmail.com,9588541107.0,Hyderabad,Telangana,Watch,Fashion,4.0,4999.0,10.0,COD,Pending,2025-02-12,19996.0,17996.4,3599.2800000000007,February,2025,Saturday
+ORD1543,2025-03-17,Neha,neha39@gmail.com,9139312208.0,Ahmedabad,Gujarat,Watch,Fashion,2.0,9999.0,10.0,Wallet,Returned,2025-03-27,19998.0,17998.2,3599.6400000000003,March,2025,Monday
+ORD1544,2025-05-26,Rohit,rohit5@gmail.com,9208579695.0,Hyderabad,Telangana,Shoes,Fashion,3.0,499.0,10.0,UPI,Delivered,2025-05-31,1497.0,1347.3,269.46,May,2025,Monday
+ORD1545,2025-05-27,Rahul,rahul70@gmail.com,9501833262.0,Kolkata,West Bengal,Table,Furniture,2.0,9999.0,0.0,Card,Cancelled,2025-06-04,19998.0,19998.0,3999.6000000000004,May,2025,Tuesday
+ORD1546,2025-02-23,Priya,priya36@gmail.com,9441621052.0,Pune,,Shoes,Fashion,5.0,9999.0,15.0,NetBanking,Cancelled,2025-03-04,49995.0,42495.75,8499.15,February,2025,Sunday
+ORD1547,2025-05-23,Sneha,sneha57@gmail.com,9671488738.0,Jaipur,Rajasthan,Chair,Furniture,5.0,9999.0,10.0,NetBanking,Cancelled,2025-05-30,49995.0,44995.5,8999.1,May,2025,Friday
+ORD1548,2025-04-26,Neha,neha75@gmail.com,9921348247.0,Delhi,Delhi,Headphones,Electronics,4.0,999.0,0.0,Card,Returned,2025-05-02,3996.0,3996.0,799.2,April,2025,Saturday
+ORD1549,2025-02-15,Manish,manish95@gmail.com,9333810072.0,Hyderabad,Telangana,Shoes,Fashion,3.0,4999.0,15.0,Wallet,Cancelled,2025-02-24,14997.0,12747.45,2549.4900000000002,February,2025,Saturday
+ORD1550,2025-02-10,Amit,amit1@gmail.com,9284974223.0,Pune,Maharashtra,Table,Furniture,1.0,999.0,20.0,NetBanking,Delivered,2025-02-17,999.0,799.2,159.84000000000003,February,2025,Monday
+ORD1551,2025-06-06,Pooja,pooja88@gmail.com,9948127045.0,Hyderabad,Telangana,Mouse,Electronics,2.0,9999.0,10.0,UPI,Pending,2025-06-15,19998.0,17998.2,3599.6400000000003,June,2025,Friday
+ORD1552,2025-04-28,Pooja,pooja31@gmail.com,9219354239.0,Kolkata,West Bengal,Mouse,Electronics,1.0,,0.0,NetBanking,Delivered,2025-05-01,,,,April,2025,Monday
+ORD1553,2025-04-17,Suresh,suresh16@gmail.com,9867472238.0,Delhi,Delhi,Chair,Furniture,4.0,9999.0,10.0,NetBanking,Delivered,2025-04-20,39996.0,35996.4,7199.280000000001,April,2025,Thursday
+ORD1554,2025-01-27,Rahul,rahul75@gmail.com,9543340540.0,Lucknow,Up,Headphones,Electronics,1.0,9999.0,0.0,Wallet,Returned,2025-02-03,9999.0,9999.0,1999.8000000000002,January,2025,Monday
+ORD1555,2025-03-17,Sneha,sneha90@gmail.com,Unknown,Jaipur,Rajasthan,Laptop,Electronics,5.0,1499.0,5.0,COD,Delivered,2025-03-23,7495.0,7120.25,1424.0500000000002,March,2025,Monday
+ORD1556,2025-02-09,Divya,divya78@gmail.com,9130069819.0,Bengaluru,Karnataka,Chair,Furniture,5.0,4999.0,20.0,COD,Returned,2025-02-19,24995.0,19996.0,3999.2000000000003,February,2025,Sunday
+ORD1557,2025-03-22,Priya,priya63@gmail.com,9619689345.0,,Telangana,Shoes,Fashion,2.0,1499.0,0.0,COD,Delivered,2025-03-24,2998.0,2998.0,599.6,March,2025,Saturday
+ORD1558,2025-05-15,Divya,divya86@gmail.com,9644834323.0,Pune,Maharashtra,Lamp,Home,1.0,4999.0,10.0,Card,Returned,2025-05-24,4999.0,4499.1,899.8200000000002,May,2025,Thursday
+ORD1559,2025-02-15,Pooja,pooja36@gmail.com,9168363995.0,Jaipur,Rajasthan,Laptop,Electronics,5.0,499.0,0.0,UPI,Returned,2025-02-24,2495.0,2495.0,499.0,February,2025,Saturday
+ORD1560,2025-01-22,Rohit,rohit28@gmail.com,Unknown,Hyderabad,Telangana,Headphones,Electronics,2.0,9999.0,15.0,COD,Delivered,2025-01-31,19998.0,16998.3,3399.66,January,2025,Wednesday
+ORD1561,2025-06-11,Karan,karan37@gmail.com,9367385338.0,Lucknow,Up,Bottle,Home,1.0,999.0,10.0,NetBanking,Delivered,2025-06-15,999.0,899.1,179.82000000000002,June,2025,Wednesday
+ORD1562,2025-01-17,Arjun,arjun57@gmail.com,9307871584.0,Pune,Maharashtra,Lamp,Home,5.0,9999.0,20.0,Card,Cancelled,2025-01-25,49995.0,39996.0,7999.200000000001,January,2025,Friday
+ORD1563,2025-02-13,Pooja,pooja42@gmail.com,9946912399.0,Hyderabad,Telangana,Bottle,Home,3.0,1499.0,10.0,COD,Delivered,2025-02-21,4497.0,4047.3,809.46,February,2025,Thursday
+ORD1564,2025-04-17,Priya,priya53@gmail.com,9923612160.0,,Maharashtra,Laptop,Electronics,3.0,1499.0,0.0,Wallet,Cancelled,2025-04-22,4497.0,4497.0,899.4000000000001,April,2025,Thursday
+ORD1565,2025-02-25,Anjali,anjali14@gmail.com,9874451303.0,Kolkata,West Bengal,Chair,Furniture,4.0,9999.0,10.0,NetBanking,Delivered,2025-02-25,39996.0,35996.4,7199.280000000001,February,2025,Tuesday
+ORD1566,2025-01-15,Rahul,rahul57@gmail.com,9905119762.0,Pune,Maharashtra,Table,Furniture,2.0,4999.0,0.0,COD,Cancelled,2025-01-21,9998.0,9998.0,1999.6000000000001,January,2025,Wednesday
+ORD1567,2025-06-26,Manish,manish90@gmail.com,9929683513.0,Chennai,Tamil Nadu,Shoes,Fashion,4.0,999.0,10.0,UPI,Returned,2025-07-04,3996.0,3596.4,719.2800000000001,June,2025,Thursday
+ORD1568,2025-04-20,Anjali,anjali68@gmail.com,9707431423.0,Hyderabad,Telangana,Shoes,Fashion,4.0,1499.0,0.0,NetBanking,Pending,2025-04-30,5996.0,5996.0,1199.2,April,2025,Sunday
+ORD1569,2025-01-23,Anjali,anjali25@gmail.com,9397281439.0,Chennai,Tamil Nadu,Mouse,Electronics,1.0,4999.0,20.0,Wallet,Pending,2025-01-29,4999.0,3999.2,799.84,January,2025,Thursday
+ORD1570,2025-01-02,Priya,priya29@gmail.com,9727469465.0,Lucknow,Up,Laptop,Electronics,5.0,9999.0,5.0,Card,Returned,2025-01-05,49995.0,47495.25,9499.050000000001,January,2025,Thursday
+ORD1571,2025-01-07,Kavita,kavita17@gmail.com,9438589714.0,Bengaluru,Karnataka,Mouse,Electronics,3.0,999.0,0.0,Wallet,Pending,2025-01-15,2997.0,2997.0,599.4,January,2025,Tuesday
+ORD1572,2025-01-07,Divya,divya27@gmail.com,9320795960.0,Hyderabad,Telangana,Mouse,Electronics,5.0,499.0,5.0,Wallet,Cancelled,2025-01-14,2495.0,2370.25,474.05,January,2025,Tuesday
+ORD1573,2025-04-17,Rohit,rohit47@gmail.com,9117336060.0,Delhi,Delhi,Watch,Fashion,3.0,1999.0,10.0,UPI,Delivered,2025-04-19,5997.0,5397.3,1079.46,April,2025,Thursday
+ORD1575,2025-02-08,Manish,manish47@gmail.com,9634246035.0,Bengaluru,Karnataka,Bottle,Home,1.0,1499.0,0.0,Card,Delivered,2025-02-08,1499.0,1499.0,299.8,February,2025,Saturday
+ORD1576,2025-04-07,Divya,divya21@gmail.com,9550845807.0,Pune,Maharashtra,Table,Furniture,5.0,4999.0,0.0,Wallet,Cancelled,2025-04-17,24995.0,24995.0,4999.0,April,2025,Monday
+ORD1577,2025-04-04,Arjun,arjun62@gmail.com,9235112134.0,Bengaluru,Karnataka,Mouse,Electronics,1.0,9999.0,20.0,Card,Cancelled,2025-04-10,9999.0,7999.2,1599.8400000000001,April,2025,Friday
+ORD1578,2025-03-26,Anjali,anjali67@gmail.com,9241419420.0,Lucknow,Up,Backpack,Fashion,1.0,1999.0,5.0,UPI,Returned,2025-03-31,1999.0,1899.05,379.81,March,2025,Wednesday
+ORD1579,2025-02-11,Neha,neha62@gmail.com,9719765375.0,Hyderabad,Telangana,Backpack,Fashion,4.0,,20.0,COD,Returned,2025-02-20,,,,February,2025,Tuesday
+ORD1580,2025-05-21,Rohit,rohit44@gmail.com,9557966476.0,Delhi,Delhi,Laptop,Electronics,1.0,,5.0,COD,Delivered,2025-05-24,,,,May,2025,Wednesday
+ORD1581,2025-05-10,Kavita,kavita66@gmail.com,9117952150.0,Bengaluru,Karnataka,Backpack,Fashion,5.0,4999.0,0.0,NetBanking,Returned,2025-05-20,24995.0,24995.0,4999.0,May,2025,Saturday
+ORD1582,2025-02-12,Rohit,rohit82@gmail.com,9906491970.0,Jaipur,Rajasthan,Table,Furniture,3.0,,15.0,NetBanking,Delivered,2025-02-21,,,,February,2025,Wednesday
+ORD1584,2025-03-05,Rohit,rohit36@gmail.com,9729137255.0,Jaipur,Rajasthan,Bottle,Home,1.0,4999.0,0.0,NetBanking,Delivered,2025-03-14,4999.0,4999.0,999.8000000000001,March,2025,Wednesday
+ORD1585,2025-03-18,Karan,karan59@gmail.com,9873101432.0,Lucknow,Up,Chair,Furniture,3.0,,20.0,Wallet,Cancelled,2025-03-21,,,,March,2025,Tuesday
+ORD1586,2025-01-23,Pooja,pooja47@gmail.com,9853336237.0,Hyderabad,Telangana,Bottle,Home,3.0,9999.0,15.0,COD,Cancelled,2025-01-23,29997.0,25497.45,5099.490000000001,January,2025,Thursday
+ORD1587,2025-01-26,Anjali,anjali64@gmail.com,9938508532.0,Chennai,Tamil Nadu,Table,Furniture,4.0,,0.0,UPI,Pending,2025-01-31,,,,January,2025,Sunday
+ORD1589,2025-06-11,Rohit,rohit53@gmail.com,9372208827.0,Lucknow,Up,Laptop,Electronics,1.0,9999.0,10.0,Card,Returned,2025-06-21,9999.0,8999.1,1799.8200000000002,June,2025,Wednesday
+ORD1590,2025-06-15,Priya,priya23@gmail.com,9761857388.0,Ahmedabad,Gujarat,Laptop,Electronics,3.0,,15.0,Wallet,Returned,2025-06-20,,,,June,2025,Sunday
+ORD1591,2025-03-09,Anjali,anjali57@gmail.com,9446560674.0,Delhi,Delhi,Lamp,Home,5.0,4999.0,15.0,UPI,Returned,2025-03-09,24995.0,21245.75,4249.150000000001,March,2025,Sunday
+ORD1592,2025-06-03,Arjun,arjun34@gmail.com,9242842323.0,Hyderabad,Telangana,Bottle,Home,1.0,999.0,0.0,Card,Cancelled,2025-06-03,999.0,999.0,199.8,June,2025,Tuesday
+ORD1593,2025-02-27,Vikas,vikas29@gmail.com,9418679207.0,Bengaluru,Karnataka,Headphones,Electronics,4.0,4999.0,5.0,NetBanking,Delivered,2025-03-07,19996.0,18996.2,3799.2400000000002,February,2025,Thursday
+ORD1594,2025-03-08,Sneha,sneha34@gmail.com,9352013447.0,Lucknow,Up,Mouse,Electronics,2.0,4999.0,0.0,NetBanking,Delivered,2025-03-11,9998.0,9998.0,1999.6000000000001,March,2025,Saturday
+ORD1595,2025-06-04,Sneha,sneha83@gmail.com,9388979831.0,Kolkata,West Bengal,Headphones,Electronics,4.0,,0.0,NetBanking,Pending,2025-06-13,,,,June,2025,Wednesday
+ORD1596,2025-06-30,Arjun,arjun93@gmail.com,9129610544.0,Kolkata,West Bengal,Mouse,Electronics,2.0,1499.0,10.0,NetBanking,Delivered,2025-07-10,2998.0,2698.2,539.64,June,2025,Monday
+ORD1597,2025-06-24,Kavita,kavita79@gmail.com,9931742876.0,Pune,Maharashtra,Mouse,Electronics,2.0,999.0,0.0,Wallet,Pending,2025-06-27,1998.0,1998.0,399.6,June,2025,Tuesday
+ORD1598,2025-04-14,Arjun,arjun53@gmail.com,9296483585.0,Pune,Maharashtra,Table,Furniture,4.0,,5.0,UPI,Cancelled,2025-04-17,,,,April,2025,Monday
+ORD1599,2025-05-15,Suresh,suresh72@gmail.com,9668139316.0,,Delhi,Chair,Furniture,5.0,499.0,5.0,Wallet,Returned,2025-05-22,2495.0,2370.25,474.05,May,2025,Thursday
+ORD1601,2025-06-24,Karan,karan13@gmail.com,9462276937.0,Chennai,Tamil Nadu,Table,Furniture,1.0,499.0,10.0,Wallet,Returned,2025-06-26,499.0,449.1,89.82000000000001,June,2025,Tuesday
+ORD1602,2025-04-02,Suresh,suresh85@gmail.com,9658178034.0,Pune,Maharashtra,Lamp,Home,5.0,4999.0,10.0,Wallet,Returned,2025-04-10,24995.0,22495.5,4499.1,April,2025,Wednesday
+ORD1603,2025-04-14,Rohit,rohit63@gmail.com,9428455028.0,Chennai,Tamil Nadu,Chair,Furniture,1.0,499.0,20.0,NetBanking,Returned,2025-04-16,499.0,399.2,79.84,April,2025,Monday
+ORD1604,2025-05-17,Rahul,rahul46@gmail.com,9565793566.0,Ahmedabad,Gujarat,Shoes,Fashion,1.0,499.0,5.0,COD,Pending,2025-05-26,499.0,474.05,94.81,May,2025,Saturday
+ORD1605,2025-02-22,Pooja,pooja49@gmail.com,9105088230.0,Bengaluru,Karnataka,Shoes,Fashion,4.0,1499.0,15.0,,Returned,2025-02-28,5996.0,5096.6,1019.3200000000002,February,2025,Saturday
+ORD1606,2025-04-19,Divya,divya81@gmail.com,9392718059.0,Hyderabad,Telangana,Table,Furniture,2.0,1999.0,0.0,Wallet,Pending,2025-04-28,3998.0,3998.0,799.6,April,2025,Saturday
+ORD1607,2025-02-02,Vikas,vikas15@gmail.com,9296879759.0,Ahmedabad,Gujarat,Bottle,Home,4.0,1499.0,20.0,UPI,Delivered,2025-02-07,5996.0,4796.8,959.3600000000001,February,2025,Sunday
+ORD1608,2025-01-23,Anjali,anjali67@gmail.com,9345505787.0,Delhi,Delhi,Watch,Fashion,5.0,9999.0,0.0,UPI,Returned,2025-01-30,49995.0,49995.0,9999.0,January,2025,Thursday
+ORD1609,2025-01-12,Amit,amit33@gmail.com,9791634879.0,Delhi,Delhi,Bottle,Home,2.0,999.0,15.0,,Delivered,2025-01-12,1998.0,1698.3,339.66,January,2025,Sunday
+ORD1610,2025-03-04,Rahul,rahul19@gmail.com,9169934255.0,Hyderabad,,Mouse,Electronics,3.0,999.0,5.0,,Pending,2025-03-12,2997.0,2847.15,569.4300000000001,March,2025,Tuesday
+ORD1611,2025-05-26,Vikas,vikas5@gmail.com,9611560925.0,Kolkata,West Bengal,Backpack,Fashion,2.0,4999.0,15.0,Card,Delivered,2025-06-02,9998.0,8498.3,1699.6599999999999,May,2025,Monday
+ORD1612,2025-02-27,Arjun,arjun50@gmail.com,9122481067.0,Hyderabad,Telangana,Headphones,Electronics,5.0,1999.0,0.0,Card,Delivered,2025-03-07,9995.0,9995.0,1999.0,February,2025,Thursday
+ORD1613,2025-04-28,Anjali,anjali60@gmail.com,9876645741.0,Ahmedabad,Gujarat,Laptop,Electronics,5.0,1999.0,15.0,COD,Returned,2025-05-07,9995.0,8495.75,1699.15,April,2025,Monday
+ORD1615,2025-02-08,Anjali,anjali95@gmail.com,9919686587.0,Kolkata,West Bengal,Chair,Furniture,1.0,,0.0,UPI,Cancelled,2025-02-15,,,,February,2025,Saturday
+ORD1616,2025-04-02,Amit,amit40@gmail.com,9726473076.0,Chennai,Tamil Nadu,Bottle,Home,5.0,999.0,0.0,NetBanking,Delivered,2025-04-12,4995.0,4995.0,999.0,April,2025,Wednesday
+ORD1617,2025-06-10,Rahul,rahul32@gmail.com,9577711913.0,Pune,Maharashtra,Table,Furniture,4.0,499.0,10.0,NetBanking,Returned,2025-06-12,1996.0,1796.4,359.28000000000003,June,2025,Tuesday
+ORD1619,2025-01-05,Pooja,pooja22@gmail.com,9658809180.0,Delhi,Delhi,Chair,Furniture,3.0,1999.0,10.0,Wallet,Pending,2025-01-07,5997.0,5397.3,1079.46,January,2025,Sunday
+ORD1620,2025-02-03,Suresh,suresh95@gmail.com,9604788545.0,Hyderabad,Telangana,Bottle,Home,3.0,4999.0,15.0,COD,Returned,2025-02-09,14997.0,12747.45,2549.4900000000002,February,2025,Monday
+ORD1621,2025-05-22,Rahul,rahul58@gmail.com,9442109092.0,Ahmedabad,Gujarat,Mouse,Electronics,1.0,999.0,5.0,Card,Pending,2025-05-24,999.0,949.05,189.81,May,2025,Thursday
+ORD1623,2025-02-23,Rohit,rohit81@gmail.com,9631824733.0,Kolkata,West Bengal,Backpack,Fashion,1.0,4999.0,0.0,Card,Cancelled,2025-03-05,4999.0,4999.0,999.8000000000001,February,2025,Sunday
+ORD1624,2025-05-28,Divya,divya98@gmail.com,9344507704.0,Jaipur,Rajasthan,Bottle,Home,5.0,999.0,10.0,NetBanking,Pending,2025-06-03,4995.0,4495.5,899.1,May,2025,Wednesday
+ORD1626,2025-04-26,Manish,manish64@gmail.com,9899904758.0,Bengaluru,Karnataka,Shoes,Fashion,4.0,1999.0,15.0,Card,Delivered,2025-04-28,7996.0,6796.6,1359.3200000000002,April,2025,Saturday
+ORD1628,2025-03-13,Anjali,anjali64@gmail.com,9814885719.0,Delhi,Delhi,Shoes,Fashion,5.0,999.0,15.0,Wallet,Delivered,2025-03-13,4995.0,4245.75,849.1500000000001,March,2025,Thursday
+ORD1629,2025-03-20,Sneha,sneha88@gmail.com,9668693102.0,Mumbai,Maharashtra,Mouse,Electronics,4.0,,15.0,COD,Returned,2025-03-27,,,,March,2025,Thursday
+ORD1630,2025-06-12,Anjali,anjali72@gmail.com,9236507849.0,Lucknow,Up,Laptop,Electronics,5.0,999.0,15.0,COD,Pending,2025-06-16,4995.0,4245.75,849.1500000000001,June,2025,Thursday
+ORD1631,2025-06-09,Karan,karan78@gmail.com,9171860648.0,Chennai,Tamil Nadu,Bottle,Home,3.0,499.0,5.0,COD,Cancelled,2025-06-18,1497.0,1422.15,284.43,June,2025,Monday
+ORD1632,2025-05-24,Rahul,rahul63@gmail.com,9984909762.0,Bengaluru,Karnataka,Watch,Fashion,1.0,999.0,20.0,Wallet,Delivered,2025-05-26,999.0,799.2,159.84000000000003,May,2025,Saturday
+ORD1633,2025-03-18,Amit,amit4@gmail.com,9599224960.0,Jaipur,Rajasthan,Mouse,Electronics,3.0,,10.0,NetBanking,Delivered,2025-03-22,,,,March,2025,Tuesday
+ORD1634,2025-03-24,Rohit,rohit42@gmail.com,9873632320.0,Hyderabad,Telangana,Shoes,Fashion,3.0,499.0,10.0,NetBanking,Pending,2025-03-26,1497.0,1347.3,269.46,March,2025,Monday
+ORD1635,2025-02-03,Suresh,suresh20@gmail.com,9198633286.0,Lucknow,Up,Table,Furniture,1.0,4999.0,0.0,Wallet,Returned,2025-02-06,4999.0,4999.0,999.8000000000001,February,2025,Monday
+ORD1637,2025-01-05,Rahul,rahul86@gmail.com,Unknown,Bengaluru,Karnataka,Backpack,Fashion,3.0,4999.0,20.0,Card,Delivered,2025-01-15,14997.0,11997.6,2399.52,January,2025,Sunday
+ORD1638,2025-01-02,Divya,divya35@gmail.com,9316451229.0,Kolkata,West Bengal,Bottle,Home,3.0,1999.0,20.0,Card,Returned,2025-01-10,5997.0,4797.6,959.5200000000001,January,2025,Thursday
+ORD1639,2025-01-28,Kavita,kavita98@gmail.com,9823923536.0,Bengaluru,Karnataka,Shoes,Fashion,2.0,1499.0,0.0,Card,Returned,2025-02-02,2998.0,2998.0,599.6,January,2025,Tuesday
+ORD1641,2025-01-01,Priya,priya21@gmail.com,9554370671.0,Lucknow,Up,Chair,Furniture,1.0,1499.0,0.0,Card,Pending,2025-01-03,1499.0,1499.0,299.8,January,2025,Wednesday
+ORD1642,2025-05-02,Rohit,rohit31@gmail.com,9393275999.0,Mumbai,Maharashtra,Watch,Fashion,2.0,1999.0,0.0,,Delivered,2025-05-10,3998.0,3998.0,799.6,May,2025,Friday
+ORD1643,2025-02-14,Pooja,pooja85@gmail.com,9402331987.0,Chennai,Tamil Nadu,Bottle,Home,2.0,1999.0,0.0,Wallet,Delivered,2025-02-16,3998.0,3998.0,799.6,February,2025,Friday
+ORD1644,2025-03-15,Pooja,pooja61@gmail.com,9879749812.0,Ahmedabad,Gujarat,Shoes,Fashion,5.0,1999.0,10.0,Wallet,Delivered,2025-03-23,9995.0,8995.5,1799.1000000000001,March,2025,Saturday
+ORD1645,2025-01-23,Suresh,suresh46@gmail.com,9830507008.0,Jaipur,Rajasthan,Mouse,Electronics,5.0,9999.0,0.0,Card,Returned,2025-01-31,49995.0,49995.0,9999.0,January,2025,Thursday
+ORD1646,2025-01-21,Suresh,suresh65@gmail.com,9373500468.0,Ahmedabad,Gujarat,Laptop,Electronics,3.0,1499.0,10.0,Wallet,Delivered,2025-01-28,4497.0,4047.3,809.46,January,2025,Tuesday
+ORD1647,2025-04-15,Rohit,rohit83@gmail.com,9302219015.0,Delhi,Delhi,Watch,Fashion,1.0,1499.0,15.0,Card,Pending,2025-04-20,1499.0,1274.15,254.83000000000004,April,2025,Tuesday
+ORD1648,2025-01-07,Rahul,rahul24@gmail.com,Unknown,Chennai,Tamil Nadu,Shoes,Fashion,1.0,1499.0,10.0,Wallet,Delivered,2025-01-09,1499.0,1349.1,269.82,January,2025,Tuesday
+ORD1649,2025-06-23,Neha,neha45@gmail.com,9512054081.0,Ahmedabad,Gujarat,Backpack,Fashion,3.0,9999.0,0.0,Wallet,Pending,2025-07-03,29997.0,29997.0,5999.400000000001,June,2025,Monday
+ORD1650,2025-01-24,Divya,divya81@gmail.com,9359178336.0,Kolkata,West Bengal,Bottle,Home,4.0,1999.0,0.0,NetBanking,Pending,2025-02-02,7996.0,7996.0,1599.2,January,2025,Friday
+ORD1652,2025-02-20,Vikas,vikas96@gmail.com,9147110078.0,Mumbai,Maharashtra,Backpack,Fashion,2.0,9999.0,0.0,Card,Returned,2025-02-22,19998.0,19998.0,3999.6000000000004,February,2025,Thursday
+ORD1653,2025-04-23,Manish,manish3@gmail.com,9683562180.0,Pune,Maharashtra,Table,Furniture,4.0,,0.0,COD,Delivered,2025-04-28,,,,April,2025,Wednesday
+ORD1654,2025-02-05,Amit,amit24@gmail.com,9500845931.0,Ahmedabad,Gujarat,Mouse,Electronics,1.0,999.0,10.0,Wallet,Pending,2025-02-15,999.0,899.1,179.82000000000002,February,2025,Wednesday
+ORD1656,2025-05-11,Manish,manish66@gmail.com,9773172705.0,Hyderabad,Telangana,Laptop,Electronics,4.0,,10.0,UPI,Returned,2025-05-18,,,,May,2025,Sunday
+ORD1657,2025-04-11,Kavita,kavita96@gmail.com,9647122228.0,Hyderabad,Telangana,Mouse,Electronics,5.0,499.0,0.0,NetBanking,Pending,2025-04-15,2495.0,2495.0,499.0,April,2025,Friday
+ORD1658,2025-06-14,Rahul,rahul60@gmail.com,9997996563.0,Ahmedabad,Gujarat,Headphones,Electronics,4.0,9999.0,20.0,NetBanking,Returned,2025-06-17,39996.0,31996.8,6399.360000000001,June,2025,Saturday
+ORD1659,2025-06-27,Sneha,sneha79@gmail.com,9391253759.0,Mumbai,Maharashtra,Shoes,Fashion,5.0,1499.0,10.0,Wallet,Cancelled,2025-07-05,7495.0,6745.5,1349.1000000000001,June,2025,Friday
+ORD1660,2025-06-21,Manish,manish18@gmail.com,9836565054.0,Lucknow,Up,Laptop,Electronics,5.0,499.0,10.0,Card,Cancelled,2025-06-30,2495.0,2245.5,449.1,June,2025,Saturday
+ORD1661,2025-04-06,Anjali,anjali73@gmail.com,9177363365.0,Mumbai,Maharashtra,Lamp,Home,1.0,,10.0,Wallet,Cancelled,2025-04-14,,,,April,2025,Sunday
+ORD1663,2025-02-22,Arjun,arjun2@gmail.com,9405144652.0,Hyderabad,Telangana,Backpack,Fashion,3.0,1499.0,5.0,,Cancelled,2025-02-26,4497.0,4272.15,854.43,February,2025,Saturday
+ORD1664,2025-04-09,Pooja,pooja21@gmail.com,9389619473.0,Chennai,Tamil Nadu,Table,Furniture,4.0,999.0,10.0,Card,Cancelled,2025-04-17,3996.0,3596.4,719.2800000000001,April,2025,Wednesday
+ORD1665,2025-04-25,Rohit,rohit53@gmail.com,9512827443.0,Kolkata,West Bengal,Bottle,Home,4.0,4999.0,0.0,NetBanking,Delivered,2025-04-30,19996.0,19996.0,3999.2000000000003,April,2025,Friday
+ORD1666,2025-04-06,Rohit,rohit90@gmail.com,9333998798.0,Lucknow,Up,Bottle,Home,4.0,1999.0,20.0,UPI,Delivered,2025-04-08,7996.0,6396.8,1279.3600000000001,April,2025,Sunday
+ORD1667,2025-04-10,Sneha,sneha63@gmail.com,9569614246.0,Mumbai,Maharashtra,Bottle,Home,2.0,4999.0,20.0,Card,Pending,2025-04-17,9998.0,7998.4,1599.68,April,2025,Thursday
+ORD1668,2025-01-13,Rohit,rohit21@gmail.com,Unknown,Pune,Maharashtra,Mouse,Electronics,4.0,999.0,10.0,UPI,Returned,2025-01-15,3996.0,3596.4,719.2800000000001,January,2025,Monday
+ORD1669,2025-05-27,Manish,manish95@gmail.com,9280309400.0,,Karnataka,Backpack,Fashion,1.0,1499.0,5.0,Wallet,Cancelled,2025-05-31,1499.0,1424.05,284.81,May,2025,Tuesday
+ORD1671,2025-02-14,Divya,divya82@gmail.com,9245926081.0,Delhi,Delhi,Headphones,Electronics,4.0,9999.0,20.0,NetBanking,Cancelled,2025-02-22,39996.0,31996.8,6399.360000000001,February,2025,Friday
+ORD1672,2025-03-06,Priya,priya64@gmail.com,9494601478.0,Mumbai,Maharashtra,Table,Furniture,3.0,,0.0,Card,Delivered,2025-03-10,,,,March,2025,Thursday
+ORD1673,2025-06-16,Priya,priya3@gmail.com,9528679814.0,Chennai,Tamil Nadu,Laptop,Electronics,4.0,999.0,0.0,UPI,Cancelled,2025-06-24,3996.0,3996.0,799.2,June,2025,Monday
+ORD1674,2025-06-17,Rohit,rohit46@gmail.com,Unknown,Chennai,Tamil Nadu,Bottle,Home,2.0,,0.0,NetBanking,Cancelled,2025-06-17,,,,June,2025,Tuesday
+ORD1675,2025-05-11,Karan,karan58@gmail.com,9767623327.0,Lucknow,Up,Lamp,Home,4.0,1999.0,0.0,NetBanking,Pending,2025-05-15,7996.0,7996.0,1599.2,May,2025,Sunday
+ORD1678,2025-05-15,Arjun,arjun76@gmail.com,9363385154.0,Bengaluru,Karnataka,Bottle,Home,5.0,9999.0,0.0,COD,Cancelled,2025-05-15,49995.0,49995.0,9999.0,May,2025,Thursday
+ORD1679,2025-02-07,Kavita,kavita32@gmail.com,9682192772.0,Ahmedabad,Gujarat,Table,Furniture,3.0,,15.0,UPI,Cancelled,2025-02-09,,,,February,2025,Friday
+ORD1680,2025-04-22,Priya,priya61@gmail.com,9430720440.0,Bengaluru,Karnataka,Table,Furniture,4.0,999.0,20.0,COD,Returned,2025-04-30,3996.0,3196.8,639.3600000000001,April,2025,Tuesday
+ORD1682,2025-03-26,Pooja,pooja6@gmail.com,9282465659.0,Hyderabad,Telangana,Bottle,Home,5.0,499.0,10.0,Wallet,Cancelled,2025-04-05,2495.0,2245.5,449.1,March,2025,Wednesday
+ORD1683,2025-01-25,Vikas,vikas5@gmail.com,9607515137.0,Chennai,Tamil Nadu,Bottle,Home,4.0,999.0,10.0,Card,Returned,2025-01-29,3996.0,3596.4,719.2800000000001,January,2025,Saturday
+ORD1684,2025-01-10,Pooja,pooja19@gmail.com,9178857914.0,Mumbai,Maharashtra,Backpack,Fashion,4.0,499.0,20.0,COD,Returned,2025-01-12,1996.0,1596.8,319.36,January,2025,Friday
+ORD1685,2025-04-04,Vikas,vikas7@gmail.com,9300319944.0,Chennai,Tamil Nadu,Shoes,Fashion,3.0,9999.0,10.0,NetBanking,Returned,2025-04-04,29997.0,26997.3,5399.46,April,2025,Friday
+ORD1686,2025-02-12,Priya,priya43@gmail.com,9748456134.0,Chennai,Tamil Nadu,Mouse,Electronics,1.0,9999.0,20.0,UPI,Pending,2025-02-22,9999.0,7999.2,1599.8400000000001,February,2025,Wednesday
+ORD1687,2025-02-21,Sneha,sneha95@gmail.com,9667725048.0,Kolkata,West Bengal,Table,Furniture,1.0,9999.0,10.0,Wallet,Pending,2025-02-23,9999.0,8999.1,1799.8200000000002,February,2025,Friday
+ORD1688,2025-04-15,Manish,manish54@gmail.com,9347975555.0,Lucknow,Up,Bottle,Home,1.0,9999.0,10.0,UPI,Returned,2025-04-15,9999.0,8999.1,1799.8200000000002,April,2025,Tuesday
+ORD1689,2025-04-26,Neha,neha10@gmail.com,9686849216.0,,Telangana,Bottle,Home,1.0,4999.0,20.0,UPI,Returned,2025-05-04,4999.0,3999.2,799.84,April,2025,Saturday
+ORD1692,2025-04-30,Anjali,anjali36@gmail.com,9289406490.0,Hyderabad,Telangana,Bottle,Home,5.0,499.0,5.0,Card,Returned,2025-05-07,2495.0,2370.25,474.05,April,2025,Wednesday
+ORD1693,2025-01-08,Priya,priya56@gmail.com,9328019798.0,Jaipur,Rajasthan,Backpack,Fashion,1.0,9999.0,15.0,Wallet,Delivered,2025-01-15,9999.0,8499.15,1699.83,January,2025,Wednesday
+ORD1695,2025-05-22,Sneha,sneha5@gmail.com,9676686905.0,Hyderabad,Telangana,Chair,Furniture,2.0,1999.0,10.0,Wallet,Pending,2025-05-29,3998.0,3598.2,719.64,May,2025,Thursday
+ORD1697,2025-03-01,Rahul,rahul71@gmail.com,9865378073.0,Ahmedabad,Gujarat,Lamp,Home,5.0,499.0,0.0,Wallet,Pending,2025-03-07,2495.0,2495.0,499.0,March,2025,Saturday
+ORD1699,2025-05-01,Divya,divya95@gmail.com,9537990559.0,Delhi,Delhi,Backpack,Fashion,2.0,999.0,0.0,Wallet,Returned,2025-05-07,1998.0,1998.0,399.6,May,2025,Thursday
+ORD1700,2025-03-30,Pooja,pooja75@gmail.com,9233840633.0,Hyderabad,Telangana,Chair,Furniture,4.0,9999.0,5.0,NetBanking,Pending,2025-04-04,39996.0,37996.2,7599.24,March,2025,Sunday
+ORD1701,2025-02-03,Vikas,vikas96@gmail.com,9334221394.0,Mumbai,Maharashtra,Laptop,Electronics,1.0,1499.0,5.0,UPI,Cancelled,2025-02-11,1499.0,1424.05,284.81,February,2025,Monday
+ORD1702,2025-04-07,Arjun,arjun85@gmail.com,9479222193.0,Bengaluru,Karnataka,Laptop,Electronics,3.0,1499.0,0.0,UPI,Pending,2025-04-17,4497.0,4497.0,899.4000000000001,April,2025,Monday
+ORD1703,2025-03-16,Rohit,rohit19@gmail.com,9608131097.0,Ahmedabad,Gujarat,Bottle,Home,4.0,1499.0,15.0,Wallet,Returned,2025-03-20,5996.0,5096.6,1019.3200000000002,March,2025,Sunday
+ORD1704,2025-01-05,Arjun,arjun29@gmail.com,9255362032.0,Pune,Maharashtra,Bottle,Home,3.0,4999.0,15.0,,Pending,2025-01-11,14997.0,12747.45,2549.4900000000002,January,2025,Sunday
+ORD1705,2025-03-06,Manish,manish72@gmail.com,9296438104.0,Chennai,,Chair,Furniture,5.0,1499.0,0.0,UPI,Cancelled,2025-03-14,7495.0,7495.0,1499.0,March,2025,Thursday
+ORD1706,2025-03-06,Rahul,rahul81@gmail.com,9705614022.0,Lucknow,Up,Laptop,Electronics,3.0,,15.0,NetBanking,Cancelled,2025-03-14,,,,March,2025,Thursday
+ORD1707,2025-05-24,Rohit,rohit18@gmail.com,9542768047.0,Ahmedabad,Gujarat,Lamp,Home,2.0,999.0,0.0,,Pending,2025-06-01,1998.0,1998.0,399.6,May,2025,Saturday
+ORD1708,2025-01-31,Arjun,arjun58@gmail.com,9756887369.0,Pune,Maharashtra,Backpack,Fashion,2.0,,20.0,UPI,Delivered,2025-02-05,,,,January,2025,Friday
+ORD1709,2025-04-16,Rohit,rohit75@gmail.com,Unknown,Lucknow,Up,Lamp,Home,1.0,9999.0,10.0,Card,Returned,2025-04-20,9999.0,8999.1,1799.8200000000002,April,2025,Wednesday
+ORD1710,2025-02-20,Vikas,vikas59@gmail.com,9133813100.0,Pune,Maharashtra,Shoes,Fashion,3.0,1999.0,0.0,Card,Delivered,2025-02-24,5997.0,5997.0,1199.4,February,2025,Thursday
+ORD1711,2025-04-06,Amit,amit54@gmail.com,9265076747.0,Hyderabad,Telangana,Mouse,Electronics,5.0,9999.0,20.0,NetBanking,Cancelled,2025-04-10,49995.0,39996.0,7999.200000000001,April,2025,Sunday
+ORD1712,2025-06-02,Pooja,pooja58@gmail.com,9399762291.0,Lucknow,Up,Chair,Furniture,3.0,4999.0,0.0,UPI,Returned,2025-06-07,14997.0,14997.0,2999.4,June,2025,Monday
+ORD1713,2025-06-29,Kavita,kavita62@gmail.com,9976929617.0,Jaipur,Rajasthan,Laptop,Electronics,2.0,4999.0,20.0,Card,Pending,2025-07-09,9998.0,7998.4,1599.68,June,2025,Sunday
+ORD1714,2025-01-24,Sneha,sneha23@gmail.com,9250015073.0,Bengaluru,Karnataka,Mouse,Electronics,1.0,9999.0,10.0,COD,Cancelled,2025-01-24,9999.0,8999.1,1799.8200000000002,January,2025,Friday
+ORD1715,2025-01-03,Manish,manish4@gmail.com,9277085723.0,Kolkata,West Bengal,Headphones,Electronics,1.0,4999.0,0.0,NetBanking,Pending,2025-01-10,4999.0,4999.0,999.8000000000001,January,2025,Friday
+ORD1716,2025-03-22,Rohit,rohit65@gmail.com,9191311474.0,Ahmedabad,Gujarat,Backpack,Fashion,3.0,499.0,0.0,COD,Pending,2025-03-31,1497.0,1497.0,299.40000000000003,March,2025,Saturday
+ORD1717,2025-01-11,Anjali,anjali77@gmail.com,9505762456.0,Lucknow,Up,Lamp,Home,2.0,4999.0,0.0,COD,Returned,2025-01-18,9998.0,9998.0,1999.6000000000001,January,2025,Saturday
+ORD1718,2025-06-19,Rahul,rahul74@gmail.com,9771106793.0,Chennai,Tamil Nadu,Table,Furniture,5.0,4999.0,0.0,NetBanking,Returned,2025-06-21,24995.0,24995.0,4999.0,June,2025,Thursday
+ORD1719,2025-03-10,Suresh,suresh51@gmail.com,9668320415.0,Delhi,Delhi,Mouse,Electronics,4.0,999.0,15.0,Card,Pending,2025-03-15,3996.0,3396.6,679.32,March,2025,Monday
+ORD1720,2025-02-09,Amit,amit80@gmail.com,9792763273.0,Mumbai,Maharashtra,Laptop,Electronics,2.0,9999.0,15.0,COD,Cancelled,2025-02-09,19998.0,16998.3,3399.66,February,2025,Sunday
+ORD1721,2025-01-11,Rahul,rahul81@gmail.com,9913529093.0,Mumbai,Maharashtra,Table,Furniture,3.0,9999.0,5.0,UPI,Pending,2025-01-17,29997.0,28497.15,5699.43,January,2025,Saturday
+ORD1722,2025-04-16,Kavita,kavita74@gmail.com,9124150584.0,Bengaluru,Karnataka,Lamp,Home,5.0,1499.0,5.0,UPI,Cancelled,2025-04-16,7495.0,7120.25,1424.0500000000002,April,2025,Wednesday
+ORD1723,2025-06-25,Kavita,kavita27@gmail.com,9481246490.0,Bengaluru,Karnataka,Shoes,Fashion,1.0,999.0,0.0,NetBanking,Delivered,2025-06-28,999.0,999.0,199.8,June,2025,Wednesday
+ORD1724,2025-05-20,Vikas,vikas12@gmail.com,9534859536.0,Lucknow,Up,Table,Furniture,1.0,4999.0,15.0,COD,Delivered,2025-05-20,4999.0,4249.15,849.8299999999999,May,2025,Tuesday
+ORD1726,2025-05-01,Anjali,anjali37@gmail.com,9546151434.0,Delhi,Delhi,Table,Furniture,3.0,,0.0,UPI,Pending,2025-05-07,,,,May,2025,Thursday
+ORD1727,2025-01-28,Vikas,vikas68@gmail.com,9912308435.0,Hyderabad,Telangana,Mouse,Electronics,5.0,999.0,0.0,COD,Cancelled,2025-01-31,4995.0,4995.0,999.0,January,2025,Tuesday
+ORD1728,2025-03-07,Divya,divya94@gmail.com,9902241177.0,Delhi,Delhi,Shoes,Fashion,4.0,9999.0,0.0,UPI,Returned,2025-03-09,39996.0,39996.0,7999.200000000001,March,2025,Friday
+ORD1730,2025-04-02,Priya,priya24@gmail.com,9621054856.0,Hyderabad,Telangana,Mouse,Electronics,5.0,1499.0,0.0,COD,Pending,2025-04-11,7495.0,7495.0,1499.0,April,2025,Wednesday
+ORD1731,2025-02-19,Vikas,vikas86@gmail.com,9537503892.0,Delhi,Delhi,Backpack,Fashion,1.0,,0.0,UPI,Cancelled,2025-02-22,,,,February,2025,Wednesday
+ORD1732,2025-03-16,Amit,amit92@gmail.com,9277812762.0,Hyderabad,Telangana,Backpack,Fashion,4.0,4999.0,10.0,NetBanking,Delivered,2025-03-16,19996.0,17996.4,3599.2800000000007,March,2025,Sunday
+ORD1733,2025-05-14,Karan,karan75@gmail.com,9454714699.0,Kolkata,West Bengal,Lamp,Home,5.0,999.0,5.0,Card,Cancelled,2025-05-22,4995.0,4745.25,949.0500000000001,May,2025,Wednesday
+ORD1735,2025-06-16,Karan,karan72@gmail.com,9989072843.0,Delhi,Delhi,Watch,Fashion,5.0,1499.0,0.0,Card,Delivered,2025-06-23,7495.0,7495.0,1499.0,June,2025,Monday
+ORD1736,2025-05-20,Priya,priya12@gmail.com,9536932332.0,Pune,Maharashtra,Lamp,Home,4.0,,5.0,NetBanking,Cancelled,2025-05-23,,,,May,2025,Tuesday
+ORD1737,2025-03-06,Manish,manish70@gmail.com,9646568148.0,Mumbai,Maharashtra,Chair,Furniture,2.0,999.0,0.0,NetBanking,Delivered,2025-03-14,1998.0,1998.0,399.6,March,2025,Thursday
+ORD1739,2025-03-24,Priya,priya81@gmail.com,9789420865.0,Hyderabad,Telangana,Shoes,Fashion,3.0,1999.0,20.0,Card,Pending,2025-04-02,5997.0,4797.6,959.5200000000001,March,2025,Monday
+ORD1740,2025-02-05,Manish,manish86@gmail.com,Unknown,Pune,Maharashtra,Headphones,Electronics,1.0,4999.0,20.0,COD,Pending,2025-02-15,4999.0,3999.2,799.84,February,2025,Wednesday
+ORD1741,2025-06-22,Rohit,rohit26@gmail.com,9437369840.0,Lucknow,Up,Shoes,Fashion,4.0,,0.0,Card,Returned,2025-06-25,,,,June,2025,Sunday
+ORD1742,2025-06-04,Priya,priya97@gmail.com,9441187845.0,Jaipur,Rajasthan,Shoes,Fashion,2.0,499.0,20.0,COD,Pending,2025-06-08,998.0,798.4,159.68,June,2025,Wednesday
+ORD1743,2025-05-29,Amit,amit38@gmail.com,9395699678.0,Mumbai,Maharashtra,Laptop,Electronics,1.0,4999.0,0.0,Wallet,Delivered,2025-06-02,4999.0,4999.0,999.8000000000001,May,2025,Thursday
+ORD1744,2025-02-17,Kavita,kavita12@gmail.com,9988331077.0,Jaipur,Rajasthan,Lamp,Home,4.0,4999.0,15.0,NetBanking,Delivered,2025-02-25,19996.0,16996.6,3399.3199999999997,February,2025,Monday
+ORD1745,2025-03-01,Karan,karan15@gmail.com,9441924102.0,Hyderabad,Telangana,Headphones,Electronics,1.0,9999.0,15.0,UPI,Delivered,2025-03-03,9999.0,8499.15,1699.83,March,2025,Saturday
+ORD1747,2025-01-04,Karan,karan14@gmail.com,9178235163.0,Ahmedabad,Gujarat,Watch,Fashion,2.0,1999.0,20.0,NetBanking,Cancelled,2025-01-14,3998.0,3198.4,639.6800000000001,January,2025,Saturday
+ORD1748,2025-03-15,Kavita,kavita21@gmail.com,9957259474.0,Delhi,Delhi,Laptop,Electronics,5.0,9999.0,10.0,COD,Returned,2025-03-22,49995.0,44995.5,8999.1,March,2025,Saturday
+ORD1749,2025-06-06,Arjun,arjun11@gmail.com,9591650757.0,Delhi,Delhi,Shoes,Fashion,2.0,1999.0,15.0,Card,Pending,2025-06-15,3998.0,3398.3,679.6600000000001,June,2025,Friday
+ORD1750,2025-03-12,Rohit,rohit9@gmail.com,9755446288.0,Ahmedabad,Gujarat,Backpack,Fashion,4.0,9999.0,5.0,NetBanking,Returned,2025-03-14,39996.0,37996.2,7599.24,March,2025,Wednesday
+ORD1751,2025-06-14,Arjun,arjun52@gmail.com,9495868120.0,Delhi,Delhi,Shoes,Fashion,4.0,4999.0,15.0,UPI,Pending,2025-06-24,19996.0,16996.6,3399.3199999999997,June,2025,Saturday
+ORD1752,2025-02-15,Sneha,sneha35@gmail.com,9737367690.0,Hyderabad,Telangana,Backpack,Fashion,2.0,999.0,20.0,Wallet,Returned,2025-02-20,1998.0,1598.4,319.68000000000006,February,2025,Saturday
+ORD1754,2025-03-29,Manish,manish14@gmail.com,9701224039.0,Hyderabad,Telangana,Headphones,Electronics,4.0,4999.0,20.0,Wallet,Cancelled,2025-04-03,19996.0,15996.8,3199.36,March,2025,Saturday
+ORD1756,2025-04-11,Sneha,sneha14@gmail.com,9882685286.0,Jaipur,Rajasthan,Table,Furniture,5.0,,15.0,UPI,Pending,2025-04-17,,,,April,2025,Friday
+ORD1757,2025-02-08,Arjun,arjun37@gmail.com,Unknown,Lucknow,Up,Lamp,Home,1.0,4999.0,0.0,Card,Delivered,2025-02-08,4999.0,4999.0,999.8000000000001,February,2025,Saturday
+ORD1758,2025-04-03,Kavita,kavita72@gmail.com,9246941318.0,Lucknow,Up,Table,Furniture,3.0,4999.0,15.0,COD,Cancelled,2025-04-07,14997.0,12747.45,2549.4900000000002,April,2025,Thursday
+ORD1759,2025-05-07,Karan,karan95@gmail.com,9886932286.0,Kolkata,West Bengal,Shoes,Fashion,5.0,4999.0,0.0,UPI,Pending,2025-05-15,24995.0,24995.0,4999.0,May,2025,Wednesday
+ORD1761,2025-05-14,Arjun,arjun95@gmail.com,9658140676.0,Ahmedabad,Gujarat,Backpack,Fashion,4.0,,5.0,Wallet,Cancelled,2025-05-18,,,,May,2025,Wednesday
+ORD1762,2025-01-02,Kavita,kavita95@gmail.com,9174725150.0,Ahmedabad,Gujarat,Lamp,Home,1.0,999.0,5.0,Card,Pending,2025-01-05,999.0,949.05,189.81,January,2025,Thursday
+ORD1763,2025-01-16,Neha,neha67@gmail.com,9870457628.0,Ahmedabad,Gujarat,Mouse,Electronics,4.0,499.0,5.0,COD,Delivered,2025-01-22,1996.0,1896.2,379.24,January,2025,Thursday
+ORD1764,2025-04-03,Rahul,rahul49@gmail.com,Unknown,Jaipur,Rajasthan,Headphones,Electronics,5.0,499.0,20.0,Wallet,Pending,2025-04-07,2495.0,1996.0,399.20000000000005,April,2025,Thursday
+ORD1765,2025-01-17,Vikas,vikas92@gmail.com,9299875360.0,Delhi,Delhi,Backpack,Fashion,5.0,1999.0,0.0,COD,Pending,2025-01-22,9995.0,9995.0,1999.0,January,2025,Friday
+ORD1766,2025-05-22,Vikas,vikas42@gmail.com,9720198809.0,Ahmedabad,Gujarat,Bottle,Home,1.0,9999.0,15.0,Wallet,Cancelled,2025-05-24,9999.0,8499.15,1699.83,May,2025,Thursday
+ORD1769,2025-05-22,Manish,manish60@gmail.com,9475071892.0,Bengaluru,Karnataka,Shoes,Fashion,3.0,9999.0,0.0,UPI,Returned,2025-05-22,29997.0,29997.0,5999.400000000001,May,2025,Thursday
+ORD1770,2025-03-19,Priya,priya74@gmail.com,9171305518.0,Lucknow,Up,Laptop,Electronics,5.0,499.0,0.0,NetBanking,Returned,2025-03-26,2495.0,2495.0,499.0,March,2025,Wednesday
+ORD1772,2025-02-08,Rohit,rohit16@gmail.com,9540353886.0,Chennai,Tamil Nadu,Watch,Fashion,1.0,,0.0,Card,Pending,2025-02-10,,,,February,2025,Saturday
+ORD1773,2025-04-25,Sneha,sneha68@gmail.com,9768913252.0,Bengaluru,Karnataka,Table,Furniture,2.0,9999.0,10.0,UPI,Returned,2025-05-01,19998.0,17998.2,3599.6400000000003,April,2025,Friday
+ORD1775,2025-04-08,Rohit,rohit95@gmail.com,9816132706.0,Kolkata,West Bengal,Backpack,Fashion,1.0,999.0,0.0,Card,Delivered,2025-04-18,999.0,999.0,199.8,April,2025,Tuesday
+ORD1777,2025-04-21,Pooja,pooja30@gmail.com,9214932980.0,Lucknow,Up,Mouse,Electronics,1.0,9999.0,0.0,UPI,Pending,2025-04-29,9999.0,9999.0,1999.8000000000002,April,2025,Monday
+ORD1778,2025-05-08,Manish,manish48@gmail.com,9498237964.0,Chennai,Tamil Nadu,Shoes,Fashion,4.0,999.0,0.0,COD,Delivered,2025-05-11,3996.0,3996.0,799.2,May,2025,Thursday
+ORD1779,2025-01-12,Manish,manish66@gmail.com,9891007412.0,Hyderabad,Telangana,Table,Furniture,1.0,1999.0,20.0,,Pending,2025-01-19,1999.0,1599.2,319.84000000000003,January,2025,Sunday
+ORD1781,2025-03-12,Vikas,vikas23@gmail.com,Unknown,Hyderabad,Telangana,Lamp,Home,4.0,1999.0,15.0,,Pending,2025-03-19,7996.0,6796.6,1359.3200000000002,March,2025,Wednesday
+ORD1782,2025-02-20,Manish,manish26@gmail.com,9571884011.0,Mumbai,Maharashtra,Table,Furniture,1.0,499.0,5.0,Wallet,Pending,2025-02-20,499.0,474.05,94.81,February,2025,Thursday
+ORD1784,2025-05-27,Vikas,vikas91@gmail.com,Unknown,Kolkata,West Bengal,Backpack,Fashion,5.0,1999.0,20.0,Card,Pending,2025-06-05,9995.0,7996.0,1599.2,May,2025,Tuesday
+ORD1785,2025-06-25,Priya,priya72@gmail.com,9206919738.0,Jaipur,Rajasthan,Chair,Furniture,5.0,999.0,10.0,Card,Cancelled,2025-06-28,4995.0,4495.5,899.1,June,2025,Wednesday
+ORD1786,2025-06-06,Neha,neha34@gmail.com,9809015667.0,Jaipur,Rajasthan,Lamp,Home,5.0,499.0,0.0,Card,Pending,2025-06-12,2495.0,2495.0,499.0,June,2025,Friday
+ORD1787,2025-01-25,Suresh,suresh11@gmail.com,9713710527.0,Ahmedabad,Gujarat,Backpack,Fashion,2.0,499.0,0.0,NetBanking,Cancelled,2025-02-04,998.0,998.0,199.60000000000002,January,2025,Saturday
+ORD1788,2025-01-08,Kavita,kavita70@gmail.com,9248434765.0,Jaipur,Rajasthan,Shoes,Fashion,2.0,1999.0,10.0,UPI,Returned,2025-01-08,3998.0,3598.2,719.64,January,2025,Wednesday
+ORD1790,2025-05-24,Amit,amit97@gmail.com,9612320575.0,Delhi,Delhi,Laptop,Electronics,3.0,499.0,15.0,Wallet,Pending,2025-06-03,1497.0,1272.45,254.49,May,2025,Saturday
+ORD1791,2025-06-14,Anjali,anjali89@gmail.com,9480150328.0,Pune,Maharashtra,Table,Furniture,1.0,1999.0,10.0,Wallet,Delivered,2025-06-20,1999.0,1799.1,359.82,June,2025,Saturday
+ORD1792,2025-06-06,Rahul,rahul40@gmail.com,9462943972.0,Pune,Maharashtra,Shoes,Fashion,2.0,1999.0,20.0,NetBanking,Returned,2025-06-14,3998.0,3198.4,639.6800000000001,June,2025,Friday
+ORD1795,2025-02-01,Priya,priya5@gmail.com,9945784252.0,Kolkata,West Bengal,Headphones,Electronics,4.0,9999.0,0.0,COD,Pending,2025-02-03,39996.0,39996.0,7999.200000000001,February,2025,Saturday
+ORD1796,2025-04-13,Karan,karan35@gmail.com,9212298648.0,Bengaluru,Karnataka,Table,Furniture,3.0,4999.0,20.0,Card,Delivered,2025-04-23,14997.0,11997.6,2399.52,April,2025,Sunday
+ORD1798,2025-06-27,Rohit,rohit11@gmail.com,9739957151.0,Ahmedabad,Gujarat,Table,Furniture,3.0,9999.0,0.0,COD,Cancelled,2025-06-29,29997.0,29997.0,5999.400000000001,June,2025,Friday
+ORD1799,2025-04-08,Neha,neha84@gmail.com,9669462036.0,Kolkata,West Bengal,Table,Furniture,3.0,9999.0,20.0,Wallet,Delivered,2025-04-08,29997.0,23997.6,4799.5199999999995,April,2025,Tuesday
+ORD1800,2025-04-22,Neha,neha40@gmail.com,9575770773.0,Lucknow,Up,Headphones,Electronics,3.0,999.0,20.0,UPI,Delivered,2025-04-29,2997.0,2397.6,479.52,April,2025,Tuesday
+ORD1801,2025-03-08,Suresh,suresh17@gmail.com,9852261831.0,Mumbai,Maharashtra,Shoes,Fashion,3.0,499.0,0.0,Wallet,Returned,2025-03-11,1497.0,1497.0,299.40000000000003,March,2025,Saturday
+ORD1804,2025-03-11,Divya,divya34@gmail.com,9258135051.0,Pune,Maharashtra,Lamp,Home,4.0,1999.0,20.0,NetBanking,Pending,2025-03-18,7996.0,6396.8,1279.3600000000001,March,2025,Tuesday
+ORD1805,2025-06-12,Rahul,rahul23@gmail.com,9906571826.0,Bengaluru,Karnataka,Shoes,Fashion,3.0,,15.0,COD,Cancelled,2025-06-19,,,,June,2025,Thursday
+ORD1806,2025-02-07,Kavita,kavita15@gmail.com,9580445138.0,Mumbai,Maharashtra,Headphones,Electronics,5.0,499.0,15.0,Card,Cancelled,2025-02-11,2495.0,2120.75,424.15000000000003,February,2025,Friday
+ORD1807,2025-05-06,Vikas,vikas72@gmail.com,9609740476.0,Lucknow,Up,Chair,Furniture,1.0,1999.0,0.0,Card,Pending,2025-05-11,1999.0,1999.0,399.8,May,2025,Tuesday
+ORD1808,2025-03-25,Karan,karan35@gmail.com,9428117986.0,Delhi,Delhi,Watch,Fashion,4.0,4999.0,0.0,COD,Returned,2025-03-31,19996.0,19996.0,3999.2000000000003,March,2025,Tuesday
+ORD1809,2025-06-21,Rahul,rahul7@gmail.com,9488299146.0,Pune,Maharashtra,Headphones,Electronics,5.0,,10.0,NetBanking,Pending,2025-06-30,,,,June,2025,Saturday
+ORD1811,2025-03-06,Neha,neha94@gmail.com,9862864148.0,Mumbai,Maharashtra,Laptop,Electronics,2.0,999.0,5.0,UPI,Returned,2025-03-16,1998.0,1898.1,379.62,March,2025,Thursday
+ORD1814,2025-06-14,Pooja,pooja7@gmail.com,9922952629.0,Ahmedabad,Gujarat,Bottle,Home,5.0,9999.0,0.0,,Pending,2025-06-22,49995.0,49995.0,9999.0,June,2025,Saturday
+ORD1815,2025-02-16,Kavita,kavita43@gmail.com,9180029065.0,,Up,Table,Furniture,4.0,499.0,0.0,Wallet,Cancelled,2025-02-19,1996.0,1996.0,399.20000000000005,February,2025,Sunday
+ORD1817,2025-03-17,Priya,priya73@gmail.com,9592969186.0,Delhi,Delhi,Lamp,Home,5.0,,15.0,UPI,Cancelled,2025-03-17,,,,March,2025,Monday
+ORD1819,2025-01-21,Neha,neha74@gmail.com,9594979425.0,Lucknow,Up,Watch,Fashion,4.0,499.0,5.0,Wallet,Returned,2025-01-24,1996.0,1896.2,379.24,January,2025,Tuesday
+ORD1820,2025-05-19,Kavita,kavita19@gmail.com,9247930241.0,Hyderabad,Telangana,Backpack,Fashion,3.0,499.0,10.0,COD,Cancelled,2025-05-22,1497.0,1347.3,269.46,May,2025,Monday
+ORD1821,2025-05-22,Rahul,rahul6@gmail.com,9720599003.0,Jaipur,Rajasthan,Headphones,Electronics,5.0,,0.0,Card,Cancelled,2025-05-24,,,,May,2025,Thursday
+ORD1825,2025-05-24,Divya,divya83@gmail.com,9736834208.0,Ahmedabad,Gujarat,Table,Furniture,5.0,1999.0,15.0,UPI,Returned,2025-05-29,9995.0,8495.75,1699.15,May,2025,Saturday
+ORD1826,2025-03-21,Rohit,rohit99@gmail.com,9148752105.0,Jaipur,Rajasthan,Backpack,Fashion,2.0,,5.0,COD,Delivered,2025-03-26,,,,March,2025,Friday
+ORD1827,2025-03-28,Amit,amit8@gmail.com,9141787662.0,Hyderabad,Telangana,Laptop,Electronics,3.0,4999.0,20.0,Card,Cancelled,2025-04-05,14997.0,11997.6,2399.52,March,2025,Friday
+ORD1828,2025-06-11,Rahul,rahul18@gmail.com,Unknown,Chennai,Tamil Nadu,Table,Furniture,5.0,499.0,15.0,NetBanking,Returned,2025-06-13,2495.0,2120.75,424.15000000000003,June,2025,Wednesday
+ORD1830,2025-02-06,Rahul,rahul57@gmail.com,9280592735.0,Delhi,Delhi,Laptop,Electronics,3.0,499.0,0.0,Card,Returned,2025-02-13,1497.0,1497.0,299.40000000000003,February,2025,Thursday
+ORD1831,2025-05-25,Neha,neha54@gmail.com,Unknown,Lucknow,Up,Mouse,Electronics,3.0,9999.0,20.0,NetBanking,Cancelled,2025-05-25,29997.0,23997.6,4799.5199999999995,May,2025,Sunday
+ORD1832,2025-03-14,Kavita,kavita98@gmail.com,9738833926.0,Ahmedabad,Gujarat,Backpack,Fashion,1.0,9999.0,0.0,,Delivered,2025-03-19,9999.0,9999.0,1999.8000000000002,March,2025,Friday
+ORD1834,2025-03-30,Vikas,vikas88@gmail.com,9175872400.0,Delhi,Delhi,Backpack,Fashion,1.0,1999.0,20.0,NetBanking,Delivered,2025-04-08,1999.0,1599.2,319.84000000000003,March,2025,Sunday
+ORD1835,2025-03-09,Divya,divya62@gmail.com,9333865216.0,Bengaluru,Karnataka,Backpack,Fashion,3.0,499.0,0.0,Wallet,Returned,2025-03-11,1497.0,1497.0,299.40000000000003,March,2025,Sunday
+ORD1836,2025-02-25,Sneha,sneha10@gmail.com,9239594898.0,Hyderabad,Telangana,Lamp,Home,5.0,,20.0,Card,Returned,2025-03-03,,,,February,2025,Tuesday
+ORD1837,2025-03-26,Rohit,rohit5@gmail.com,9826672921.0,Delhi,,Lamp,Home,4.0,999.0,0.0,UPI,Pending,2025-04-04,3996.0,3996.0,799.2,March,2025,Wednesday
+ORD1838,2025-02-26,Pooja,pooja37@gmail.com,9590204531.0,Lucknow,Up,Lamp,Home,5.0,4999.0,0.0,NetBanking,Delivered,2025-03-06,24995.0,24995.0,4999.0,February,2025,Wednesday
+ORD1841,2025-04-22,Rohit,rohit28@gmail.com,9884185895.0,Kolkata,West Bengal,Headphones,Electronics,4.0,9999.0,0.0,UPI,Pending,2025-04-29,39996.0,39996.0,7999.200000000001,April,2025,Tuesday
+ORD1842,2025-03-02,Manish,manish78@gmail.com,9753539923.0,Jaipur,Rajasthan,Mouse,Electronics,3.0,1499.0,0.0,Card,Returned,2025-03-11,4497.0,4497.0,899.4000000000001,March,2025,Sunday
+ORD1844,2025-04-03,Divya,divya2@gmail.com,9236988709.0,Delhi,Delhi,Bottle,Home,2.0,999.0,0.0,COD,Returned,2025-04-06,1998.0,1998.0,399.6,April,2025,Thursday
+ORD1845,2025-03-04,Vikas,vikas98@gmail.com,9150503264.0,Hyderabad,Telangana,Chair,Furniture,5.0,1999.0,10.0,NetBanking,Pending,2025-03-09,9995.0,8995.5,1799.1000000000001,March,2025,Tuesday
+ORD1847,2025-03-12,Priya,priya20@gmail.com,9227254987.0,Hyderabad,Telangana,Shoes,Fashion,3.0,1999.0,15.0,UPI,Delivered,2025-03-20,5997.0,5097.45,1019.49,March,2025,Wednesday
+ORD1848,2025-02-09,Karan,karan47@gmail.com,9919337022.0,Mumbai,Maharashtra,Table,Furniture,2.0,4999.0,5.0,COD,Pending,2025-02-17,9998.0,9498.1,1899.6200000000001,February,2025,Sunday
+ORD1849,2025-02-12,Amit,amit50@gmail.com,9417309724.0,Jaipur,Rajasthan,Mouse,Electronics,3.0,4999.0,10.0,UPI,Pending,2025-02-21,14997.0,13497.3,2699.46,February,2025,Wednesday
+ORD1850,2025-06-02,Pooja,pooja80@gmail.com,9434078559.0,Pune,Maharashtra,Table,Furniture,2.0,999.0,10.0,Card,Cancelled,2025-06-09,1998.0,1798.2,359.64000000000004,June,2025,Monday
+ORD1851,2025-05-17,Vikas,vikas26@gmail.com,9183266881.0,Pune,Maharashtra,Lamp,Home,1.0,9999.0,15.0,Wallet,Cancelled,2025-05-26,9999.0,8499.15,1699.83,May,2025,Saturday
+ORD1852,2025-04-13,Suresh,suresh35@gmail.com,9460244197.0,Bengaluru,Karnataka,Shoes,Fashion,3.0,9999.0,20.0,UPI,Delivered,2025-04-19,29997.0,23997.6,4799.5199999999995,April,2025,Sunday
+ORD1853,2025-02-02,Sneha,sneha3@gmail.com,9763921816.0,Mumbai,Maharashtra,Mouse,Electronics,5.0,,10.0,Wallet,Cancelled,2025-02-06,,,,February,2025,Sunday
+ORD1856,2025-01-21,Karan,karan72@gmail.com,9806459312.0,Mumbai,Maharashtra,Lamp,Home,3.0,9999.0,15.0,,Delivered,2025-01-25,29997.0,25497.45,5099.490000000001,January,2025,Tuesday
+ORD1857,2025-06-15,Arjun,arjun68@gmail.com,9258471305.0,Bengaluru,Karnataka,Mouse,Electronics,4.0,1999.0,15.0,,Cancelled,2025-06-17,7996.0,6796.6,1359.3200000000002,June,2025,Sunday
+ORD1859,2025-06-19,Vikas,vikas4@gmail.com,9950146508.0,Pune,Maharashtra,Table,Furniture,1.0,999.0,5.0,Wallet,Cancelled,2025-06-23,999.0,949.05,189.81,June,2025,Thursday
+ORD1860,2025-05-13,Amit,amit4@gmail.com,9620377893.0,Bengaluru,Karnataka,Backpack,Fashion,2.0,999.0,15.0,NetBanking,Returned,2025-05-17,1998.0,1698.3,339.66,May,2025,Tuesday
+ORD1861,2025-01-01,Kavita,kavita89@gmail.com,9480146287.0,Bengaluru,Karnataka,Watch,Fashion,1.0,499.0,20.0,UPI,Returned,2025-01-10,499.0,399.2,79.84,January,2025,Wednesday
+ORD1862,2025-01-31,Manish,manish26@gmail.com,9267472502.0,Hyderabad,Telangana,Lamp,Home,5.0,9999.0,0.0,Wallet,Delivered,2025-02-06,49995.0,49995.0,9999.0,January,2025,Friday
+ORD1863,2025-05-17,Manish,manish26@gmail.com,9325292708.0,Bengaluru,Karnataka,Mouse,Electronics,5.0,,0.0,COD,Returned,2025-05-21,,,,May,2025,Saturday
+ORD1864,2025-06-20,Arjun,arjun23@gmail.com,Unknown,Jaipur,Rajasthan,Shoes,Fashion,1.0,999.0,15.0,Card,Pending,2025-06-23,999.0,849.15,169.83,June,2025,Friday
+ORD1865,2025-05-17,Priya,priya63@gmail.com,Unknown,Lucknow,Up,Bottle,Home,5.0,499.0,0.0,Wallet,Returned,2025-05-19,2495.0,2495.0,499.0,May,2025,Saturday
+ORD1866,2025-05-11,Arjun,arjun74@gmail.com,9167922272.0,Lucknow,Up,Chair,Furniture,3.0,999.0,0.0,Wallet,Cancelled,2025-05-11,2997.0,2997.0,599.4,May,2025,Sunday
+ORD1867,2025-05-25,Arjun,arjun55@gmail.com,9718724373.0,Hyderabad,Telangana,Shoes,Fashion,4.0,999.0,0.0,Card,Pending,2025-06-02,3996.0,3996.0,799.2,May,2025,Sunday
+ORD1868,2025-02-10,Rohit,rohit84@gmail.com,9260708160.0,Mumbai,Maharashtra,Laptop,Electronics,4.0,4999.0,20.0,Wallet,Delivered,2025-02-10,19996.0,15996.8,3199.36,February,2025,Monday
+ORD1869,2025-05-14,Rohit,rohit63@gmail.com,9927308670.0,Jaipur,Rajasthan,Chair,Furniture,3.0,4999.0,15.0,Wallet,Cancelled,2025-05-19,14997.0,12747.45,2549.4900000000002,May,2025,Wednesday
+ORD1870,2025-06-11,Suresh,suresh89@gmail.com,9926741898.0,Hyderabad,Telangana,Lamp,Home,5.0,999.0,5.0,,Pending,2025-06-18,4995.0,4745.25,949.0500000000001,June,2025,Wednesday
+ORD1871,2025-01-07,Anjali,anjali35@gmail.com,9405041898.0,,Tamil Nadu,Mouse,Electronics,5.0,1499.0,15.0,COD,Delivered,2025-01-13,7495.0,6370.75,1274.15,January,2025,Tuesday
+ORD1872,2025-01-23,Vikas,vikas45@gmail.com,9455006827.0,Delhi,Delhi,Shoes,Fashion,4.0,4999.0,10.0,NetBanking,Returned,2025-02-01,19996.0,17996.4,3599.2800000000007,January,2025,Thursday
+ORD1874,2025-03-22,Suresh,suresh72@gmail.com,9474393308.0,Mumbai,Maharashtra,Bottle,Home,3.0,1499.0,10.0,UPI,Cancelled,2025-03-30,4497.0,4047.3,809.46,March,2025,Saturday
+ORD1875,2025-05-26,Pooja,pooja78@gmail.com,9396125051.0,Kolkata,West Bengal,Bottle,Home,3.0,,20.0,Card,Pending,2025-06-05,,,,May,2025,Monday
+ORD1876,2025-04-18,Divya,divya28@gmail.com,9927357824.0,Ahmedabad,Gujarat,Watch,Fashion,1.0,4999.0,0.0,UPI,Delivered,2025-04-27,4999.0,4999.0,999.8000000000001,April,2025,Friday
+ORD1878,2025-06-06,Neha,neha19@gmail.com,9936214183.0,Pune,Maharashtra,Shoes,Fashion,3.0,4999.0,10.0,Wallet,Pending,2025-06-14,14997.0,13497.3,2699.46,June,2025,Friday
+ORD1879,2025-01-21,Pooja,pooja9@gmail.com,9378501683.0,Lucknow,Up,Watch,Fashion,5.0,499.0,10.0,Card,Delivered,2025-01-25,2495.0,2245.5,449.1,January,2025,Tuesday
+ORD1880,2025-01-09,Vikas,vikas38@gmail.com,9120096765.0,Mumbai,Maharashtra,Backpack,Fashion,4.0,4999.0,0.0,COD,Returned,2025-01-15,19996.0,19996.0,3999.2000000000003,January,2025,Thursday
+ORD1881,2025-04-08,Neha,neha84@gmail.com,9407139956.0,Pune,Maharashtra,Chair,Furniture,3.0,,10.0,Card,Returned,2025-04-14,,,,April,2025,Tuesday
+ORD1882,2025-04-19,Amit,amit44@gmail.com,9313642767.0,Bengaluru,Karnataka,Backpack,Fashion,1.0,,0.0,UPI,Returned,2025-04-21,,,,April,2025,Saturday
+ORD1883,2025-02-28,Vikas,vikas60@gmail.com,9559321282.0,Chennai,Tamil Nadu,Headphones,Electronics,2.0,4999.0,10.0,UPI,Returned,2025-03-07,9998.0,8998.2,1799.6400000000003,February,2025,Friday
+ORD1885,2025-02-11,Arjun,arjun38@gmail.com,9875469593.0,Hyderabad,Telangana,Lamp,Home,1.0,1999.0,15.0,COD,Delivered,2025-02-11,1999.0,1699.15,339.83000000000004,February,2025,Tuesday
+ORD1886,2025-06-03,Amit,amit7@gmail.com,9573204730.0,Jaipur,Rajasthan,Mouse,Electronics,1.0,1499.0,20.0,COD,Delivered,2025-06-13,1499.0,1199.2,239.84000000000003,June,2025,Tuesday
+ORD1888,2025-06-26,Manish,manish79@gmail.com,9179385935.0,Chennai,Tamil Nadu,Headphones,Electronics,1.0,999.0,10.0,NetBanking,Cancelled,2025-06-30,999.0,899.1,179.82000000000002,June,2025,Thursday
+ORD1889,2025-06-03,Suresh,suresh15@gmail.com,9628527920.0,Hyderabad,Telangana,Lamp,Home,2.0,,5.0,Wallet,Returned,2025-06-10,,,,June,2025,Tuesday
+ORD1890,2025-06-25,Pooja,pooja49@gmail.com,9890210175.0,Delhi,Delhi,Laptop,Electronics,3.0,499.0,20.0,NetBanking,Cancelled,2025-06-25,1497.0,1197.6,239.51999999999998,June,2025,Wednesday
+ORD1891,2025-04-29,Amit,amit48@gmail.com,9475123379.0,Pune,Maharashtra,Laptop,Electronics,4.0,4999.0,5.0,Card,Returned,2025-05-06,19996.0,18996.2,3799.2400000000002,April,2025,Tuesday
+ORD1892,2025-04-17,Amit,amit64@gmail.com,9485143378.0,Kolkata,West Bengal,Table,Furniture,1.0,,0.0,NetBanking,Returned,2025-04-23,,,,April,2025,Thursday
+ORD1893,2025-01-30,Suresh,suresh99@gmail.com,9439092647.0,Kolkata,West Bengal,Headphones,Electronics,2.0,999.0,10.0,Card,Pending,2025-02-02,1998.0,1798.2,359.64000000000004,January,2025,Thursday
+ORD1895,2025-02-14,Sneha,sneha66@gmail.com,9678023583.0,Jaipur,Rajasthan,Lamp,Home,4.0,499.0,0.0,NetBanking,Cancelled,2025-02-24,1996.0,1996.0,399.20000000000005,February,2025,Friday
+ORD1897,2025-06-02,Amit,amit85@gmail.com,9568278900.0,Jaipur,Rajasthan,Chair,Furniture,1.0,,10.0,UPI,Cancelled,2025-06-12,,,,June,2025,Monday
+ORD1898,2025-05-26,Divya,divya12@gmail.com,9916421109.0,Hyderabad,Telangana,Backpack,Fashion,5.0,,5.0,NetBanking,Pending,2025-05-26,,,,May,2025,Monday
+ORD1901,2025-05-23,Vikas,vikas65@gmail.com,9318878658.0,Bengaluru,Karnataka,Watch,Fashion,1.0,4999.0,15.0,Wallet,Pending,2025-06-02,4999.0,4249.15,849.8299999999999,May,2025,Friday
+ORD1902,2025-03-20,Rohit,rohit10@gmail.com,9315956412.0,Bengaluru,Karnataka,Lamp,Home,2.0,999.0,20.0,UPI,Delivered,2025-03-22,1998.0,1598.4,319.68000000000006,March,2025,Thursday
+ORD1903,2025-04-14,Anjali,anjali13@gmail.com,9497535805.0,Kolkata,West Bengal,Lamp,Home,3.0,499.0,15.0,Wallet,Pending,2025-04-24,1497.0,1272.45,254.49,April,2025,Monday
+ORD1904,2025-06-27,Pooja,pooja69@gmail.com,9809465411.0,Chennai,Tamil Nadu,Mouse,Electronics,4.0,1999.0,5.0,COD,Pending,2025-07-06,7996.0,7596.2,1519.24,June,2025,Friday
+ORD1905,2025-02-22,Karan,karan21@gmail.com,9567244461.0,Delhi,Delhi,Mouse,Electronics,5.0,,15.0,NetBanking,Delivered,2025-02-28,,,,February,2025,Saturday
+ORD1907,2025-03-19,Anjali,anjali59@gmail.com,9887134505.0,Kolkata,West Bengal,Table,Furniture,5.0,1499.0,0.0,Card,Delivered,2025-03-26,7495.0,7495.0,1499.0,March,2025,Wednesday
+ORD1909,2025-05-19,Vikas,vikas6@gmail.com,9691701787.0,Bengaluru,Karnataka,Bottle,Home,1.0,1999.0,5.0,,Delivered,2025-05-21,1999.0,1899.05,379.81,May,2025,Monday
+ORD1910,2025-01-13,Neha,neha93@gmail.com,9935966295.0,Kolkata,West Bengal,Shoes,Fashion,1.0,4999.0,15.0,COD,Delivered,2025-01-15,4999.0,4249.15,849.8299999999999,January,2025,Monday
+ORD1911,2025-05-09,Suresh,suresh3@gmail.com,9790135801.0,Delhi,Delhi,Laptop,Electronics,1.0,,10.0,COD,Returned,2025-05-11,,,,May,2025,Friday
+ORD1912,2025-04-11,Arjun,arjun55@gmail.com,9501821297.0,Jaipur,Rajasthan,Mouse,Electronics,2.0,,20.0,Wallet,Returned,2025-04-19,,,,April,2025,Friday
+ORD1915,2025-03-02,Arjun,arjun60@gmail.com,9789919981.0,Ahmedabad,Gujarat,Lamp,Home,3.0,999.0,10.0,COD,Returned,2025-03-09,2997.0,2697.3,539.46,March,2025,Sunday
+ORD1916,2025-01-26,Karan,karan48@gmail.com,Unknown,Delhi,Delhi,Shoes,Fashion,1.0,1999.0,15.0,COD,Returned,2025-01-30,1999.0,1699.15,339.83000000000004,January,2025,Sunday
+ORD1917,2025-03-18,Karan,karan94@gmail.com,9227863848.0,Lucknow,Up,Backpack,Fashion,3.0,4999.0,10.0,NetBanking,Pending,2025-03-21,14997.0,13497.3,2699.46,March,2025,Tuesday
+ORD1918,2025-05-16,Rohit,rohit9@gmail.com,9745185020.0,Jaipur,Rajasthan,Headphones,Electronics,2.0,4999.0,0.0,Wallet,Delivered,2025-05-22,9998.0,9998.0,1999.6000000000001,May,2025,Friday
+ORD1919,2025-05-23,Sneha,sneha41@gmail.com,9450807271.0,Bengaluru,Karnataka,Headphones,Electronics,5.0,,0.0,Wallet,Returned,2025-05-31,,,,May,2025,Friday
+ORD1920,2025-05-08,Anjali,anjali49@gmail.com,9170120064.0,Mumbai,Maharashtra,Mouse,Electronics,5.0,1999.0,15.0,COD,Pending,2025-05-10,9995.0,8495.75,1699.15,May,2025,Thursday
+ORD1922,2025-03-12,Karan,karan39@gmail.com,9760428699.0,Chennai,Tamil Nadu,Lamp,Home,3.0,1999.0,20.0,NetBanking,Returned,2025-03-15,5997.0,4797.6,959.5200000000001,March,2025,Wednesday
+ORD1923,2025-06-01,Amit,amit96@gmail.com,9811434048.0,Pune,Maharashtra,Lamp,Home,5.0,1999.0,15.0,,Cancelled,2025-06-11,9995.0,8495.75,1699.15,June,2025,Sunday
+ORD1925,2025-01-21,Pooja,pooja63@gmail.com,9461377871.0,,West Bengal,Backpack,Fashion,5.0,999.0,15.0,UPI,Cancelled,2025-01-31,4995.0,4245.75,849.1500000000001,January,2025,Tuesday
+ORD1926,2025-04-19,Pooja,pooja48@gmail.com,9641802139.0,Ahmedabad,Gujarat,Headphones,Electronics,1.0,9999.0,5.0,UPI,Pending,2025-04-24,9999.0,9499.05,1899.81,April,2025,Saturday
+ORD1929,2025-06-08,Neha,neha70@gmail.com,9561925672.0,Pune,Maharashtra,Headphones,Electronics,1.0,1999.0,5.0,NetBanking,Returned,2025-06-11,1999.0,1899.05,379.81,June,2025,Sunday
+ORD1930,2025-01-26,Vikas,vikas87@gmail.com,9357681067.0,Chennai,Tamil Nadu,Mouse,Electronics,4.0,9999.0,0.0,Card,Cancelled,2025-01-29,39996.0,39996.0,7999.200000000001,January,2025,Sunday
+ORD1931,2025-04-07,Rahul,rahul91@gmail.com,9769426316.0,Chennai,Tamil Nadu,Laptop,Electronics,3.0,1499.0,0.0,UPI,Pending,2025-04-17,4497.0,4497.0,899.4000000000001,April,2025,Monday
+ORD1932,2025-05-20,Anjali,anjali2@gmail.com,9244225974.0,Ahmedabad,Gujarat,Bottle,Home,4.0,,5.0,Card,Pending,2025-05-22,,,,May,2025,Tuesday
+ORD1933,2025-04-18,Rahul,rahul85@gmail.com,9103858794.0,Kolkata,West Bengal,Bottle,Home,5.0,1499.0,10.0,Card,Cancelled,2025-04-27,7495.0,6745.5,1349.1000000000001,April,2025,Friday
+ORD1935,2025-05-21,Arjun,arjun66@gmail.com,9917097058.0,Chennai,Tamil Nadu,Watch,Fashion,1.0,4999.0,10.0,Wallet,Pending,2025-05-25,4999.0,4499.1,899.8200000000002,May,2025,Wednesday
+ORD1936,2025-04-12,Rahul,rahul6@gmail.com,9349799332.0,Pune,Maharashtra,Shoes,Fashion,2.0,,0.0,,Delivered,2025-04-18,,,,April,2025,Saturday
+ORD1941,2025-01-28,Kavita,kavita6@gmail.com,9518595628.0,Chennai,Tamil Nadu,Bottle,Home,3.0,499.0,0.0,NetBanking,Pending,2025-01-30,1497.0,1497.0,299.40000000000003,January,2025,Tuesday
+ORD1943,2025-04-25,Anjali,anjali49@gmail.com,9788862069.0,Lucknow,Up,Mouse,Electronics,1.0,4999.0,20.0,,Returned,2025-05-02,4999.0,3999.2,799.84,April,2025,Friday
+ORD1945,2025-04-20,Suresh,suresh87@gmail.com,9163122517.0,Delhi,Delhi,Headphones,Electronics,5.0,1999.0,20.0,NetBanking,Pending,2025-04-29,9995.0,7996.0,1599.2,April,2025,Sunday
+ORD1946,2025-03-16,Pooja,pooja56@gmail.com,9879643548.0,Ahmedabad,Gujarat,Laptop,Electronics,2.0,1499.0,10.0,NetBanking,Delivered,2025-03-18,2998.0,2698.2,539.64,March,2025,Sunday
+ORD1947,2025-05-10,Vikas,vikas68@gmail.com,9867098228.0,Delhi,Delhi,Laptop,Electronics,4.0,9999.0,0.0,,Cancelled,2025-05-10,39996.0,39996.0,7999.200000000001,May,2025,Saturday
+ORD1949,2025-01-06,Kavita,kavita50@gmail.com,9352433425.0,Jaipur,Rajasthan,Headphones,Electronics,5.0,4999.0,20.0,,Pending,2025-01-13,24995.0,19996.0,3999.2000000000003,January,2025,Monday
+ORD1950,2025-03-18,Kavita,kavita71@gmail.com,9143626628.0,Delhi,Delhi,Backpack,Fashion,2.0,499.0,5.0,UPI,Pending,2025-03-21,998.0,948.1,189.62,March,2025,Tuesday
+ORD1951,2025-03-23,Pooja,pooja48@gmail.com,9715609589.0,Mumbai,,Bottle,Home,1.0,,5.0,Wallet,Pending,2025-03-31,,,,March,2025,Sunday
+ORD1952,2025-05-28,Rahul,rahul91@gmail.com,9868921597.0,Delhi,Delhi,Bottle,Home,1.0,9999.0,0.0,Card,Returned,2025-06-07,9999.0,9999.0,1999.8000000000002,May,2025,Wednesday
+ORD1953,2025-04-25,Manish,manish1@gmail.com,9670026395.0,Lucknow,Up,Bottle,Home,2.0,1499.0,5.0,Card,Returned,2025-05-04,2998.0,2848.1,569.62,April,2025,Friday
+ORD1954,2025-01-05,Rohit,rohit13@gmail.com,9852928709.0,Lucknow,Up,Table,Furniture,2.0,1499.0,0.0,Wallet,Pending,2025-01-07,2998.0,2998.0,599.6,January,2025,Sunday
+ORD1955,2025-04-29,Vikas,vikas55@gmail.com,9360170812.0,Ahmedabad,Gujarat,Watch,Fashion,2.0,999.0,15.0,UPI,Returned,2025-04-29,1998.0,1698.3,339.66,April,2025,Tuesday
+ORD1956,2025-03-09,Divya,divya64@gmail.com,9974988696.0,Mumbai,Maharashtra,Bottle,Home,2.0,1999.0,10.0,UPI,Pending,2025-03-16,3998.0,3598.2,719.64,March,2025,Sunday
+ORD1958,2025-04-11,Neha,neha54@gmail.com,9850320018.0,Hyderabad,Telangana,Bottle,Home,5.0,1999.0,15.0,COD,Cancelled,2025-04-14,9995.0,8495.75,1699.15,April,2025,Friday
+ORD1960,2025-02-08,Manish,manish33@gmail.com,9375713180.0,Kolkata,,Table,Furniture,3.0,9999.0,0.0,NetBanking,Delivered,2025-02-18,29997.0,29997.0,5999.400000000001,February,2025,Saturday
+ORD1961,2025-05-21,Amit,amit1@gmail.com,9462240948.0,Kolkata,West Bengal,Lamp,Home,1.0,1499.0,15.0,Wallet,Delivered,2025-05-23,1499.0,1274.15,254.83000000000004,May,2025,Wednesday
+ORD1962,2025-03-30,Kavita,kavita6@gmail.com,9433935946.0,Bengaluru,Karnataka,Mouse,Electronics,1.0,,10.0,NetBanking,Delivered,2025-03-30,,,,March,2025,Sunday
+ORD1963,2025-03-03,Rohit,rohit83@gmail.com,9317578493.0,Jaipur,Rajasthan,Watch,Fashion,5.0,4999.0,0.0,COD,Pending,2025-03-08,24995.0,24995.0,4999.0,March,2025,Monday
+ORD1964,2025-03-18,Anjali,anjali31@gmail.com,9733179112.0,Chennai,Tamil Nadu,Chair,Furniture,1.0,1999.0,5.0,COD,Pending,2025-03-24,1999.0,1899.05,379.81,March,2025,Tuesday
+ORD1965,2025-01-26,Rahul,rahul82@gmail.com,9110120646.0,Pune,Maharashtra,Shoes,Fashion,5.0,499.0,0.0,NetBanking,Delivered,2025-01-28,2495.0,2495.0,499.0,January,2025,Sunday
+ORD1966,2025-05-01,Anjali,anjali8@gmail.com,9213584298.0,Hyderabad,Telangana,Watch,Fashion,4.0,999.0,0.0,NetBanking,Delivered,2025-05-10,3996.0,3996.0,799.2,May,2025,Thursday
+ORD1967,2025-01-31,Anjali,anjali30@gmail.com,9213862140.0,Delhi,Delhi,Chair,Furniture,5.0,1499.0,20.0,,Returned,2025-02-06,7495.0,5996.0,1199.2,January,2025,Friday
+ORD1968,2025-02-19,Amit,amit51@gmail.com,9519514230.0,Kolkata,West Bengal,Backpack,Fashion,4.0,1999.0,15.0,,Delivered,2025-02-26,7996.0,6796.6,1359.3200000000002,February,2025,Wednesday
+ORD1969,2025-01-17,Divya,divya74@gmail.com,9903768566.0,Jaipur,Rajasthan,Watch,Fashion,3.0,1999.0,0.0,UPI,Returned,2025-01-19,5997.0,5997.0,1199.4,January,2025,Friday
+ORD1970,2025-06-16,Rahul,rahul21@gmail.com,9220802644.0,Kolkata,West Bengal,Mouse,Electronics,3.0,999.0,0.0,UPI,Delivered,2025-06-19,2997.0,2997.0,599.4,June,2025,Monday
+ORD1971,2025-01-04,Vikas,vikas13@gmail.com,9491624145.0,Ahmedabad,Gujarat,Table,Furniture,2.0,4999.0,5.0,UPI,Pending,2025-01-04,9998.0,9498.1,1899.6200000000001,January,2025,Saturday
+ORD1972,2025-01-05,Suresh,suresh64@gmail.com,9642845581.0,Kolkata,West Bengal,Watch,Fashion,2.0,1499.0,0.0,UPI,Delivered,2025-01-12,2998.0,2998.0,599.6,January,2025,Sunday
+ORD1973,2025-01-26,Pooja,pooja73@gmail.com,9266177088.0,Hyderabad,Telangana,Backpack,Fashion,2.0,499.0,0.0,Wallet,Cancelled,2025-02-03,998.0,998.0,199.60000000000002,January,2025,Sunday
+ORD1974,2025-04-29,Neha,neha57@gmail.com,Unknown,Ahmedabad,Gujarat,Bottle,Home,4.0,9999.0,15.0,UPI,Returned,2025-04-29,39996.0,33996.6,6799.32,April,2025,Tuesday
+ORD1975,2025-03-23,Vikas,vikas24@gmail.com,9423963056.0,Ahmedabad,Gujarat,Mouse,Electronics,2.0,1499.0,15.0,Wallet,Returned,2025-03-27,2998.0,2548.3,509.6600000000001,March,2025,Sunday
+ORD1976,2025-05-23,Rahul,rahul58@gmail.com,Unknown,Hyderabad,Telangana,Watch,Fashion,2.0,999.0,15.0,Card,Cancelled,2025-05-28,1998.0,1698.3,339.66,May,2025,Friday
+ORD1977,2025-05-16,Karan,karan78@gmail.com,9956127755.0,Mumbai,Maharashtra,Table,Furniture,2.0,9999.0,10.0,COD,Pending,2025-05-18,19998.0,17998.2,3599.6400000000003,May,2025,Friday
+ORD1978,2025-06-25,Kavita,kavita19@gmail.com,9451512881.0,Kolkata,West Bengal,Bottle,Home,3.0,9999.0,15.0,Wallet,Delivered,2025-07-02,29997.0,25497.45,5099.490000000001,June,2025,Wednesday
+ORD1980,2025-01-20,Kavita,kavita63@gmail.com,9554122340.0,Jaipur,Rajasthan,Backpack,Fashion,3.0,,20.0,NetBanking,Returned,2025-01-20,,,,January,2025,Monday
+ORD1982,2025-05-07,Neha,neha4@gmail.com,9915478157.0,Delhi,Delhi,Watch,Fashion,2.0,499.0,0.0,COD,Returned,2025-05-15,998.0,998.0,199.60000000000002,May,2025,Wednesday
+ORD1983,2025-04-28,Suresh,suresh74@gmail.com,9271701718.0,Kolkata,West Bengal,Laptop,Electronics,1.0,4999.0,0.0,COD,Cancelled,2025-04-28,4999.0,4999.0,999.8000000000001,April,2025,Monday
+ORD1984,2025-03-31,Pooja,pooja71@gmail.com,9749303788.0,Bengaluru,Karnataka,Headphones,Electronics,1.0,4999.0,0.0,COD,Pending,2025-04-08,4999.0,4999.0,999.8000000000001,March,2025,Monday
+ORD1985,2025-01-16,Priya,priya58@gmail.com,9278460662.0,Ahmedabad,Gujarat,Laptop,Electronics,3.0,9999.0,0.0,UPI,Delivered,2025-01-18,29997.0,29997.0,5999.400000000001,January,2025,Thursday
+ORD1987,2025-05-27,Pooja,pooja21@gmail.com,9107044325.0,Jaipur,Rajasthan,Mouse,Electronics,3.0,499.0,0.0,Card,Cancelled,2025-05-29,1497.0,1497.0,299.40000000000003,May,2025,Tuesday
+ORD1988,2025-02-27,Pooja,pooja71@gmail.com,9769780425.0,Bengaluru,Karnataka,Mouse,Electronics,2.0,999.0,5.0,,Pending,2025-03-09,1998.0,1898.1,379.62,February,2025,Thursday
+ORD1989,2025-06-15,Amit,amit35@gmail.com,9161774738.0,Chennai,Tamil Nadu,Table,Furniture,5.0,999.0,0.0,Wallet,Delivered,2025-06-24,4995.0,4995.0,999.0,June,2025,Sunday
+ORD1990,2025-04-28,Sneha,sneha9@gmail.com,9387979376.0,Pune,Maharashtra,Shoes,Fashion,1.0,999.0,0.0,UPI,Delivered,2025-05-06,999.0,999.0,199.8,April,2025,Monday
+ORD1991,2025-02-02,Kavita,kavita61@gmail.com,9528038396.0,Mumbai,Maharashtra,Mouse,Electronics,5.0,1999.0,5.0,,Returned,2025-02-12,9995.0,9495.25,1899.0500000000002,February,2025,Sunday
+ORD1992,2025-03-10,Amit,amit25@gmail.com,9347252354.0,Lucknow,Up,Bottle,Home,2.0,,10.0,UPI,Delivered,2025-03-19,,,,March,2025,Monday
+ORD1993,2025-06-13,Anjali,anjali17@gmail.com,9264631914.0,Pune,Maharashtra,Bottle,Home,3.0,4999.0,20.0,UPI,Cancelled,2025-06-22,14997.0,11997.6,2399.52,June,2025,Friday
+ORD1996,2025-06-13,Divya,divya75@gmail.com,9476199474.0,Delhi,Delhi,Shoes,Fashion,4.0,1499.0,20.0,NetBanking,Cancelled,2025-06-15,5996.0,4796.8,959.3600000000001,June,2025,Friday
+ORD1997,2025-01-24,Amit,amit32@gmail.com,9287908153.0,,,Table,Furniture,4.0,,0.0,COD,Pending,2025-01-31,,,,January,2025,Friday
+ORD2000,2025-04-01,Pooja,pooja60@gmail.com,9987085078.0,Hyderabad,Telangana,Watch,Fashion,2.0,499.0,0.0,NetBanking,Cancelled,2025-04-04,998.0,998.0,199.60000000000002,April,2025,Tuesday
+ORD2001,2025-04-22,Vikas,vikas50@gmail.com,9904088531.0,Bengaluru,Karnataka,Table,Furniture,4.0,499.0,5.0,NetBanking,Cancelled,2025-04-24,1996.0,1896.2,379.24,April,2025,Tuesday
